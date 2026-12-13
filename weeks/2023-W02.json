@@ -1,0 +1,98 @@
+{
+  "weekKey": "2023-W02",
+  "weekStart": "2023-01-09",
+  "weekEnd": "2023-01-15",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 8,
+  "events": [
+    {
+      "date": "2023-01-10",
+      "time": "17:10",
+      "ts": 1673345400000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-01-10",
+      "time": "21:00",
+      "ts": 1673359200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-01-11",
+      "time": "07:30",
+      "ts": 1673397000000,
+      "curr": "AUD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "7.3%",
+      "forecast": "7.2%",
+      "previous": "6.9%"
+    },
+    {
+      "date": "2023-01-12",
+      "time": "03:30",
+      "ts": 1673469000000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2023-01-12",
+      "time": "03:30",
+      "ts": 1673469000000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "6.5%",
+      "forecast": "6.5%",
+      "previous": "7.1%"
+    },
+    {
+      "date": "2023-01-12",
+      "time": "20:30",
+      "ts": 1673530200000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2023-01-13",
+      "time": "14:00",
+      "ts": 1673593200000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "-0.2%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2023-01-13",
+      "time": "22:00",
+      "ts": 1673622000000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "64.6",
+      "forecast": "60.8",
+      "previous": "59.7"
+    }
+  ]
+}

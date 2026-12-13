@@ -1,0 +1,230 @@
+{
+  "weekKey": "2019-W36",
+  "weekStart": "2019-09-02",
+  "weekEnd": "2019-09-08",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2019-09-02",
+      "time": "08:45",
+      "ts": 1567388700000,
+      "curr": "CNY",
+      "event": "Caixin Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.4",
+      "forecast": "49.8",
+      "previous": "49.9"
+    },
+    {
+      "date": "2019-09-03",
+      "time": "02:30",
+      "ts": 1567452600000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-03",
+      "time": "08:30",
+      "ts": 1567474200000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.2%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-09-03",
+      "time": "11:30",
+      "ts": 1567485000000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "1.00%",
+      "forecast": "1.00%",
+      "previous": "1.00%"
+    },
+    {
+      "date": "2019-09-03",
+      "time": "21:00",
+      "ts": 1567519200000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.1",
+      "forecast": "51.2",
+      "previous": "51.2"
+    },
+    {
+      "date": "2019-09-04",
+      "time": "02:30",
+      "ts": 1567539000000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2019-09-04",
+      "time": "08:30",
+      "ts": 1567560600000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2019-09-04",
+      "time": "15:50",
+      "ts": 1567587000000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-04",
+      "time": "19:30",
+      "ts": 1567600200000,
+      "curr": "CAD",
+      "event": "Trade Balance",
+      "impact": "High",
+      "actual": "-1.1B",
+      "forecast": "0.2B",
+      "previous": "-0.1B"
+    },
+    {
+      "date": "2019-09-04",
+      "time": "20:15",
+      "ts": 1567602900000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-04",
+      "time": "21:00",
+      "ts": 1567605600000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-05",
+      "time": "19:15",
+      "ts": 1567685700000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "195K",
+      "forecast": "148K",
+      "previous": "142K"
+    },
+    {
+      "date": "2019-09-05",
+      "time": "22:00",
+      "ts": 1567695600000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-4.8M",
+      "forecast": "-2.4M",
+      "previous": "-10.0M"
+    },
+    {
+      "date": "2019-09-05",
+      "time": "23:00",
+      "ts": 1567699200000,
+      "curr": "CHF",
+      "event": "SNB Chairman Jordan Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-06",
+      "time": "02:30",
+      "ts": 1567711800000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.7%",
+      "forecast": "5.7%",
+      "previous": "5.7%"
+    },
+    {
+      "date": "2019-09-06",
+      "time": "02:30",
+      "ts": 1567711800000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "130K",
+      "forecast": "163K",
+      "previous": "159K"
+    },
+    {
+      "date": "2019-09-06",
+      "time": "02:30",
+      "ts": 1567711800000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.7%",
+      "previous": "3.7%"
+    },
+    {
+      "date": "2019-09-06",
+      "time": "02:30",
+      "ts": 1567711800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2019-09-06",
+      "time": "19:30",
+      "ts": 1567773000000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "81.1K",
+      "forecast": "18.9K",
+      "previous": "-24.2K"
+    },
+    {
+      "date": "2019-09-06",
+      "time": "23:30",
+      "ts": 1567787400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

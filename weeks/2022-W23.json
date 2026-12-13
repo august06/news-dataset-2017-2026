@@ -1,0 +1,153 @@
+{
+  "weekKey": "2022-W23",
+  "weekStart": "2022-06-06",
+  "weekEnd": "2022-06-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2022-06-07",
+      "time": "02:30",
+      "ts": 1654543800000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-06-07",
+      "time": "03:00",
+      "ts": 1654545600000,
+      "curr": "GBP",
+      "event": "Govt Confidence Vote",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-06-07",
+      "time": "11:30",
+      "ts": 1654576200000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "0.85%",
+      "forecast": "0.60%",
+      "previous": "0.35%"
+    },
+    {
+      "date": "2022-06-09",
+      "time": "02:30",
+      "ts": 1654716600000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-06-09",
+      "time": "18:45",
+      "ts": 1654775100000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2022-06-09",
+      "time": "19:30",
+      "ts": 1654777800000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-06-09",
+      "time": "22:00",
+      "ts": 1654786800000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-06-10",
+      "time": "02:30",
+      "ts": 1654803000000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.1%",
+      "forecast": "5.2%",
+      "previous": "5.2%"
+    },
+    {
+      "date": "2022-06-10",
+      "time": "02:30",
+      "ts": 1654803000000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2022-06-10",
+      "time": "02:30",
+      "ts": 1654803000000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.7%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2022-06-10",
+      "time": "02:30",
+      "ts": 1654803000000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "8.6%",
+      "forecast": "8.3%",
+      "previous": "8.3%"
+    },
+    {
+      "date": "2022-06-10",
+      "time": "19:30",
+      "ts": 1654864200000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "39.8K",
+      "forecast": "28.5K",
+      "previous": "15.3K"
+    },
+    {
+      "date": "2022-06-10",
+      "time": "20:00",
+      "ts": 1654866000000,
+      "curr": "USD",
+      "event": "Treasury Currency Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

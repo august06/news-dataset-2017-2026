@@ -1,0 +1,252 @@
+{
+  "weekKey": "2024-W18",
+  "weekStart": "2024-04-29",
+  "weekEnd": "2024-05-05",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2024-04-30",
+      "time": "02:29",
+      "ts": 1714418999000,
+      "curr": "EUR",
+      "event": "German Prelim CPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.6%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2024-04-30",
+      "time": "02:30",
+      "ts": 1714419000000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.4",
+      "forecast": "50.3",
+      "previous": "50.8"
+    },
+    {
+      "date": "2024-04-30",
+      "time": "02:30",
+      "ts": 1714419000000,
+      "curr": "USD",
+      "event": "Employment Cost Index q/q",
+      "impact": "High",
+      "actual": "1.2%",
+      "forecast": "1.0%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2024-04-30",
+      "time": "18:30",
+      "ts": 1714476600000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2024-04-30",
+      "time": "20:00",
+      "ts": 1714482000000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "97.0",
+      "forecast": "104.0",
+      "previous": "103.1"
+    },
+    {
+      "date": "2024-05-01",
+      "time": "02:30",
+      "ts": 1714505400000,
+      "curr": "NZD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.3%",
+      "forecast": "4.3%",
+      "previous": "4.0%"
+    },
+    {
+      "date": "2024-05-01",
+      "time": "02:30",
+      "ts": 1714505400000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "8.49M",
+      "forecast": "8.68M",
+      "previous": "8.81M"
+    },
+    {
+      "date": "2024-05-01",
+      "time": "02:30",
+      "ts": 1714505400000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-01",
+      "time": "04:45",
+      "ts": 1714513500000,
+      "curr": "NZD",
+      "event": "Employment Change q/q",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2024-05-01",
+      "time": "18:15",
+      "ts": 1714562100000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "192K",
+      "forecast": "179K",
+      "previous": "208K"
+    },
+    {
+      "date": "2024-05-01",
+      "time": "19:45",
+      "ts": 1714567500000,
+      "curr": "USD",
+      "event": "Final Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.0",
+      "forecast": "49.9",
+      "previous": "49.9"
+    },
+    {
+      "date": "2024-05-01",
+      "time": "20:00",
+      "ts": 1714568400000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.2",
+      "forecast": "50.0",
+      "previous": "50.3"
+    },
+    {
+      "date": "2024-05-02",
+      "time": "00:00",
+      "ts": 1714582800000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "5.50%",
+      "forecast": "5.50%",
+      "previous": "5.50%"
+    },
+    {
+      "date": "2024-05-02",
+      "time": "00:30",
+      "ts": 1714584600000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-02",
+      "time": "02:15",
+      "ts": 1714590900000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-02",
+      "time": "02:30",
+      "ts": 1714591800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "208K",
+      "forecast": "212K",
+      "previous": "208K"
+    },
+    {
+      "date": "2024-05-02",
+      "time": "12:30",
+      "ts": 1714627800000,
+      "curr": "CHF",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.1%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2024-05-02",
+      "time": "18:45",
+      "ts": 1714650300000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-03",
+      "time": "02:30",
+      "ts": 1714678200000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "175K",
+      "forecast": "238K",
+      "previous": "315K"
+    },
+    {
+      "date": "2024-05-03",
+      "time": "02:30",
+      "ts": 1714678200000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.9%",
+      "forecast": "3.8%",
+      "previous": "3.8%"
+    },
+    {
+      "date": "2024-05-03",
+      "time": "18:30",
+      "ts": 1714735800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-05-03",
+      "time": "20:00",
+      "ts": 1714741200000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "49.4",
+      "forecast": "52.0",
+      "previous": "51.4"
+    }
+  ]
+}

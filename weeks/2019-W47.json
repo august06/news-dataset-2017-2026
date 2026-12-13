@@ -1,0 +1,175 @@
+{
+  "weekKey": "2019-W47",
+  "weekStart": "2019-11-18",
+  "weekEnd": "2019-11-24",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2019-11-19",
+      "time": "07:30",
+      "ts": 1574123400000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-20",
+      "time": "03:00",
+      "ts": 1574193600000,
+      "curr": "GBP",
+      "event": "Prime Minister Johnson Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-20",
+      "time": "20:30",
+      "ts": 1574256600000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2019-11-21",
+      "time": "02:00",
+      "ts": 1574276400000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-21",
+      "time": "19:30",
+      "ts": 1574339400000,
+      "curr": "EUR",
+      "event": "ECB Monetary Policy Meeting Accounts",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-21",
+      "time": "20:40",
+      "ts": 1574343600000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-22",
+      "time": "03:30",
+      "ts": 1574368200000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "51.3",
+      "forecast": "52.0",
+      "previous": "51.6"
+    },
+    {
+      "date": "2019-11-22",
+      "time": "03:30",
+      "ts": 1574368200000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "48.6",
+      "forecast": "50.1",
+      "previous": "50.0"
+    },
+    {
+      "date": "2019-11-22",
+      "time": "15:15",
+      "ts": 1574410500000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "52.9",
+      "forecast": "53.0",
+      "previous": "52.9"
+    },
+    {
+      "date": "2019-11-22",
+      "time": "15:27",
+      "ts": 1574411220000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-22",
+      "time": "15:30",
+      "ts": 1574411400000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "43.8",
+      "forecast": "42.9",
+      "previous": "42.1"
+    },
+    {
+      "date": "2019-11-22",
+      "time": "16:00",
+      "ts": 1574413200000,
+      "curr": "EUR",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "46.6",
+      "forecast": "46.4",
+      "previous": "45.9"
+    },
+    {
+      "date": "2019-11-22",
+      "time": "16:30",
+      "ts": 1574415000000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "48.3",
+      "forecast": "48.8",
+      "previous": "49.6"
+    },
+    {
+      "date": "2019-11-22",
+      "time": "20:30",
+      "ts": 1574429400000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "-0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2019-11-22",
+      "time": "21:45",
+      "ts": 1574433900000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "52.2",
+      "forecast": "51.5",
+      "previous": "51.3"
+    }
+  ]
+}

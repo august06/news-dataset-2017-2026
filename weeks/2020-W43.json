@@ -1,0 +1,109 @@
+{
+  "weekKey": "2020-W43",
+  "weekStart": "2020-10-19",
+  "weekEnd": "2020-10-25",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2020-10-19",
+      "time": "08:59",
+      "ts": 1603072740000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "4.9%",
+      "forecast": "5.5%",
+      "previous": "3.2%"
+    },
+    {
+      "date": "2020-10-19",
+      "time": "19:00",
+      "ts": 1603108800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-10-20",
+      "time": "03:29",
+      "ts": 1603139399000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-10-20",
+      "time": "07:30",
+      "ts": 1603153800000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-10-21",
+      "time": "19:30",
+      "ts": 1603283400000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2020-10-22",
+      "time": "16:25",
+      "ts": 1603358700000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-10-23",
+      "time": "03:30",
+      "ts": 1603398600000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "48.9",
+      "forecast": "49.6",
+      "previous": "50.6"
+    },
+    {
+      "date": "2020-10-23",
+      "time": "14:15",
+      "ts": 1603437300000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "46.5",
+      "forecast": "47.0",
+      "previous": "47.5"
+    },
+    {
+      "date": "2020-10-23",
+      "time": "14:30",
+      "ts": 1603438200000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "58.0",
+      "forecast": "55.0",
+      "previous": "56.4"
+    }
+  ]
+}

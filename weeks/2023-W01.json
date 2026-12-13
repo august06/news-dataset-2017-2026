@@ -1,0 +1,131 @@
+{
+  "weekKey": "2023-W01",
+  "weekStart": "2023-01-02",
+  "weekEnd": "2023-01-08",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2023-01-04",
+      "time": "03:30",
+      "ts": 1672777800000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "10.46M",
+      "forecast": "10.04M",
+      "previous": "10.51M"
+    },
+    {
+      "date": "2023-01-04",
+      "time": "14:30",
+      "ts": 1672817400000,
+      "curr": "CHF",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "-0.1%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2023-01-04",
+      "time": "22:00",
+      "ts": 1672844400000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "48.4",
+      "forecast": "48.5",
+      "previous": "49.0"
+    },
+    {
+      "date": "2023-01-05",
+      "time": "02:00",
+      "ts": 1672858800000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-01-05",
+      "time": "20:15",
+      "ts": 1672924500000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "235K",
+      "forecast": "152K",
+      "previous": "182K"
+    },
+    {
+      "date": "2023-01-06",
+      "time": "03:30",
+      "ts": 1672950600000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.0%",
+      "forecast": "5.2%",
+      "previous": "5.1%"
+    },
+    {
+      "date": "2023-01-06",
+      "time": "03:30",
+      "ts": 1672950600000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "49.6",
+      "forecast": "55.0",
+      "previous": "56.5"
+    },
+    {
+      "date": "2023-01-06",
+      "time": "03:30",
+      "ts": 1672950600000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.7%",
+      "previous": "3.7%"
+    },
+    {
+      "date": "2023-01-06",
+      "time": "03:30",
+      "ts": 1672950600000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2023-01-06",
+      "time": "03:30",
+      "ts": 1672950600000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "223K",
+      "forecast": "200K",
+      "previous": "256K"
+    },
+    {
+      "date": "2023-01-06",
+      "time": "20:30",
+      "ts": 1673011800000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "104.0K",
+      "forecast": "5.5K",
+      "previous": "10.1K"
+    }
+  ]
+}

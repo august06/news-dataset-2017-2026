@@ -1,0 +1,208 @@
+{
+  "weekKey": "2020-W18",
+  "weekStart": "2020-04-27",
+  "weekEnd": "2020-05-03",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2020-04-27",
+      "time": "10:08",
+      "ts": 1587956880000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-27",
+      "time": "10:09",
+      "ts": 1587956940000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-28",
+      "time": "04:38",
+      "ts": 1588023480000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-28",
+      "time": "21:00",
+      "ts": 1588082400000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "86.9",
+      "forecast": "88.3",
+      "previous": "118.8"
+    },
+    {
+      "date": "2020-04-29",
+      "time": "08:30",
+      "ts": 1588123800000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2020-04-29",
+      "time": "19:32",
+      "ts": 1588163520000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "-4.8%",
+      "forecast": "-4.0%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2020-04-30",
+      "time": "01:00",
+      "ts": 1588183200000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-30",
+      "time": "01:30",
+      "ts": 1588185000000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-30",
+      "time": "02:30",
+      "ts": 1588188600000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-30",
+      "time": "02:30",
+      "ts": 1588188600000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-30",
+      "time": "02:30",
+      "ts": 1588188600000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "3839K",
+      "forecast": "3500K",
+      "previous": "4442K"
+    },
+    {
+      "date": "2020-04-30",
+      "time": "08:00",
+      "ts": 1588208400000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.8",
+      "forecast": "51.0",
+      "previous": "52.0"
+    },
+    {
+      "date": "2020-04-30",
+      "time": "18:45",
+      "ts": 1588247100000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2020-04-30",
+      "time": "19:30",
+      "ts": 1588249800000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2020-04-30",
+      "time": "21:00",
+      "ts": 1588255200000,
+      "curr": "USD",
+      "event": "Fed Announcement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-05-01",
+      "time": "03:30",
+      "ts": 1588278600000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-05-01",
+      "time": "20:40",
+      "ts": 1588340400000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-05-01",
+      "time": "21:00",
+      "ts": 1588341600000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "41.5",
+      "forecast": "36.7",
+      "previous": "49.1"
+    }
+  ]
+}

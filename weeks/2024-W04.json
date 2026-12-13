@@ -1,0 +1,252 @@
+{
+  "weekKey": "2024-W04",
+  "weekStart": "2024-01-22",
+  "weekEnd": "2024-01-28",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2024-01-23",
+      "time": "03:30",
+      "ts": 1705955400000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-01-23",
+      "time": "10:09",
+      "ts": 1705979340000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-01-23",
+      "time": "13:30",
+      "ts": 1705991400000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-01-24",
+      "time": "03:30",
+      "ts": 1706041800000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-01-24",
+      "time": "03:30",
+      "ts": 1706041800000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "5.00%",
+      "forecast": "5.00%",
+      "previous": "5.00%"
+    },
+    {
+      "date": "2024-01-24",
+      "time": "03:30",
+      "ts": 1706041800000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "45.0",
+      "forecast": "46.1",
+      "previous": "45.7"
+    },
+    {
+      "date": "2024-01-24",
+      "time": "03:30",
+      "ts": 1706041800000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "47.6",
+      "forecast": "49.3",
+      "previous": "49.3"
+    },
+    {
+      "date": "2024-01-24",
+      "time": "03:30",
+      "ts": 1706041800000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "53.8",
+      "forecast": "53.1",
+      "previous": "53.4"
+    },
+    {
+      "date": "2024-01-24",
+      "time": "03:30",
+      "ts": 1706041800000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "52.9",
+      "forecast": "51.4",
+      "previous": "51.4"
+    },
+    {
+      "date": "2024-01-24",
+      "time": "03:30",
+      "ts": 1706041800000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.3",
+      "forecast": "47.6",
+      "previous": "47.9"
+    },
+    {
+      "date": "2024-01-24",
+      "time": "04:45",
+      "ts": 1706046300000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "1.8%"
+    },
+    {
+      "date": "2024-01-24",
+      "time": "15:15",
+      "ts": 1706084100000,
+      "curr": "EUR",
+      "event": "French Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "43.2",
+      "forecast": "42.5",
+      "previous": "42.1"
+    },
+    {
+      "date": "2024-01-24",
+      "time": "15:30",
+      "ts": 1706085000000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "45.4",
+      "forecast": "43.7",
+      "previous": "43.3"
+    },
+    {
+      "date": "2024-01-24",
+      "time": "16:30",
+      "ts": 1706088600000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "47.3",
+      "forecast": "46.7",
+      "previous": "46.2"
+    },
+    {
+      "date": "2024-01-24",
+      "time": "21:45",
+      "ts": 1706107500000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-01-24",
+      "time": "22:30",
+      "ts": 1706110200000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-01-25",
+      "time": "03:30",
+      "ts": 1706128200000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-01-25",
+      "time": "03:30",
+      "ts": 1706128200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "214K",
+      "forecast": "199K",
+      "previous": "189K"
+    },
+    {
+      "date": "2024-01-25",
+      "time": "20:15",
+      "ts": 1706188500000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "4.50%",
+      "forecast": "4.50%",
+      "previous": "4.50%"
+    },
+    {
+      "date": "2024-01-25",
+      "time": "20:30",
+      "ts": 1706189400000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "2.0%",
+      "previous": "4.9%"
+    },
+    {
+      "date": "2024-01-25",
+      "time": "20:45",
+      "ts": 1706190300000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-01-26",
+      "time": "20:30",
+      "ts": 1706275800000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "weekKey": "2024-W50",
+  "weekStart": "2024-12-09",
+  "weekEnd": "2024-12-15",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2024-12-10",
+      "time": "03:30",
+      "ts": 1733776200000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-12-10",
+      "time": "10:30",
+      "ts": 1733801400000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "4.35%",
+      "forecast": "4.35%",
+      "previous": "4.35%"
+    },
+    {
+      "date": "2024-12-11",
+      "time": "03:30",
+      "ts": 1733862600000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "3.25%",
+      "forecast": "3.25%",
+      "previous": "3.75%"
+    },
+    {
+      "date": "2024-12-11",
+      "time": "03:30",
+      "ts": 1733862600000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.7%",
+      "forecast": "2.7%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2024-12-11",
+      "time": "03:30",
+      "ts": 1733862600000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-12-11",
+      "time": "20:30",
+      "ts": 1733923800000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-12-11",
+      "time": "21:45",
+      "ts": 1733928300000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-12-11",
+      "time": "22:30",
+      "ts": 1733931000000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-12-12",
+      "time": "03:30",
+      "ts": 1733949000000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.9%",
+      "forecast": "4.2%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "2024-12-12",
+      "time": "03:30",
+      "ts": 1733949000000,
+      "curr": "CHF",
+      "event": "SNB Policy Rate",
+      "impact": "High",
+      "actual": "0.50%",
+      "forecast": "0.75%",
+      "previous": "1.00%"
+    },
+    {
+      "date": "2024-12-12",
+      "time": "03:30",
+      "ts": 1733949000000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-12-12",
+      "time": "03:30",
+      "ts": 1733949000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "242K",
+      "forecast": "221K",
+      "previous": "225K"
+    },
+    {
+      "date": "2024-12-12",
+      "time": "03:30",
+      "ts": 1733949000000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-12-12",
+      "time": "03:30",
+      "ts": 1733949000000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-12-12",
+      "time": "07:30",
+      "ts": 1733963400000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "35.6K",
+      "forecast": "26.0K",
+      "previous": "12.1K"
+    },
+    {
+      "date": "2024-12-12",
+      "time": "15:30",
+      "ts": 1733992200000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-12-12",
+      "time": "16:00",
+      "ts": 1733994000000,
+      "curr": "CHF",
+      "event": "SNB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-12-12",
+      "time": "20:15",
+      "ts": 1734009300000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "3.15%",
+      "forecast": "3.15%",
+      "previous": "3.40%"
+    },
+    {
+      "date": "2024-12-12",
+      "time": "20:45",
+      "ts": 1734011100000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-12-13",
+      "time": "03:30",
+      "ts": 1734035400000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "-0.1%"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "weekKey": "2019-W52",
+  "weekStart": "2019-12-23",
+  "weekEnd": "2019-12-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 1,
+  "events": [
+    {
+      "date": "2019-12-23",
+      "time": "20:30",
+      "ts": 1577107800000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    }
+  ]
+}

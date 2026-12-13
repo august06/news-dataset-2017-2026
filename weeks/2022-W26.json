@@ -1,0 +1,109 @@
+{
+  "weekKey": "2022-W26",
+  "weekStart": "2022-06-27",
+  "weekEnd": "2022-07-03",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2022-06-28",
+      "time": "21:00",
+      "ts": 1656424800000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "98.7",
+      "forecast": "100.0",
+      "previous": "103.2"
+    },
+    {
+      "date": "2022-06-29",
+      "time": "02:30",
+      "ts": 1656444600000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-06-29",
+      "time": "02:30",
+      "ts": 1656444600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-06-29",
+      "time": "20:00",
+      "ts": 1656507600000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-06-30",
+      "time": "02:29",
+      "ts": 1656530999000,
+      "curr": "ALL",
+      "event": "OPEC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-06-30",
+      "time": "02:30",
+      "ts": 1656531000000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2022-07-01",
+      "time": "02:29",
+      "ts": 1656617399000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-07-01",
+      "time": "16:00",
+      "ts": 1656666000000,
+      "curr": "EUR",
+      "event": "CPI Flash Estimate y/y",
+      "impact": "High",
+      "actual": "8.6%",
+      "forecast": "8.5%",
+      "previous": "8.1%"
+    },
+    {
+      "date": "2022-07-01",
+      "time": "21:00",
+      "ts": 1656684000000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "53.0",
+      "forecast": "54.6",
+      "previous": "56.1"
+    }
+  ]
+}

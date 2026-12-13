@@ -1,0 +1,76 @@
+{
+  "weekKey": "2022-W14",
+  "weekStart": "2022-04-04",
+  "weekEnd": "2022-04-10",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 6,
+  "events": [
+    {
+      "date": "2022-04-05",
+      "time": "02:30",
+      "ts": 1649100600000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-04-05",
+      "time": "11:30",
+      "ts": 1649133000000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "0.10%",
+      "forecast": "0.10%",
+      "previous": "0.10%"
+    },
+    {
+      "date": "2022-04-05",
+      "time": "21:00",
+      "ts": 1649167200000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "58.3",
+      "forecast": "58.6",
+      "previous": "56.5"
+    },
+    {
+      "date": "2022-04-07",
+      "time": "01:00",
+      "ts": 1649268000000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-04-08",
+      "time": "02:30",
+      "ts": 1649359800000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.3%",
+      "forecast": "5.4%",
+      "previous": "5.5%"
+    },
+    {
+      "date": "2022-04-08",
+      "time": "19:30",
+      "ts": 1649421000000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "72.5K",
+      "forecast": "77.5K",
+      "previous": "336.6K"
+    }
+  ]
+}

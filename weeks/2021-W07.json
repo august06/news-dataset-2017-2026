@@ -1,0 +1,120 @@
+{
+  "weekKey": "2021-W07",
+  "weekStart": "2021-02-15",
+  "weekEnd": "2021-02-21",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2021-02-17",
+      "time": "03:30",
+      "ts": 1613507400000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "5.9%",
+      "forecast": "1.1%",
+      "previous": "-1.8%"
+    },
+    {
+      "date": "2021-02-17",
+      "time": "03:30",
+      "ts": 1613507400000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "5.3%",
+      "forecast": "1.1%",
+      "previous": "-1.0%"
+    },
+    {
+      "date": "2021-02-17",
+      "time": "14:00",
+      "ts": 1613545200000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.6%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2021-02-18",
+      "time": "03:30",
+      "ts": 1613593800000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.4%",
+      "forecast": "6.5%",
+      "previous": "6.6%"
+    },
+    {
+      "date": "2021-02-18",
+      "time": "07:30",
+      "ts": 1613608200000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "29.1K",
+      "forecast": "30.2K",
+      "previous": "50.0K"
+    },
+    {
+      "date": "2021-02-19",
+      "time": "03:30",
+      "ts": 1613680200000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "45.9",
+      "forecast": "46.5",
+      "previous": "46.7"
+    },
+    {
+      "date": "2021-02-19",
+      "time": "03:30",
+      "ts": 1613680200000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-8.2%",
+      "forecast": "-3.0%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2021-02-19",
+      "time": "15:15",
+      "ts": 1613722500000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "43.6",
+      "forecast": "47.0",
+      "previous": "47.3"
+    },
+    {
+      "date": "2021-02-19",
+      "time": "15:30",
+      "ts": 1613723400000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "60.6",
+      "forecast": "56.6",
+      "previous": "57.1"
+    },
+    {
+      "date": "2021-02-19",
+      "time": "16:30",
+      "ts": 1613727000000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "49.7",
+      "forecast": "42.1",
+      "previous": "39.5"
+    }
+  ]
+}

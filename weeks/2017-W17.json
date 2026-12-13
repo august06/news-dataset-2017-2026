@@ -1,0 +1,241 @@
+{
+  "weekKey": "2017-W17",
+  "weekStart": "2017-04-24",
+  "weekEnd": "2017-04-30",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 21,
+  "events": [
+    {
+      "date": "2017-04-24",
+      "time": "02:29",
+      "ts": 1492975799000,
+      "curr": "EUR",
+      "event": "French Presidential Election",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-24",
+      "time": "15:00",
+      "ts": 1493020800000,
+      "curr": "EUR",
+      "event": "German ifo Business Climate",
+      "impact": "High",
+      "actual": "112.9",
+      "forecast": "112.4",
+      "previous": "112.4"
+    },
+    {
+      "date": "2017-04-25",
+      "time": "21:00",
+      "ts": 1493128800000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "120.3",
+      "forecast": "123.7",
+      "previous": "124.9"
+    },
+    {
+      "date": "2017-04-26",
+      "time": "02:30",
+      "ts": 1493148600000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2017-04-26",
+      "time": "08:30",
+      "ts": 1493170200000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.6%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2017-04-26",
+      "time": "19:30",
+      "ts": 1493209800000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.2%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2017-04-26",
+      "time": "21:30",
+      "ts": 1493217000000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-3.6M",
+      "forecast": "-1.1M",
+      "previous": "-1.0M"
+    },
+    {
+      "date": "2017-04-27",
+      "time": "02:30",
+      "ts": 1493235000000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-27",
+      "time": "02:30",
+      "ts": 1493235000000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-27",
+      "time": "02:30",
+      "ts": 1493235000000,
+      "curr": "JPY",
+      "event": "BOJ Policy Rate",
+      "impact": "High",
+      "actual": "-0.10%",
+      "forecast": "-0.10%",
+      "previous": "-0.10%"
+    },
+    {
+      "date": "2017-04-27",
+      "time": "02:30",
+      "ts": 1493235000000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "0.4%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2017-04-27",
+      "time": "02:30",
+      "ts": 1493235000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "257K",
+      "forecast": "241K",
+      "previous": "243K"
+    },
+    {
+      "date": "2017-04-27",
+      "time": "10:14",
+      "ts": 1493262840000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-27",
+      "time": "13:30",
+      "ts": 1493274600000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-27",
+      "time": "16:10",
+      "ts": 1493284200000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-27",
+      "time": "18:45",
+      "ts": 1493293500000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2017-04-27",
+      "time": "19:30",
+      "ts": 1493296200000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-28",
+      "time": "02:30",
+      "ts": 1493321400000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "1.3%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2017-04-28",
+      "time": "15:00",
+      "ts": 1493366400000,
+      "curr": "CHF",
+      "event": "SNB Chairman Jordan Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-28",
+      "time": "15:30",
+      "ts": 1493368200000,
+      "curr": "GBP",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2017-04-28",
+      "time": "19:30",
+      "ts": 1493382600000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "0.6%"
+    }
+  ]
+}

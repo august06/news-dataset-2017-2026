@@ -1,0 +1,65 @@
+{
+  "weekKey": "2020-W28",
+  "weekStart": "2020-07-06",
+  "weekEnd": "2020-07-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 5,
+  "events": [
+    {
+      "date": "2020-07-06",
+      "time": "21:00",
+      "ts": 1594044000000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "57.1",
+      "forecast": "50.0",
+      "previous": "45.4"
+    },
+    {
+      "date": "2020-07-07",
+      "time": "02:30",
+      "ts": 1594063800000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-07-07",
+      "time": "11:30",
+      "ts": 1594096200000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "0.25%",
+      "forecast": "0.25%",
+      "previous": "0.25%"
+    },
+    {
+      "date": "2020-07-10",
+      "time": "02:30",
+      "ts": 1594323000000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "12.3%",
+      "forecast": "12.0%",
+      "previous": "13.7%"
+    },
+    {
+      "date": "2020-07-10",
+      "time": "19:30",
+      "ts": 1594384200000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "952.9K",
+      "forecast": "700.0K",
+      "previous": "289.6K"
+    }
+  ]
+}

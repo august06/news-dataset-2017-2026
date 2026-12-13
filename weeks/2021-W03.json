@@ -1,0 +1,186 @@
+{
+  "weekKey": "2021-W03",
+  "weekStart": "2021-01-18",
+  "weekEnd": "2021-01-24",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 16,
+  "events": [
+    {
+      "date": "2021-01-18",
+      "time": "09:00",
+      "ts": 1610935200000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "6.5%",
+      "forecast": "6.2%",
+      "previous": "4.9%"
+    },
+    {
+      "date": "2021-01-20",
+      "time": "03:30",
+      "ts": 1611088200000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-20",
+      "time": "22:00",
+      "ts": 1611154800000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-20",
+      "time": "23:00",
+      "ts": 1611158400000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-20",
+      "time": "23:52",
+      "ts": 1611161520000,
+      "curr": "USD",
+      "event": "President Biden Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-21",
+      "time": "00:00",
+      "ts": 1611162000000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-21",
+      "time": "03:30",
+      "ts": 1611174600000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.6%",
+      "forecast": "6.7%",
+      "previous": "6.8%"
+    },
+    {
+      "date": "2021-01-21",
+      "time": "03:30",
+      "ts": 1611174600000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-21",
+      "time": "03:30",
+      "ts": 1611174600000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-21",
+      "time": "07:30",
+      "ts": 1611189000000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "50.0K",
+      "forecast": "50.0K",
+      "previous": "90.0K"
+    },
+    {
+      "date": "2021-01-21",
+      "time": "09:38",
+      "ts": 1611196680000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-21",
+      "time": "19:45",
+      "ts": 1611233100000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-22",
+      "time": "03:30",
+      "ts": 1611261000000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "46.8",
+      "forecast": "45.1",
+      "previous": "47.0"
+    },
+    {
+      "date": "2021-01-22",
+      "time": "04:45",
+      "ts": 1611265500000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.2%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2021-01-22",
+      "time": "15:15",
+      "ts": 1611303300000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "46.5",
+      "forecast": "48.3",
+      "previous": "49.1"
+    },
+    {
+      "date": "2021-01-22",
+      "time": "15:30",
+      "ts": 1611304200000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "57.0",
+      "forecast": "57.3",
+      "previous": "58.3"
+    }
+  ]
+}

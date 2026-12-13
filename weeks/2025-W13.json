@@ -1,0 +1,208 @@
+{
+  "weekKey": "2025-W13",
+  "weekStart": "2025-03-24",
+  "weekEnd": "2025-03-30",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2025-03-24",
+      "time": "02:30",
+      "ts": 1742758200000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "50.2",
+      "forecast": "52.3",
+      "previous": "51.1"
+    },
+    {
+      "date": "2025-03-24",
+      "time": "02:30",
+      "ts": 1742758200000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "46.6",
+      "forecast": "46.3",
+      "previous": "45.3"
+    },
+    {
+      "date": "2025-03-24",
+      "time": "02:30",
+      "ts": 1742758200000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "53.2",
+      "forecast": "51.2",
+      "previous": "51.0"
+    },
+    {
+      "date": "2025-03-24",
+      "time": "02:30",
+      "ts": 1742758200000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "54.3",
+      "forecast": "51.2",
+      "previous": "51.0"
+    },
+    {
+      "date": "2025-03-24",
+      "time": "14:15",
+      "ts": 1742800500000,
+      "curr": "EUR",
+      "event": "French Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "48.9",
+      "forecast": "46.2",
+      "previous": "45.8"
+    },
+    {
+      "date": "2025-03-24",
+      "time": "14:30",
+      "ts": 1742801400000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "48.3",
+      "forecast": "47.1",
+      "previous": "46.5"
+    },
+    {
+      "date": "2025-03-24",
+      "time": "15:30",
+      "ts": 1742805000000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "44.6",
+      "forecast": "47.3",
+      "previous": "46.9"
+    },
+    {
+      "date": "2025-03-24",
+      "time": "19:45",
+      "ts": 1742820300000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.8",
+      "forecast": "51.9",
+      "previous": "52.7"
+    },
+    {
+      "date": "2025-03-25",
+      "time": "00:00",
+      "ts": 1742835600000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-03-26",
+      "time": "06:30",
+      "ts": 1742945400000,
+      "curr": "AUD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.5%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "2025-03-26",
+      "time": "13:00",
+      "ts": 1742968800000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.8%",
+      "forecast": "3.0%",
+      "previous": "3.0%"
+    },
+    {
+      "date": "2025-03-26",
+      "time": "18:30",
+      "ts": 1742988600000,
+      "curr": "GBP",
+      "event": "Annual Budget Release",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-03-27",
+      "time": "02:00",
+      "ts": 1743015600000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-03-27",
+      "time": "02:30",
+      "ts": 1743017400000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "224K",
+      "forecast": "225K",
+      "previous": "225K"
+    },
+    {
+      "date": "2025-03-27",
+      "time": "18:30",
+      "ts": 1743075000000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.3%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2025-03-28",
+      "time": "02:30",
+      "ts": 1743103800000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "-0.3%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2025-03-28",
+      "time": "02:30",
+      "ts": 1743103800000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2025-03-28",
+      "time": "18:30",
+      "ts": 1743161400000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    }
+  ]
+}

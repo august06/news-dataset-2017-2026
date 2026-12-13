@@ -1,0 +1,175 @@
+{
+  "weekKey": "2023-W29",
+  "weekStart": "2023-07-17",
+  "weekEnd": "2023-07-23",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2023-07-17",
+      "time": "02:30",
+      "ts": 1689535800000,
+      "curr": "CNY",
+      "event": "Industrial Production y/y",
+      "impact": "High",
+      "actual": "4.4%",
+      "forecast": "2.5%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2023-07-17",
+      "time": "02:30",
+      "ts": 1689535800000,
+      "curr": "USD",
+      "event": "Empire State Manufacturing Index",
+      "impact": "High",
+      "actual": "1.1",
+      "forecast": "-3.5",
+      "previous": "6.6"
+    },
+    {
+      "date": "2023-07-17",
+      "time": "08:00",
+      "ts": 1689555600000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "6.3%",
+      "forecast": "7.1%",
+      "previous": "4.5%"
+    },
+    {
+      "date": "2023-07-18",
+      "time": "02:30",
+      "ts": 1689622200000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "3.9%",
+      "forecast": "3.7%",
+      "previous": "4.0%"
+    },
+    {
+      "date": "2023-07-18",
+      "time": "02:30",
+      "ts": 1689622200000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.6%",
+      "previous": "3.8%"
+    },
+    {
+      "date": "2023-07-18",
+      "time": "02:30",
+      "ts": 1689622200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2023-07-18",
+      "time": "02:30",
+      "ts": 1689622200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2023-07-18",
+      "time": "07:30",
+      "ts": 1689640200000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-07-18",
+      "time": "18:30",
+      "ts": 1689679800000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2023-07-19",
+      "time": "04:45",
+      "ts": 1689716700000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "1.1%",
+      "forecast": "0.9%",
+      "previous": "1.2%"
+    },
+    {
+      "date": "2023-07-19",
+      "time": "12:00",
+      "ts": 1689742800000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "7.9%",
+      "forecast": "8.2%",
+      "previous": "8.7%"
+    },
+    {
+      "date": "2023-07-19",
+      "time": "18:30",
+      "ts": 1689766200000,
+      "curr": "USD",
+      "event": "Housing Starts",
+      "impact": "High",
+      "actual": "1.43M",
+      "forecast": "1.48M",
+      "previous": "1.56M"
+    },
+    {
+      "date": "2023-07-20",
+      "time": "02:30",
+      "ts": 1689795000000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.6%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2023-07-20",
+      "time": "07:30",
+      "ts": 1689813000000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "32.6K",
+      "forecast": "15.4K",
+      "previous": "76.5K"
+    },
+    {
+      "date": "2023-07-20",
+      "time": "18:30",
+      "ts": 1689852600000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "228K",
+      "forecast": "239K",
+      "previous": "237K"
+    }
+  ]
+}

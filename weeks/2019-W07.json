@@ -1,0 +1,219 @@
+{
+  "weekKey": "2019-W07",
+  "weekStart": "2019-02-11",
+  "weekEnd": "2019-02-17",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 19,
+  "events": [
+    {
+      "date": "2019-02-11",
+      "time": "03:30",
+      "ts": 1549830600000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "-0.7%",
+      "forecast": "0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2019-02-11",
+      "time": "03:30",
+      "ts": 1549830600000,
+      "curr": "GBP",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2019-02-11",
+      "time": "16:30",
+      "ts": 1549877400000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "0.0%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2019-02-12",
+      "time": "09:00",
+      "ts": 1549936800000,
+      "curr": "NZD",
+      "event": "Inflation Expectations q/q",
+      "impact": "High",
+      "actual": "2.02%",
+      "forecast": "",
+      "previous": "2.03%"
+    },
+    {
+      "date": "2019-02-12",
+      "time": "20:00",
+      "ts": 1549976400000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-02-13",
+      "time": "00:45",
+      "ts": 1549993500000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-02-13",
+      "time": "03:30",
+      "ts": 1550003400000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-02-13",
+      "time": "03:30",
+      "ts": 1550003400000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-02-13",
+      "time": "03:30",
+      "ts": 1550003400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.6%",
+      "forecast": "1.5%",
+      "previous": "1.9%"
+    },
+    {
+      "date": "2019-02-13",
+      "time": "03:30",
+      "ts": 1550003400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2019-02-13",
+      "time": "08:00",
+      "ts": 1550019600000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2019-02-13",
+      "time": "09:00",
+      "ts": 1550023200000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-02-13",
+      "time": "16:30",
+      "ts": 1550050200000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.8%",
+      "forecast": "1.9%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2019-02-13",
+      "time": "20:30",
+      "ts": 1550064600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2019-02-14",
+      "time": "02:10",
+      "ts": 1550085000000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-02-14",
+      "time": "03:30",
+      "ts": 1550089800000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-1.8%",
+      "forecast": "0.0%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2019-02-14",
+      "time": "03:30",
+      "ts": 1550089800000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-1.2%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-02-14",
+      "time": "03:30",
+      "ts": 1550089800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2019-02-15",
+      "time": "16:30",
+      "ts": 1550223000000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.2%",
+      "previous": "-0.7%"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "weekKey": "2019-W13",
+  "weekStart": "2019-03-25",
+  "weekEnd": "2019-03-31",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2019-03-26",
+      "time": "21:00",
+      "ts": 1553608800000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "124.1",
+      "forecast": "132.1",
+      "previous": "131.4"
+    },
+    {
+      "date": "2019-03-27",
+      "time": "08:00",
+      "ts": 1553648400000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-27",
+      "time": "15:00",
+      "ts": 1553673600000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-28",
+      "time": "07:00",
+      "ts": 1553731200000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-38.0",
+      "forecast": "",
+      "previous": "-30.9"
+    },
+    {
+      "date": "2019-03-28",
+      "time": "19:30",
+      "ts": 1553776200000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "2.2%",
+      "forecast": "2.4%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2019-03-29",
+      "time": "03:00",
+      "ts": 1553803200000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-29",
+      "time": "16:30",
+      "ts": 1553851800000,
+      "curr": "GBP",
+      "event": "Current Account",
+      "impact": "High",
+      "actual": "-23.7B",
+      "forecast": "-22.9B",
+      "previous": "-23.0B"
+    },
+    {
+      "date": "2019-03-29",
+      "time": "19:30",
+      "ts": 1553862600000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2019-03-29",
+      "time": "21:42",
+      "ts": 1553870520000,
+      "curr": "GBP",
+      "event": "Parliament Brexit Vote",
+      "impact": "High",
+      "actual": "Reject",
+      "forecast": "Reject",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-31",
+      "time": "02:30",
+      "ts": 1553974200000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.5",
+      "forecast": "49.6",
+      "previous": "49.2"
+    }
+  ]
+}

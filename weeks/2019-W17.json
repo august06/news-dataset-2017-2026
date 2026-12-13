@@ -1,0 +1,142 @@
+{
+  "weekKey": "2019-W17",
+  "weekStart": "2019-04-22",
+  "weekEnd": "2019-04-28",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 12,
+  "events": [
+    {
+      "date": "2019-04-24",
+      "time": "02:30",
+      "ts": 1556047800000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-04-24",
+      "time": "02:30",
+      "ts": 1556047800000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2019-04-24",
+      "time": "02:30",
+      "ts": 1556047800000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-24",
+      "time": "08:30",
+      "ts": 1556069400000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.2%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2019-04-24",
+      "time": "21:00",
+      "ts": 1556114400000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-24",
+      "time": "22:15",
+      "ts": 1556118900000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-25",
+      "time": "02:30",
+      "ts": 1556134200000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-25",
+      "time": "10:27",
+      "ts": 1556162820000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-25",
+      "time": "13:32",
+      "ts": 1556173920000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-25",
+      "time": "19:30",
+      "ts": 1556195400000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2019-04-26",
+      "time": "15:00",
+      "ts": 1556265600000,
+      "curr": "CHF",
+      "event": "SNB Chairman Jordan Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-26",
+      "time": "19:30",
+      "ts": 1556281800000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "3.2%",
+      "forecast": "2.2%",
+      "previous": "2.2%"
+    }
+  ]
+}

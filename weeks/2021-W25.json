@@ -1,0 +1,109 @@
+{
+  "weekKey": "2021-W25",
+  "weekStart": "2021-06-21",
+  "weekEnd": "2021-06-27",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2021-06-21",
+      "time": "21:15",
+      "ts": 1624284900000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-06-23",
+      "time": "01:00",
+      "ts": 1624384800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-06-23",
+      "time": "02:30",
+      "ts": 1624390200000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "58.1",
+      "forecast": "55.8",
+      "previous": "52.8"
+    },
+    {
+      "date": "2021-06-23",
+      "time": "02:30",
+      "ts": 1624390200000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "64.8",
+      "forecast": "70.0",
+      "previous": "70.4"
+    },
+    {
+      "date": "2021-06-23",
+      "time": "14:30",
+      "ts": 1624433400000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "64.9",
+      "forecast": "63.0",
+      "previous": "64.4"
+    },
+    {
+      "date": "2021-06-23",
+      "time": "20:45",
+      "ts": 1624455900000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "62.6",
+      "forecast": "61.5",
+      "previous": "62.1"
+    },
+    {
+      "date": "2021-06-24",
+      "time": "02:30",
+      "ts": 1624476600000,
+      "curr": "GBP",
+      "event": "MPC Asset Purchase Facility Votes",
+      "impact": "High",
+      "actual": "0-1-8",
+      "forecast": "0-1-8",
+      "previous": "0-1-8"
+    },
+    {
+      "date": "2021-06-24",
+      "time": "02:30",
+      "ts": 1624476600000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-06-24",
+      "time": "18:00",
+      "ts": 1624532400000,
+      "curr": "GBP",
+      "event": "Asset Purchase Facility",
+      "impact": "High",
+      "actual": "875B",
+      "forecast": "875B",
+      "previous": "875B"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "weekKey": "2021-W37",
+  "weekStart": "2021-09-13",
+  "weekEnd": "2021-09-19",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2021-09-14",
+      "time": "02:30",
+      "ts": 1631561400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "5.3%",
+      "forecast": "5.3%",
+      "previous": "5.4%"
+    },
+    {
+      "date": "2021-09-14",
+      "time": "02:30",
+      "ts": 1631561400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2021-09-14",
+      "time": "02:30",
+      "ts": 1631561400000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2021-09-14",
+      "time": "09:45",
+      "ts": 1631587500000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-15",
+      "time": "13:00",
+      "ts": 1631685600000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.2%",
+      "forecast": "2.9%",
+      "previous": "2.0%"
+    },
+    {
+      "date": "2021-09-15",
+      "time": "19:30",
+      "ts": 1631709000000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.1%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2021-09-16",
+      "time": "02:30",
+      "ts": 1631734200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.5%",
+      "forecast": "5.0%",
+      "previous": "4.6%"
+    },
+    {
+      "date": "2021-09-16",
+      "time": "02:30",
+      "ts": 1631734200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.8%",
+      "forecast": "-0.1%",
+      "previous": "-1.0%"
+    },
+    {
+      "date": "2021-09-16",
+      "time": "02:30",
+      "ts": 1631734200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "-0.7%",
+      "previous": "-1.8%"
+    },
+    {
+      "date": "2021-09-16",
+      "time": "05:45",
+      "ts": 1631745900000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "2.8%",
+      "forecast": "1.1%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2021-09-16",
+      "time": "08:30",
+      "ts": 1631755800000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-146.3K",
+      "forecast": "-78.5K",
+      "previous": "3.1K"
+    }
+  ]
+}

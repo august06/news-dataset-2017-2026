@@ -1,0 +1,164 @@
+{
+  "weekKey": "2020-W36",
+  "weekStart": "2020-08-31",
+  "weekEnd": "2020-09-06",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2020-09-01",
+      "time": "02:30",
+      "ts": 1598902200000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-01",
+      "time": "11:30",
+      "ts": 1598934600000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "0.25%",
+      "forecast": "0.25%",
+      "previous": "0.25%"
+    },
+    {
+      "date": "2020-09-01",
+      "time": "21:00",
+      "ts": 1598968800000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "56.0",
+      "forecast": "54.6",
+      "previous": "54.2"
+    },
+    {
+      "date": "2020-09-02",
+      "time": "07:30",
+      "ts": 1599006600000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-02",
+      "time": "08:30",
+      "ts": 1599010200000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "-7.0%",
+      "forecast": "-6.0%",
+      "previous": "-0.3%"
+    },
+    {
+      "date": "2020-09-02",
+      "time": "19:15",
+      "ts": 1599048900000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "428K",
+      "forecast": "1250K",
+      "previous": "212K"
+    },
+    {
+      "date": "2020-09-02",
+      "time": "20:30",
+      "ts": 1599053400000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-03",
+      "time": "02:30",
+      "ts": 1599075000000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "56.9",
+      "forecast": "57.0",
+      "previous": "58.1"
+    },
+    {
+      "date": "2020-09-03",
+      "time": "21:00",
+      "ts": 1599141600000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-04",
+      "time": "02:30",
+      "ts": 1599161400000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "10.2%",
+      "forecast": "10.1%",
+      "previous": "10.9%"
+    },
+    {
+      "date": "2020-09-04",
+      "time": "02:30",
+      "ts": 1599161400000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "8.4%",
+      "forecast": "9.8%",
+      "previous": "10.2%"
+    },
+    {
+      "date": "2020-09-04",
+      "time": "02:30",
+      "ts": 1599161400000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "1371K",
+      "forecast": "1375K",
+      "previous": "1734K"
+    },
+    {
+      "date": "2020-09-04",
+      "time": "02:30",
+      "ts": 1599161400000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.0%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2020-09-04",
+      "time": "19:30",
+      "ts": 1599222600000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "245.8K",
+      "forecast": "262.5K",
+      "previous": "418.5K"
+    }
+  ]
+}

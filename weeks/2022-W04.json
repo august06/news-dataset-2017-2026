@@ -1,0 +1,164 @@
+{
+  "weekKey": "2022-W04",
+  "weekStart": "2022-01-24",
+  "weekEnd": "2022-01-30",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2022-01-24",
+      "time": "03:30",
+      "ts": 1642969800000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "52.2",
+      "forecast": "47.9",
+      "previous": "48.7"
+    },
+    {
+      "date": "2022-01-24",
+      "time": "15:30",
+      "ts": 1643013000000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "60.5",
+      "forecast": "56.9",
+      "previous": "57.4"
+    },
+    {
+      "date": "2022-01-25",
+      "time": "03:30",
+      "ts": 1643056200000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.7%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2022-01-25",
+      "time": "07:30",
+      "ts": 1643070600000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "1.3%",
+      "forecast": "1.0%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2022-01-26",
+      "time": "03:30",
+      "ts": 1643142600000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "0.25%",
+      "forecast": "0.25%",
+      "previous": "0.25%"
+    },
+    {
+      "date": "2022-01-26",
+      "time": "03:30",
+      "ts": 1643142600000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-01-26",
+      "time": "03:30",
+      "ts": 1643142600000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-01-26",
+      "time": "22:00",
+      "ts": 1643209200000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-01-26",
+      "time": "23:00",
+      "ts": 1643212800000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-01-27",
+      "time": "02:00",
+      "ts": 1643223600000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "<0.25%",
+      "forecast": "<0.25%",
+      "previous": "<0.25%"
+    },
+    {
+      "date": "2022-01-27",
+      "time": "02:30",
+      "ts": 1643225400000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-01-27",
+      "time": "04:45",
+      "ts": 1643233500000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "1.3%",
+      "previous": "2.2%"
+    },
+    {
+      "date": "2022-01-27",
+      "time": "20:30",
+      "ts": 1643290200000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "6.9%",
+      "forecast": "5.3%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2022-01-28",
+      "time": "20:30",
+      "ts": 1643376600000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    }
+  ]
+}

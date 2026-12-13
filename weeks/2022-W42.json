@@ -1,0 +1,120 @@
+{
+  "weekKey": "2022-W42",
+  "weekStart": "2022-10-17",
+  "weekEnd": "2022-10-23",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2022-10-17",
+      "time": "19:30",
+      "ts": 1666009800000,
+      "curr": "USD",
+      "event": "Empire State Manufacturing Index",
+      "impact": "High",
+      "actual": "-9.1",
+      "forecast": "-4.3",
+      "previous": "-1.5"
+    },
+    {
+      "date": "2022-10-18",
+      "time": "04:45",
+      "ts": 1666043100000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "2.2%",
+      "forecast": "1.5%",
+      "previous": "1.7%"
+    },
+    {
+      "date": "2022-10-18",
+      "time": "07:30",
+      "ts": 1666053000000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-10-19",
+      "time": "03:30",
+      "ts": 1666125000000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "5.2%",
+      "forecast": "5.1%",
+      "previous": "5.2%"
+    },
+    {
+      "date": "2022-10-19",
+      "time": "03:30",
+      "ts": 1666125000000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "4.7%",
+      "forecast": "4.8%",
+      "previous": "4.7%"
+    },
+    {
+      "date": "2022-10-19",
+      "time": "13:00",
+      "ts": 1666159200000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "10.1%",
+      "forecast": "10.0%",
+      "previous": "9.9%"
+    },
+    {
+      "date": "2022-10-19",
+      "time": "19:30",
+      "ts": 1666182600000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "-0.1%",
+      "previous": "-0.3%"
+    },
+    {
+      "date": "2022-10-20",
+      "time": "03:30",
+      "ts": 1666211400000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.5%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2022-10-20",
+      "time": "07:30",
+      "ts": 1666225800000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "0.9K",
+      "forecast": "25.0K",
+      "previous": "36.3K"
+    },
+    {
+      "date": "2022-10-20",
+      "time": "19:30",
+      "ts": 1666269000000,
+      "curr": "USD",
+      "event": "Philly Fed Manufacturing Index",
+      "impact": "High",
+      "actual": "-8.7",
+      "forecast": "-5.0",
+      "previous": "-9.9"
+    }
+  ]
+}

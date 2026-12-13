@@ -1,0 +1,208 @@
+{
+  "weekKey": "2020-W51",
+  "weekStart": "2020-12-14",
+  "weekEnd": "2020-12-20",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2020-12-16",
+      "time": "03:30",
+      "ts": 1608064200000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "47.7",
+      "forecast": "44.1",
+      "previous": "46.0"
+    },
+    {
+      "date": "2020-12-16",
+      "time": "03:30",
+      "ts": 1608064200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-1.1%",
+      "forecast": "-0.3%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2020-12-16",
+      "time": "03:30",
+      "ts": 1608064200000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-16",
+      "time": "03:30",
+      "ts": 1608064200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.9%",
+      "forecast": "0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2020-12-16",
+      "time": "15:15",
+      "ts": 1608106500000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "49.2",
+      "forecast": "39.9",
+      "previous": "38.8"
+    },
+    {
+      "date": "2020-12-16",
+      "time": "15:30",
+      "ts": 1608107400000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "58.6",
+      "forecast": "56.4",
+      "previous": "57.8"
+    },
+    {
+      "date": "2020-12-16",
+      "time": "21:45",
+      "ts": 1608129900000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "56.5",
+      "forecast": "55.9",
+      "previous": "56.7"
+    },
+    {
+      "date": "2020-12-17",
+      "time": "02:00",
+      "ts": 1608145200000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-17",
+      "time": "02:30",
+      "ts": 1608147000000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-17",
+      "time": "03:30",
+      "ts": 1608150600000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.8%",
+      "forecast": "7.0%",
+      "previous": "7.0%"
+    },
+    {
+      "date": "2020-12-17",
+      "time": "03:30",
+      "ts": 1608150600000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "0.10%",
+      "forecast": "0.10%",
+      "previous": "0.10%"
+    },
+    {
+      "date": "2020-12-17",
+      "time": "03:30",
+      "ts": 1608150600000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-0-9",
+      "forecast": "0-0-9",
+      "previous": "0-0-9"
+    },
+    {
+      "date": "2020-12-17",
+      "time": "04:45",
+      "ts": 1608155100000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "14.0%",
+      "forecast": "12.9%",
+      "previous": "-11.0%"
+    },
+    {
+      "date": "2020-12-17",
+      "time": "07:30",
+      "ts": 1608165000000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "90.0K",
+      "forecast": "40.9K",
+      "previous": "180.4K"
+    },
+    {
+      "date": "2020-12-17",
+      "time": "15:30",
+      "ts": 1608193800000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-17",
+      "time": "16:00",
+      "ts": 1608195600000,
+      "curr": "CHF",
+      "event": "SNB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-17",
+      "time": "19:00",
+      "ts": 1608206400000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-18",
+      "time": "10:13",
+      "ts": 1608261180000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

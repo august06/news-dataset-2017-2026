@@ -1,0 +1,131 @@
+{
+  "weekKey": "2024-W13",
+  "weekStart": "2024-03-25",
+  "weekEnd": "2024-03-31",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2024-03-26",
+      "time": "20:00",
+      "ts": 1711458000000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "104.7",
+      "forecast": "106.9",
+      "previous": "104.8"
+    },
+    {
+      "date": "2024-03-27",
+      "time": "06:30",
+      "ts": 1711495800000,
+      "curr": "AUD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.5%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2024-03-28",
+      "time": "02:30",
+      "ts": 1711567800000,
+      "curr": "USD",
+      "event": "Revised UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "79.4",
+      "forecast": "76.5",
+      "previous": "76.5"
+    },
+    {
+      "date": "2024-03-28",
+      "time": "02:30",
+      "ts": 1711567800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "210K",
+      "forecast": "212K",
+      "previous": "212K"
+    },
+    {
+      "date": "2024-03-28",
+      "time": "02:30",
+      "ts": 1711567800000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.2%",
+      "previous": "3.2%"
+    },
+    {
+      "date": "2024-03-28",
+      "time": "04:00",
+      "ts": 1711573200000,
+      "curr": "USD",
+      "event": "FOMC Member Waller Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-03-28",
+      "time": "18:30",
+      "ts": 1711625400000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.4%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2024-03-28",
+      "time": "20:00",
+      "ts": 1711630800000,
+      "curr": "USD",
+      "event": "Pending Home Sales m/m",
+      "impact": "High",
+      "actual": "1.6%",
+      "forecast": "1.4%",
+      "previous": "-4.7%"
+    },
+    {
+      "date": "2024-03-29",
+      "time": "18:30",
+      "ts": 1711711800000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2024-03-29",
+      "time": "21:30",
+      "ts": 1711722600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-03-31",
+      "time": "07:30",
+      "ts": 1711845000000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.8",
+      "forecast": "50.1",
+      "previous": "49.1"
+    }
+  ]
+}

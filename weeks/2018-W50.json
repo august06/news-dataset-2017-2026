@@ -1,0 +1,186 @@
+{
+  "weekKey": "2018-W50",
+  "weekStart": "2018-12-10",
+  "weekEnd": "2018-12-16",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 16,
+  "events": [
+    {
+      "date": "2018-12-10",
+      "time": "03:30",
+      "ts": 1544387400000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2018-12-10",
+      "time": "03:30",
+      "ts": 1544387400000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "-0.9%",
+      "forecast": "0.0%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2018-12-10",
+      "time": "22:30",
+      "ts": 1544455800000,
+      "curr": "GBP",
+      "event": "Prime Minister May Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-12-11",
+      "time": "16:30",
+      "ts": 1544520600000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "3.0%",
+      "previous": "3.1%"
+    },
+    {
+      "date": "2018-12-11",
+      "time": "20:30",
+      "ts": 1544535000000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.0%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2018-12-12",
+      "time": "02:15",
+      "ts": 1544555700000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-12-12",
+      "time": "03:30",
+      "ts": 1544560200000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2018-12-12",
+      "time": "03:30",
+      "ts": 1544560200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.0%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2018-12-12",
+      "time": "03:30",
+      "ts": 1544560200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.2%",
+      "forecast": "2.2%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "2018-12-13",
+      "time": "03:30",
+      "ts": 1544646600000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-12-13",
+      "time": "03:30",
+      "ts": 1544646600000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-12-13",
+      "time": "15:30",
+      "ts": 1544689800000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-12-13",
+      "time": "16:00",
+      "ts": 1544691600000,
+      "curr": "CHF",
+      "event": "SNB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-12-13",
+      "time": "19:45",
+      "ts": 1544705100000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2018-12-14",
+      "time": "03:30",
+      "ts": 1544733000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.1%",
+      "previous": "1.1%"
+    },
+    {
+      "date": "2018-12-14",
+      "time": "20:30",
+      "ts": 1544794200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "1.0%"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "weekKey": "2018-W39",
+  "weekStart": "2018-09-24",
+  "weekEnd": "2018-09-30",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 19,
+  "events": [
+    {
+      "date": "2018-09-24",
+      "time": "20:00",
+      "ts": 1537794000000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-09-25",
+      "time": "12:35",
+      "ts": 1537853700000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-09-25",
+      "time": "21:00",
+      "ts": 1537884000000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "138.4",
+      "forecast": "132.2",
+      "previous": "134.7"
+    },
+    {
+      "date": "2018-09-26",
+      "time": "03:30",
+      "ts": 1537907400000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-09-26",
+      "time": "03:30",
+      "ts": 1537907400000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-09-26",
+      "time": "08:00",
+      "ts": 1537923600000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-38.3",
+      "forecast": "",
+      "previous": "-50.3"
+    },
+    {
+      "date": "2018-09-26",
+      "time": "21:30",
+      "ts": 1537972200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "1.9M",
+      "forecast": "-0.7M",
+      "previous": "-2.1M"
+    },
+    {
+      "date": "2018-09-27",
+      "time": "01:00",
+      "ts": 1537984800000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "2.25%",
+      "forecast": "2.25%",
+      "previous": "2.00%"
+    },
+    {
+      "date": "2018-09-27",
+      "time": "01:30",
+      "ts": 1537986600000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-09-27",
+      "time": "03:30",
+      "ts": 1537993800000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-09-27",
+      "time": "03:30",
+      "ts": 1537993800000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "4.2%",
+      "previous": "4.2%"
+    },
+    {
+      "date": "2018-09-27",
+      "time": "04:00",
+      "ts": 1537995600000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2018-09-27",
+      "time": "19:30",
+      "ts": 1538051400000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.4%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-09-27",
+      "time": "20:30",
+      "ts": 1538055000000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-09-27",
+      "time": "21:00",
+      "ts": 1538056800000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-09-28",
+      "time": "03:30",
+      "ts": 1538080200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-09-28",
+      "time": "04:45",
+      "ts": 1538084700000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-09-28",
+      "time": "15:30",
+      "ts": 1538123400000,
+      "curr": "GBP",
+      "event": "Current Account",
+      "impact": "High",
+      "actual": "-20.3B",
+      "forecast": "-19.4B",
+      "previous": "-15.7B"
+    },
+    {
+      "date": "2018-09-28",
+      "time": "19:30",
+      "ts": 1538137800000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.1%",
+      "previous": "0.0%"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "weekKey": "2019-W15",
+  "weekStart": "2019-04-08",
+  "weekEnd": "2019-04-14",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2019-04-10",
+      "time": "02:30",
+      "ts": 1554838200000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-10",
+      "time": "02:30",
+      "ts": 1554838200000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.2%",
+      "previous": "1.1%"
+    },
+    {
+      "date": "2019-04-10",
+      "time": "02:30",
+      "ts": 1554838200000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-04-10",
+      "time": "02:30",
+      "ts": 1554838200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2019-04-10",
+      "time": "02:30",
+      "ts": 1554838200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.9%",
+      "forecast": "1.8%",
+      "previous": "1.5%"
+    },
+    {
+      "date": "2019-04-10",
+      "time": "15:30",
+      "ts": 1554885000000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2019-04-10",
+      "time": "18:45",
+      "ts": 1554896700000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2019-04-10",
+      "time": "19:30",
+      "ts": 1554899400000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-11",
+      "time": "01:00",
+      "ts": 1554919200000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-11",
+      "time": "02:30",
+      "ts": 1554924600000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-04-11",
+      "time": "08:30",
+      "ts": 1554946200000,
+      "curr": "CNY",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "2.3%",
+      "previous": "1.5%"
+    },
+    {
+      "date": "2019-04-12",
+      "time": "14:31",
+      "ts": 1555054260000,
+      "curr": "CNY",
+      "event": "Trade Balance",
+      "impact": "High",
+      "actual": "221B",
+      "forecast": "2B",
+      "previous": "34B"
+    },
+    {
+      "date": "2019-04-12",
+      "time": "23:30",
+      "ts": 1555086600000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

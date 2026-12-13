@@ -1,0 +1,230 @@
+{
+  "weekKey": "2020-W11",
+  "weekStart": "2020-03-09",
+  "weekEnd": "2020-03-15",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2020-03-10",
+      "time": "05:34",
+      "ts": 1583793240000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-10",
+      "time": "08:00",
+      "ts": 1583802000000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-11",
+      "time": "03:30",
+      "ts": 1583872200000,
+      "curr": "GBP",
+      "event": "Annual Budget Release",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-11",
+      "time": "03:30",
+      "ts": 1583872200000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-9-0",
+      "forecast": "",
+      "previous": "0-2-7"
+    },
+    {
+      "date": "2020-03-11",
+      "time": "03:30",
+      "ts": 1583872200000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "0.25%",
+      "forecast": "",
+      "previous": "0.75%"
+    },
+    {
+      "date": "2020-03-11",
+      "time": "03:30",
+      "ts": 1583872200000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2020-03-11",
+      "time": "03:30",
+      "ts": 1583872200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "2.2%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "2020-03-11",
+      "time": "03:30",
+      "ts": 1583872200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.0%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2020-03-11",
+      "time": "14:00",
+      "ts": 1583910000000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-11",
+      "time": "16:00",
+      "ts": 1583917200000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-11",
+      "time": "21:00",
+      "ts": 1583935200000,
+      "curr": "USD",
+      "event": "Treasury Sec Mnuchin Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-12",
+      "time": "03:30",
+      "ts": 1583958600000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-12",
+      "time": "08:00",
+      "ts": 1583974800000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-12",
+      "time": "19:45",
+      "ts": 1584017100000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2020-03-12",
+      "time": "20:30",
+      "ts": 1584019800000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-13",
+      "time": "03:30",
+      "ts": 1584045000000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "0.75%",
+      "forecast": "",
+      "previous": "1.25%"
+    },
+    {
+      "date": "2020-03-14",
+      "time": "01:08",
+      "ts": 1584122880000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-14",
+      "time": "01:13",
+      "ts": 1584123180000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-14",
+      "time": "02:30",
+      "ts": 1584127800000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-15",
+      "time": "03:30",
+      "ts": 1584217800000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

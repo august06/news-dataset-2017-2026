@@ -1,0 +1,230 @@
+{
+  "weekKey": "2023-W15",
+  "weekStart": "2023-04-10",
+  "weekEnd": "2023-04-16",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2023-04-12",
+      "time": "02:30",
+      "ts": 1681241400000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-12",
+      "time": "02:30",
+      "ts": 1681241400000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "4.50%",
+      "forecast": "4.50%",
+      "previous": "4.50%"
+    },
+    {
+      "date": "2023-04-12",
+      "time": "02:30",
+      "ts": 1681241400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "5.0%",
+      "forecast": "5.1%",
+      "previous": "6.0%"
+    },
+    {
+      "date": "2023-04-12",
+      "time": "02:30",
+      "ts": 1681241400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2023-04-12",
+      "time": "18:30",
+      "ts": 1681299000000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2023-04-12",
+      "time": "19:00",
+      "ts": 1681300800000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-12",
+      "time": "20:00",
+      "ts": 1681304400000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-12",
+      "time": "21:00",
+      "ts": 1681308000000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-13",
+      "time": "00:00",
+      "ts": 1681318800000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-13",
+      "time": "01:15",
+      "ts": 1681323300000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-13",
+      "time": "02:30",
+      "ts": 1681327800000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.6%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2023-04-13",
+      "time": "02:30",
+      "ts": 1681327800000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2023-04-13",
+      "time": "02:30",
+      "ts": 1681327800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "-0.5%",
+      "forecast": "0.0%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2023-04-13",
+      "time": "02:30",
+      "ts": 1681327800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "239K",
+      "forecast": "233K",
+      "previous": "228K"
+    },
+    {
+      "date": "2023-04-13",
+      "time": "07:30",
+      "ts": 1681345800000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "53.0K",
+      "forecast": "20.8K",
+      "previous": "63.6K"
+    },
+    {
+      "date": "2023-04-13",
+      "time": "18:30",
+      "ts": 1681385400000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2023-04-13",
+      "time": "19:00",
+      "ts": 1681387200000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-14",
+      "time": "02:30",
+      "ts": 1681414200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.8%",
+      "forecast": "-0.4%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2023-04-14",
+      "time": "02:30",
+      "ts": 1681414200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-1.0%",
+      "forecast": "-0.4%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2023-04-14",
+      "time": "20:00",
+      "ts": 1681477200000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "63.5",
+      "forecast": "62.0",
+      "previous": "62.0"
+    }
+  ]
+}

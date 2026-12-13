@@ -1,0 +1,230 @@
+{
+  "weekKey": "2024-W21",
+  "weekStart": "2024-05-20",
+  "weekEnd": "2024-05-26",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2024-05-21",
+      "time": "02:30",
+      "ts": 1716233400000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "2.7%",
+      "previous": "2.9%"
+    },
+    {
+      "date": "2024-05-21",
+      "time": "02:30",
+      "ts": 1716233400000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "2.9%",
+      "forecast": "2.9%",
+      "previous": "3.2%"
+    },
+    {
+      "date": "2024-05-21",
+      "time": "18:30",
+      "ts": 1716291000000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2024-05-21",
+      "time": "23:00",
+      "ts": 1716307200000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-22",
+      "time": "02:30",
+      "ts": 1716319800000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-22",
+      "time": "02:30",
+      "ts": 1716319800000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-22",
+      "time": "08:00",
+      "ts": 1716339600000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "5.50%",
+      "forecast": "5.50%",
+      "previous": "5.50%"
+    },
+    {
+      "date": "2024-05-22",
+      "time": "12:00",
+      "ts": 1716354000000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "2.1%",
+      "previous": "3.2%"
+    },
+    {
+      "date": "2024-05-23",
+      "time": "00:00",
+      "ts": 1716397200000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-23",
+      "time": "02:30",
+      "ts": 1716406200000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "49.4",
+      "forecast": "51.8",
+      "previous": "51.3"
+    },
+    {
+      "date": "2024-05-23",
+      "time": "02:30",
+      "ts": 1716406200000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "53.9",
+      "forecast": "53.5",
+      "previous": "53.2"
+    },
+    {
+      "date": "2024-05-23",
+      "time": "02:30",
+      "ts": 1716406200000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "52.9",
+      "forecast": "54.7",
+      "previous": "55.0"
+    },
+    {
+      "date": "2024-05-23",
+      "time": "02:30",
+      "ts": 1716406200000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "54.8",
+      "forecast": "51.2",
+      "previous": "51.3"
+    },
+    {
+      "date": "2024-05-23",
+      "time": "02:30",
+      "ts": 1716406200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "215K",
+      "forecast": "220K",
+      "previous": "223K"
+    },
+    {
+      "date": "2024-05-23",
+      "time": "13:15",
+      "ts": 1716444900000,
+      "curr": "EUR",
+      "event": "French Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "46.7",
+      "forecast": "45.8",
+      "previous": "45.3"
+    },
+    {
+      "date": "2024-05-23",
+      "time": "13:30",
+      "ts": 1716445800000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "45.4",
+      "forecast": "43.4",
+      "previous": "42.5"
+    },
+    {
+      "date": "2024-05-23",
+      "time": "14:30",
+      "ts": 1716449400000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "51.3",
+      "forecast": "49.5",
+      "previous": "49.1"
+    },
+    {
+      "date": "2024-05-23",
+      "time": "19:45",
+      "ts": 1716468300000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.9",
+      "forecast": "50.0",
+      "previous": "50.0"
+    },
+    {
+      "date": "2024-05-24",
+      "time": "02:30",
+      "ts": 1716492600000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-2.3%",
+      "forecast": "-0.5%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2024-05-24",
+      "time": "20:00",
+      "ts": 1716555600000,
+      "curr": "USD",
+      "event": "Revised UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "69.1",
+      "forecast": "67.8",
+      "previous": "67.4"
+    }
+  ]
+}

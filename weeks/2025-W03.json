@@ -1,0 +1,153 @@
+{
+  "weekKey": "2025-W03",
+  "weekStart": "2025-01-13",
+  "weekEnd": "2025-01-19",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2025-01-14",
+      "time": "03:30",
+      "ts": 1736800200000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2025-01-14",
+      "time": "20:30",
+      "ts": 1736861400000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2025-01-15",
+      "time": "03:30",
+      "ts": 1736886600000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.6%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2025-01-15",
+      "time": "03:30",
+      "ts": 1736886600000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.9%",
+      "forecast": "2.9%",
+      "previous": "2.7%"
+    },
+    {
+      "date": "2025-01-15",
+      "time": "03:30",
+      "ts": 1736886600000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2025-01-15",
+      "time": "03:30",
+      "ts": 1736886600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2025-01-16",
+      "time": "03:30",
+      "ts": 1736973000000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.0%",
+      "forecast": "4.0%",
+      "previous": "3.9%"
+    },
+    {
+      "date": "2025-01-16",
+      "time": "03:30",
+      "ts": 1736973000000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2025-01-16",
+      "time": "03:30",
+      "ts": 1736973000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "217K",
+      "forecast": "210K",
+      "previous": "203K"
+    },
+    {
+      "date": "2025-01-16",
+      "time": "03:30",
+      "ts": 1736973000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.6%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2025-01-16",
+      "time": "07:30",
+      "ts": 1736987400000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "56.3K",
+      "forecast": "14.5K",
+      "previous": "28.2K"
+    },
+    {
+      "date": "2025-01-16",
+      "time": "20:30",
+      "ts": 1737034200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2025-01-17",
+      "time": "14:00",
+      "ts": 1737097200000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "0.4%",
+      "previous": "0.1%"
+    }
+  ]
+}

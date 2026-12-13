@@ -1,0 +1,197 @@
+{
+  "weekKey": "2019-W02",
+  "weekStart": "2019-01-07",
+  "weekEnd": "2019-01-13",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2019-01-07",
+      "time": "03:30",
+      "ts": 1546806600000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "57.6",
+      "forecast": "59.6",
+      "previous": "60.7"
+    },
+    {
+      "date": "2019-01-08",
+      "time": "20:30",
+      "ts": 1546954200000,
+      "curr": "CAD",
+      "event": "Trade Balance",
+      "impact": "High",
+      "actual": "-2.1B",
+      "forecast": "-2.1B",
+      "previous": "-0.9B"
+    },
+    {
+      "date": "2019-01-09",
+      "time": "03:30",
+      "ts": 1546979400000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-09",
+      "time": "03:30",
+      "ts": 1546979400000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2019-01-09",
+      "time": "09:00",
+      "ts": 1546999200000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-09",
+      "time": "22:00",
+      "ts": 1547046000000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-09",
+      "time": "22:30",
+      "ts": 1547047800000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-09",
+      "time": "23:15",
+      "ts": 1547050500000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-10",
+      "time": "02:00",
+      "ts": 1547060400000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-10",
+      "time": "03:30",
+      "ts": 1547065800000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-11",
+      "time": "00:45",
+      "ts": 1547142300000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-11",
+      "time": "03:30",
+      "ts": 1547152200000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "0.4%",
+      "previous": "-0.6%"
+    },
+    {
+      "date": "2019-01-11",
+      "time": "03:30",
+      "ts": 1547152200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.1%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2019-01-11",
+      "time": "03:30",
+      "ts": 1547152200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.9%",
+      "forecast": "1.9%",
+      "previous": "2.2%"
+    },
+    {
+      "date": "2019-01-11",
+      "time": "07:30",
+      "ts": 1547166600000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2019-01-11",
+      "time": "16:30",
+      "ts": 1547199000000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-01-11",
+      "time": "20:30",
+      "ts": 1547213400000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    }
+  ]
+}

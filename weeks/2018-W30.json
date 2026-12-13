@@ -1,0 +1,109 @@
+{
+  "weekKey": "2018-W30",
+  "weekStart": "2018-07-23",
+  "weekEnd": "2018-07-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2018-07-25",
+      "time": "02:30",
+      "ts": 1532460600000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2018-07-25",
+      "time": "08:30",
+      "ts": 1532482200000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2018-07-25",
+      "time": "21:30",
+      "ts": 1532529000000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-6.1M",
+      "forecast": "-2.6M",
+      "previous": "5.8M"
+    },
+    {
+      "date": "2018-07-26",
+      "time": "02:30",
+      "ts": 1532547000000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-07-26",
+      "time": "02:30",
+      "ts": 1532547000000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2018-07-26",
+      "time": "18:45",
+      "ts": 1532605500000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2018-07-26",
+      "time": "19:30",
+      "ts": 1532608200000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-07-27",
+      "time": "19:30",
+      "ts": 1532694600000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "4.1%",
+      "forecast": "4.2%",
+      "previous": "2.0%"
+    },
+    {
+      "date": "2018-07-27",
+      "time": "20:30",
+      "ts": 1532698200000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

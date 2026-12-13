@@ -1,0 +1,43 @@
+{
+  "weekKey": "2025-W01",
+  "weekStart": "2024-12-30",
+  "weekEnd": "2025-01-05",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 3,
+  "events": [
+    {
+      "date": "2024-12-31",
+      "time": "08:30",
+      "ts": 1735608600000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.1",
+      "forecast": "50.3",
+      "previous": "50.3"
+    },
+    {
+      "date": "2025-01-02",
+      "time": "20:30",
+      "ts": 1735824600000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "211K",
+      "forecast": "222K",
+      "previous": "220K"
+    },
+    {
+      "date": "2025-01-03",
+      "time": "22:00",
+      "ts": 1735916400000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.3",
+      "forecast": "48.2",
+      "previous": "48.4"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "weekKey": "2020-W05",
+  "weekStart": "2020-01-27",
+  "weekEnd": "2020-02-02",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2020-01-27",
+      "time": "16:00",
+      "ts": 1580115600000,
+      "curr": "EUR",
+      "event": "German ifo Business Climate",
+      "impact": "High",
+      "actual": "95.9",
+      "forecast": "97.1",
+      "previous": "96.3"
+    },
+    {
+      "date": "2020-01-28",
+      "time": "22:00",
+      "ts": 1580223600000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "131.6",
+      "forecast": "128.2",
+      "previous": "128.2"
+    },
+    {
+      "date": "2020-01-29",
+      "time": "03:30",
+      "ts": 1580243400000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2020-01-29",
+      "time": "03:30",
+      "ts": 1580243400000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-01-29",
+      "time": "07:30",
+      "ts": 1580257800000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.6%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2020-01-30",
+      "time": "02:00",
+      "ts": 1580324400000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2020-01-30",
+      "time": "02:30",
+      "ts": 1580326200000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-01-30",
+      "time": "03:30",
+      "ts": 1580329800000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "0.75%",
+      "forecast": "0.75%",
+      "previous": "0.75%"
+    },
+    {
+      "date": "2020-01-30",
+      "time": "03:30",
+      "ts": 1580329800000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-01-30",
+      "time": "03:30",
+      "ts": 1580329800000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-2-7",
+      "forecast": "0-3-6",
+      "previous": "0-2-7"
+    },
+    {
+      "date": "2020-01-30",
+      "time": "19:00",
+      "ts": 1580385600000,
+      "curr": "GBP",
+      "event": "BOE Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-01-30",
+      "time": "19:30",
+      "ts": 1580387400000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-01-30",
+      "time": "20:30",
+      "ts": 1580391000000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "2.1%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2020-01-31",
+      "time": "08:00",
+      "ts": 1580432400000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.0",
+      "forecast": "50.1",
+      "previous": "50.2"
+    },
+    {
+      "date": "2020-01-31",
+      "time": "20:30",
+      "ts": 1580477400000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.0%",
+      "previous": "-0.1%"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "weekKey": "2018-W16",
+  "weekStart": "2018-04-16",
+  "weekEnd": "2018-04-22",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2018-04-16",
+      "time": "02:30",
+      "ts": 1523820600000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.4%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2018-04-16",
+      "time": "19:30",
+      "ts": 1523881800000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2018-04-17",
+      "time": "02:30",
+      "ts": 1523907000000,
+      "curr": "USD",
+      "event": "Building Permits",
+      "impact": "High",
+      "actual": "1.35M",
+      "forecast": "1.33M",
+      "previous": "1.32M"
+    },
+    {
+      "date": "2018-04-17",
+      "time": "08:30",
+      "ts": 1523928600000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-17",
+      "time": "09:00",
+      "ts": 1523930400000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "6.8%",
+      "forecast": "6.8%",
+      "previous": "6.8%"
+    },
+    {
+      "date": "2018-04-17",
+      "time": "15:30",
+      "ts": 1523953800000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "2.8%",
+      "forecast": "3.0%",
+      "previous": "2.8%"
+    },
+    {
+      "date": "2018-04-18",
+      "time": "02:30",
+      "ts": 1523993400000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "1.25%",
+      "forecast": "1.25%",
+      "previous": "1.25%"
+    },
+    {
+      "date": "2018-04-18",
+      "time": "02:30",
+      "ts": 1523993400000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-18",
+      "time": "15:30",
+      "ts": 1524040200000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.7%",
+      "previous": "2.7%"
+    },
+    {
+      "date": "2018-04-18",
+      "time": "21:00",
+      "ts": 1524060000000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-18",
+      "time": "21:30",
+      "ts": 1524061800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-1.1M",
+      "forecast": "-0.5M",
+      "previous": "3.3M"
+    },
+    {
+      "date": "2018-04-18",
+      "time": "22:15",
+      "ts": 1524064500000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-19",
+      "time": "02:30",
+      "ts": 1524079800000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.5%",
+      "forecast": "5.5%",
+      "previous": "5.5%"
+    },
+    {
+      "date": "2018-04-19",
+      "time": "05:45",
+      "ts": 1524091500000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.4%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-04-19",
+      "time": "08:30",
+      "ts": 1524101400000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "4.9K",
+      "forecast": "20.3K",
+      "previous": "-6.3K"
+    },
+    {
+      "date": "2018-04-19",
+      "time": "15:30",
+      "ts": 1524126600000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-1.2%",
+      "forecast": "-0.5%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2018-04-20",
+      "time": "02:30",
+      "ts": 1524166200000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2018-04-20",
+      "time": "19:30",
+      "ts": 1524227400000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.4%",
+      "previous": "1.0%"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "weekKey": "2021-W12",
+  "weekStart": "2021-03-22",
+  "weekEnd": "2021-03-28",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2021-03-22",
+      "time": "02:30",
+      "ts": 1616355000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-23",
+      "time": "23:00",
+      "ts": 1616515200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-24",
+      "time": "02:30",
+      "ts": 1616527800000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "50.8",
+      "forecast": "46.4",
+      "previous": "45.7"
+    },
+    {
+      "date": "2021-03-24",
+      "time": "15:15",
+      "ts": 1616573700000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "47.8",
+      "forecast": "45.5",
+      "previous": "45.6"
+    },
+    {
+      "date": "2021-03-24",
+      "time": "15:30",
+      "ts": 1616574600000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "66.6",
+      "forecast": "60.4",
+      "previous": "60.7"
+    },
+    {
+      "date": "2021-03-24",
+      "time": "21:00",
+      "ts": 1616594400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-25",
+      "time": "15:30",
+      "ts": 1616661000000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-25",
+      "time": "16:28",
+      "ts": 1616664480000,
+      "curr": "CHF",
+      "event": "SNB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-27",
+      "time": "02:29",
+      "ts": 1616786999000,
+      "curr": "EUR",
+      "event": "Euro Summit",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

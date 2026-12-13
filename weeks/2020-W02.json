@@ -1,0 +1,153 @@
+{
+  "weekKey": "2020-W02",
+  "weekStart": "2020-01-06",
+  "weekEnd": "2020-01-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2020-01-07",
+      "time": "03:30",
+      "ts": 1578342600000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "55.0",
+      "forecast": "54.5",
+      "previous": "53.9"
+    },
+    {
+      "date": "2020-01-08",
+      "time": "07:30",
+      "ts": 1578443400000,
+      "curr": "AUD",
+      "event": "Building Approvals m/m",
+      "impact": "High",
+      "actual": "11.8%",
+      "forecast": "2.1%",
+      "previous": "-7.9%"
+    },
+    {
+      "date": "2020-01-08",
+      "time": "20:15",
+      "ts": 1578489300000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "202K",
+      "forecast": "160K",
+      "previous": "124K"
+    },
+    {
+      "date": "2020-01-08",
+      "time": "23:26",
+      "ts": 1578500760000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-01-09",
+      "time": "07:30",
+      "ts": 1578529800000,
+      "curr": "AUD",
+      "event": "Goods Trade Balance",
+      "impact": "High",
+      "actual": "5.80B",
+      "forecast": "4.10B",
+      "previous": "4.08B"
+    },
+    {
+      "date": "2020-01-09",
+      "time": "16:30",
+      "ts": 1578562200000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-01-10",
+      "time": "01:45",
+      "ts": 1578595500000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-01-10",
+      "time": "03:30",
+      "ts": 1578601800000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.6%",
+      "forecast": "5.8%",
+      "previous": "5.9%"
+    },
+    {
+      "date": "2020-01-10",
+      "time": "03:30",
+      "ts": 1578601800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2020-01-10",
+      "time": "03:30",
+      "ts": 1578601800000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.5%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2020-01-10",
+      "time": "03:30",
+      "ts": 1578601800000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "145K",
+      "forecast": "162K",
+      "previous": "256K"
+    },
+    {
+      "date": "2020-01-10",
+      "time": "07:30",
+      "ts": 1578616200000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.4%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2020-01-10",
+      "time": "20:30",
+      "ts": 1578663000000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "35.2K",
+      "forecast": "24.9K",
+      "previous": "-71.2K"
+    }
+  ]
+}

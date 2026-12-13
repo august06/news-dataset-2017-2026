@@ -1,0 +1,120 @@
+{
+  "weekKey": "2023-W06",
+  "weekStart": "2023-02-06",
+  "weekEnd": "2023-02-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2023-02-07",
+      "time": "03:30",
+      "ts": 1675715400000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-02-07",
+      "time": "10:30",
+      "ts": 1675740600000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "3.35%",
+      "forecast": "3.35%",
+      "previous": "3.10%"
+    },
+    {
+      "date": "2023-02-08",
+      "time": "00:30",
+      "ts": 1675791000000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-02-08",
+      "time": "00:40",
+      "ts": 1675791600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-02-08",
+      "time": "21:15",
+      "ts": 1675865700000,
+      "curr": "USD",
+      "event": "FOMC Member Williams Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-02-09",
+      "time": "16:45",
+      "ts": 1675935900000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-02-10",
+      "time": "03:30",
+      "ts": 1675974600000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.0%",
+      "forecast": "5.1%",
+      "previous": "5.0%"
+    },
+    {
+      "date": "2023-02-10",
+      "time": "14:00",
+      "ts": 1676012400000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.5%",
+      "forecast": "-0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2023-02-10",
+      "time": "20:30",
+      "ts": 1676035800000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "150.0K",
+      "forecast": "15.0K",
+      "previous": "104.0K"
+    },
+    {
+      "date": "2023-02-10",
+      "time": "22:00",
+      "ts": 1676041200000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "66.4",
+      "forecast": "65.0",
+      "previous": "64.9"
+    }
+  ]
+}

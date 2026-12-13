@@ -1,0 +1,219 @@
+{
+  "weekKey": "2019-W50",
+  "weekStart": "2019-12-09",
+  "weekEnd": "2019-12-15",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 19,
+  "events": [
+    {
+      "date": "2019-12-10",
+      "time": "05:05",
+      "ts": 1575929100000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-10",
+      "time": "16:01",
+      "ts": 1575968460000,
+      "curr": "CNY",
+      "event": "New Loans",
+      "impact": "High",
+      "actual": "1390B",
+      "forecast": "1200B",
+      "previous": "661B"
+    },
+    {
+      "date": "2019-12-10",
+      "time": "17:00",
+      "ts": 1575972000000,
+      "curr": "EUR",
+      "event": "German ZEW Economic Sentiment",
+      "impact": "High",
+      "actual": "10.7",
+      "forecast": "1.1",
+      "previous": "-2.1"
+    },
+    {
+      "date": "2019-12-11",
+      "time": "03:30",
+      "ts": 1576009800000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2019-12-11",
+      "time": "03:30",
+      "ts": 1576009800000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-12-11",
+      "time": "03:30",
+      "ts": 1576009800000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "2.0%",
+      "previous": "1.8%"
+    },
+    {
+      "date": "2019-12-11",
+      "time": "03:30",
+      "ts": 1576009800000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-11",
+      "time": "03:30",
+      "ts": 1576009800000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-12",
+      "time": "02:00",
+      "ts": 1576090800000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2019-12-12",
+      "time": "02:30",
+      "ts": 1576092600000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-12",
+      "time": "03:30",
+      "ts": 1576096200000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-12",
+      "time": "15:30",
+      "ts": 1576139400000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-12",
+      "time": "16:00",
+      "ts": 1576141200000,
+      "curr": "CHF",
+      "event": "SNB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-12",
+      "time": "19:45",
+      "ts": 1576154700000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2019-12-12",
+      "time": "20:30",
+      "ts": 1576157400000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-13",
+      "time": "00:40",
+      "ts": 1576172400000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-13",
+      "time": "03:29",
+      "ts": 1576182599000,
+      "curr": "GBP",
+      "event": "Parliamentary Elections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-13",
+      "time": "03:30",
+      "ts": 1576182600000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.5%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-12-13",
+      "time": "20:30",
+      "ts": 1576243800000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    }
+  ]
+}

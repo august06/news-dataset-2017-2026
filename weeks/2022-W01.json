@@ -1,0 +1,131 @@
+{
+  "weekKey": "2022-W01",
+  "weekStart": "2022-01-03",
+  "weekEnd": "2022-01-09",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2022-01-04",
+      "time": "03:30",
+      "ts": 1641241800000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "10.56M",
+      "forecast": "11.06M",
+      "previous": "11.09M"
+    },
+    {
+      "date": "2022-01-04",
+      "time": "22:00",
+      "ts": 1641308400000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "58.7",
+      "forecast": "60.0",
+      "previous": "61.1"
+    },
+    {
+      "date": "2022-01-05",
+      "time": "03:29",
+      "ts": 1641328199000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-01-05",
+      "time": "20:15",
+      "ts": 1641388500000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "807K",
+      "forecast": "405K",
+      "previous": "505K"
+    },
+    {
+      "date": "2022-01-06",
+      "time": "02:00",
+      "ts": 1641409200000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-01-06",
+      "time": "22:00",
+      "ts": 1641481200000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "62.0",
+      "forecast": "67.0",
+      "previous": "69.1"
+    },
+    {
+      "date": "2022-01-07",
+      "time": "03:30",
+      "ts": 1641501000000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.9%",
+      "forecast": "6.0%",
+      "previous": "6.0%"
+    },
+    {
+      "date": "2022-01-07",
+      "time": "03:30",
+      "ts": 1641501000000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.9%",
+      "forecast": "4.1%",
+      "previous": "4.2%"
+    },
+    {
+      "date": "2022-01-07",
+      "time": "03:30",
+      "ts": 1641501000000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "199K",
+      "forecast": "426K",
+      "previous": "249K"
+    },
+    {
+      "date": "2022-01-07",
+      "time": "03:30",
+      "ts": 1641501000000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2022-01-07",
+      "time": "20:30",
+      "ts": 1641562200000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "54.7K",
+      "forecast": "24.5K",
+      "previous": "153.7K"
+    }
+  ]
+}

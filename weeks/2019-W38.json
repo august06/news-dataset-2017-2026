@@ -1,0 +1,230 @@
+{
+  "weekKey": "2019-W38",
+  "weekStart": "2019-09-16",
+  "weekEnd": "2019-09-22",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2019-09-17",
+      "time": "08:30",
+      "ts": 1568683800000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-18",
+      "time": "02:30",
+      "ts": 1568748600000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-18",
+      "time": "02:30",
+      "ts": 1568748600000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-18",
+      "time": "15:30",
+      "ts": 1568795400000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.7%",
+      "forecast": "1.8%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2019-09-18",
+      "time": "19:30",
+      "ts": 1568809800000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.2%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2019-09-18",
+      "time": "21:30",
+      "ts": 1568817000000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "1.1M",
+      "forecast": "-2.1M",
+      "previous": "-6.9M"
+    },
+    {
+      "date": "2019-09-19",
+      "time": "01:00",
+      "ts": 1568829600000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "2.00%",
+      "forecast": "2.00%",
+      "previous": "2.25%"
+    },
+    {
+      "date": "2019-09-19",
+      "time": "01:30",
+      "ts": 1568831400000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-19",
+      "time": "02:30",
+      "ts": 1568835000000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.3%",
+      "forecast": "5.2%",
+      "previous": "5.2%"
+    },
+    {
+      "date": "2019-09-19",
+      "time": "02:30",
+      "ts": 1568835000000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "0.75%",
+      "forecast": "0.75%",
+      "previous": "0.75%"
+    },
+    {
+      "date": "2019-09-19",
+      "time": "02:30",
+      "ts": 1568835000000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-0-9",
+      "forecast": "0-0-9",
+      "previous": "0-0-9"
+    },
+    {
+      "date": "2019-09-19",
+      "time": "02:30",
+      "ts": 1568835000000,
+      "curr": "USD",
+      "event": "Philly Fed Manufacturing Index",
+      "impact": "High",
+      "actual": "12.0",
+      "forecast": "10.9",
+      "previous": "16.8"
+    },
+    {
+      "date": "2019-09-19",
+      "time": "05:45",
+      "ts": 1568846700000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.4%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2019-09-19",
+      "time": "08:30",
+      "ts": 1568856600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "34.7K",
+      "forecast": "15.2K",
+      "previous": "36.4K"
+    },
+    {
+      "date": "2019-09-19",
+      "time": "09:50",
+      "ts": 1568861400000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-19",
+      "time": "13:30",
+      "ts": 1568874600000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-19",
+      "time": "14:30",
+      "ts": 1568878200000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-19",
+      "time": "15:30",
+      "ts": 1568881800000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "-0.2%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-09-19",
+      "time": "18:00",
+      "ts": 1568890800000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-20",
+      "time": "19:30",
+      "ts": 1568982600000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.2%",
+      "previous": "0.9%"
+    }
+  ]
+}

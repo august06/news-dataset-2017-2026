@@ -1,0 +1,153 @@
+{
+  "weekKey": "2021-W38",
+  "weekStart": "2021-09-20",
+  "weekEnd": "2021-09-26",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2021-09-21",
+      "time": "02:29",
+      "ts": 1632166199000,
+      "curr": "CAD",
+      "event": "Federal Election",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-21",
+      "time": "08:30",
+      "ts": 1632187800000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-22",
+      "time": "03:30",
+      "ts": 1632256200000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-23",
+      "time": "01:00",
+      "ts": 1632333600000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-23",
+      "time": "01:30",
+      "ts": 1632335400000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-23",
+      "time": "03:30",
+      "ts": 1632342600000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "58.5",
+      "forecast": "61.3",
+      "previous": "62.6"
+    },
+    {
+      "date": "2021-09-23",
+      "time": "03:30",
+      "ts": 1632342600000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "56.0",
+      "forecast": "60.3",
+      "previous": "60.8"
+    },
+    {
+      "date": "2021-09-23",
+      "time": "03:30",
+      "ts": 1632342600000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-23",
+      "time": "03:30",
+      "ts": 1632342600000,
+      "curr": "GBP",
+      "event": "MPC Asset Purchase Facility Votes",
+      "impact": "High",
+      "actual": "0-2-7",
+      "forecast": "0-1-8",
+      "previous": "0-1-7"
+    },
+    {
+      "date": "2021-09-23",
+      "time": "14:30",
+      "ts": 1632382200000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-23",
+      "time": "15:30",
+      "ts": 1632385800000,
+      "curr": "CHF",
+      "event": "SNB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-23",
+      "time": "18:00",
+      "ts": 1632394800000,
+      "curr": "GBP",
+      "event": "Asset Purchase Facility",
+      "impact": "High",
+      "actual": "875B",
+      "forecast": "875B",
+      "previous": "875B"
+    },
+    {
+      "date": "2021-09-24",
+      "time": "21:00",
+      "ts": 1632492000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "weekKey": "2017-W52",
+  "weekStart": "2017-12-25",
+  "weekEnd": "2017-12-31",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 4,
+  "events": [
+    {
+      "date": "2017-12-26",
+      "time": "11:00",
+      "ts": 1514260800000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-12-27",
+      "time": "22:00",
+      "ts": 1514386800000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "122.1",
+      "forecast": "128.2",
+      "previous": "128.6"
+    },
+    {
+      "date": "2017-12-28",
+      "time": "20:30",
+      "ts": 1514467800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "245K",
+      "forecast": "240K",
+      "previous": "245K"
+    },
+    {
+      "date": "2017-12-28",
+      "time": "23:00",
+      "ts": 1514476800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-4.6M",
+      "forecast": "-3.9M",
+      "previous": "-6.5M"
+    }
+  ]
+}

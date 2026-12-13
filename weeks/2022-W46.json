@@ -1,0 +1,197 @@
+{
+  "weekKey": "2022-W46",
+  "weekStart": "2022-11-14",
+  "weekEnd": "2022-11-20",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2022-11-14",
+      "time": "20:45",
+      "ts": 1668433500000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-11-15",
+      "time": "03:30",
+      "ts": 1668457800000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "3.3K",
+      "forecast": "17.3K",
+      "previous": "3.9K"
+    },
+    {
+      "date": "2022-11-15",
+      "time": "03:30",
+      "ts": 1668457800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.4%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2022-11-15",
+      "time": "03:30",
+      "ts": 1668457800000,
+      "curr": "USD",
+      "event": "Empire State Manufacturing Index",
+      "impact": "High",
+      "actual": "4.5",
+      "forecast": "-6.1",
+      "previous": "-9.1"
+    },
+    {
+      "date": "2022-11-15",
+      "time": "07:30",
+      "ts": 1668472200000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-11-16",
+      "time": "03:30",
+      "ts": 1668544200000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "4.8%",
+      "forecast": "4.8%",
+      "previous": "4.7%"
+    },
+    {
+      "date": "2022-11-16",
+      "time": "03:30",
+      "ts": 1668544200000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "5.3%",
+      "forecast": "5.3%",
+      "previous": "5.2%"
+    },
+    {
+      "date": "2022-11-16",
+      "time": "03:30",
+      "ts": 1668544200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.3%",
+      "forecast": "1.0%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2022-11-16",
+      "time": "03:30",
+      "ts": 1668544200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.3%",
+      "forecast": "0.5%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2022-11-16",
+      "time": "07:30",
+      "ts": 1668558600000,
+      "curr": "AUD",
+      "event": "Wage Price Index q/q",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.9%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2022-11-16",
+      "time": "14:00",
+      "ts": 1668582000000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "11.1%",
+      "forecast": "10.7%",
+      "previous": "10.1%"
+    },
+    {
+      "date": "2022-11-16",
+      "time": "20:30",
+      "ts": 1668605400000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.8%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2022-11-16",
+      "time": "21:15",
+      "ts": 1668608100000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-11-17",
+      "time": "03:30",
+      "ts": 1668630600000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.5%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2022-11-17",
+      "time": "07:30",
+      "ts": 1668645000000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "32.2K",
+      "forecast": "15.0K",
+      "previous": "-3.8K"
+    },
+    {
+      "date": "2022-11-17",
+      "time": "18:32",
+      "ts": 1668684720000,
+      "curr": "GBP",
+      "event": "Autumn Forecast Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-11-17",
+      "time": "20:30",
+      "ts": 1668691800000,
+      "curr": "USD",
+      "event": "Philly Fed Manufacturing Index",
+      "impact": "High",
+      "actual": "-19.4",
+      "forecast": "-6.0",
+      "previous": "-8.7"
+    }
+  ]
+}

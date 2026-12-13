@@ -1,0 +1,142 @@
+{
+  "weekKey": "2018-W03",
+  "weekStart": "2018-01-15",
+  "weekEnd": "2018-01-21",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 12,
+  "events": [
+    {
+      "date": "2018-01-16",
+      "time": "16:30",
+      "ts": 1516095000000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.0%",
+      "forecast": "3.0%",
+      "previous": "3.1%"
+    },
+    {
+      "date": "2018-01-17",
+      "time": "00:00",
+      "ts": 1516122000000,
+      "curr": "CHF",
+      "event": "SNB Chairman Jordan Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-01-17",
+      "time": "03:30",
+      "ts": 1516134600000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-01-17",
+      "time": "03:30",
+      "ts": 1516134600000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "1.25%",
+      "forecast": "1.25%",
+      "previous": "1.00%"
+    },
+    {
+      "date": "2018-01-17",
+      "time": "22:00",
+      "ts": 1516201200000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-01-17",
+      "time": "23:15",
+      "ts": 1516205700000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-01-18",
+      "time": "03:30",
+      "ts": 1516221000000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.5%",
+      "forecast": "5.4%",
+      "previous": "5.4%"
+    },
+    {
+      "date": "2018-01-18",
+      "time": "07:30",
+      "ts": 1516235400000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "34.7K",
+      "forecast": "13.2K",
+      "previous": "63.6K"
+    },
+    {
+      "date": "2018-01-18",
+      "time": "14:00",
+      "ts": 1516258800000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "6.8%",
+      "forecast": "6.7%",
+      "previous": "6.8%"
+    },
+    {
+      "date": "2018-01-18",
+      "time": "20:30",
+      "ts": 1516282200000,
+      "curr": "USD",
+      "event": "Building Permits",
+      "impact": "High",
+      "actual": "1.30M",
+      "forecast": "1.29M",
+      "previous": "1.30M"
+    },
+    {
+      "date": "2018-01-18",
+      "time": "23:00",
+      "ts": 1516291200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-6.9M",
+      "forecast": "-1.4M",
+      "previous": "-4.9M"
+    },
+    {
+      "date": "2018-01-19",
+      "time": "16:29",
+      "ts": 1516354140000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-1.5%",
+      "forecast": "-0.8%",
+      "previous": "1.0%"
+    }
+  ]
+}

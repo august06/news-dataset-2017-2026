@@ -1,0 +1,98 @@
+{
+  "weekKey": "2021-W27",
+  "weekStart": "2021-07-05",
+  "weekEnd": "2021-07-11",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 8,
+  "events": [
+    {
+      "date": "2021-07-06",
+      "time": "11:30",
+      "ts": 1625545800000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-07-06",
+      "time": "13:00",
+      "ts": 1625551200000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-07-06",
+      "time": "21:00",
+      "ts": 1625580000000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "60.1",
+      "forecast": "63.4",
+      "previous": "64.0"
+    },
+    {
+      "date": "2021-07-08",
+      "time": "01:00",
+      "ts": 1625680800000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-07-08",
+      "time": "09:30",
+      "ts": 1625711400000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-07-09",
+      "time": "02:30",
+      "ts": 1625772600000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "7.8%",
+      "forecast": "7.8%",
+      "previous": "8.2%"
+    },
+    {
+      "date": "2021-07-09",
+      "time": "02:30",
+      "ts": 1625772600000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-07-09",
+      "time": "19:30",
+      "ts": 1625833800000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "230.7K",
+      "forecast": "172.5K",
+      "previous": "-68.0K"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "weekKey": "2022-W12",
+  "weekStart": "2022-03-21",
+  "weekEnd": "2022-03-27",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 8,
+  "events": [
+    {
+      "date": "2022-03-21",
+      "time": "23:30",
+      "ts": 1647880200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-23",
+      "time": "02:30",
+      "ts": 1647977400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-23",
+      "time": "14:00",
+      "ts": 1648018800000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "6.2%",
+      "forecast": "6.0%",
+      "previous": "5.5%"
+    },
+    {
+      "date": "2022-03-23",
+      "time": "19:00",
+      "ts": 1648036800000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-23",
+      "time": "19:43",
+      "ts": 1648039380000,
+      "curr": "GBP",
+      "event": "Annual Budget Release",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-24",
+      "time": "02:30",
+      "ts": 1648063800000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "55.0",
+      "forecast": "53.6",
+      "previous": "55.8"
+    },
+    {
+      "date": "2022-03-24",
+      "time": "02:30",
+      "ts": 1648063800000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "57.6",
+      "forecast": "55.9",
+      "previous": "58.4"
+    },
+    {
+      "date": "2022-03-24",
+      "time": "15:30",
+      "ts": 1648110600000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

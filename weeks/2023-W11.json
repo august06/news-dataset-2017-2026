@@ -1,0 +1,219 @@
+{
+  "weekKey": "2023-W11",
+  "weekStart": "2023-03-13",
+  "weekEnd": "2023-03-19",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 19,
+  "events": [
+    {
+      "date": "2023-03-13",
+      "time": "05:20",
+      "ts": 1678659600000,
+      "curr": "USD",
+      "event": "Fed Announcement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-14",
+      "time": "03:30",
+      "ts": 1678739400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2023-03-14",
+      "time": "03:30",
+      "ts": 1678739400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "6.0%",
+      "forecast": "6.0%",
+      "previous": "6.4%"
+    },
+    {
+      "date": "2023-03-14",
+      "time": "03:30",
+      "ts": 1678739400000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2023-03-14",
+      "time": "14:00",
+      "ts": 1678777200000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "-11.2K",
+      "forecast": "12.5K",
+      "previous": "-30.3K"
+    },
+    {
+      "date": "2023-03-15",
+      "time": "03:30",
+      "ts": 1678825800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2023-03-15",
+      "time": "03:30",
+      "ts": 1678825800000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "-0.3%",
+      "previous": "3.2%"
+    },
+    {
+      "date": "2023-03-15",
+      "time": "03:30",
+      "ts": 1678825800000,
+      "curr": "USD",
+      "event": "Empire State Manufacturing Index",
+      "impact": "High",
+      "actual": "-24.6",
+      "forecast": "-7.9",
+      "previous": "-5.8"
+    },
+    {
+      "date": "2023-03-15",
+      "time": "03:30",
+      "ts": 1678825800000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.4%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2023-03-15",
+      "time": "03:30",
+      "ts": 1678825800000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.1%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "2023-03-15",
+      "time": "19:30",
+      "ts": 1678883400000,
+      "curr": "GBP",
+      "event": "Annual Budget Release",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-16",
+      "time": "03:30",
+      "ts": 1678912200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.6%",
+      "previous": "3.7%"
+    },
+    {
+      "date": "2023-03-16",
+      "time": "03:30",
+      "ts": 1678912200000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-16",
+      "time": "03:30",
+      "ts": 1678912200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "192K",
+      "forecast": "205K",
+      "previous": "212K"
+    },
+    {
+      "date": "2023-03-16",
+      "time": "04:45",
+      "ts": 1678916700000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "-0.6%",
+      "forecast": "-0.2%",
+      "previous": "1.7%"
+    },
+    {
+      "date": "2023-03-16",
+      "time": "07:30",
+      "ts": 1678926600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "64.6K",
+      "forecast": "49.7K",
+      "previous": "-10.9K"
+    },
+    {
+      "date": "2023-03-16",
+      "time": "20:15",
+      "ts": 1678972500000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "3.50%",
+      "forecast": "3.50%",
+      "previous": "3.00%"
+    },
+    {
+      "date": "2023-03-16",
+      "time": "20:45",
+      "ts": 1678974300000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-17",
+      "time": "21:00",
+      "ts": 1679061600000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "63.4",
+      "forecast": "66.9",
+      "previous": "67.0"
+    }
+  ]
+}

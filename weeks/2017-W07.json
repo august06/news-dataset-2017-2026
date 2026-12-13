@@ -1,0 +1,263 @@
+{
+  "weekKey": "2017-W07",
+  "weekStart": "2017-02-13",
+  "weekEnd": "2017-02-19",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 23,
+  "events": [
+    {
+      "date": "2017-02-13",
+      "time": "06:50",
+      "ts": 1486943400000,
+      "curr": "JPY",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2017-02-14",
+      "time": "08:30",
+      "ts": 1487035800000,
+      "curr": "CNY",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.4%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2017-02-14",
+      "time": "16:30",
+      "ts": 1487064600000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.8%",
+      "forecast": "1.9%",
+      "previous": "1.6%"
+    },
+    {
+      "date": "2017-02-14",
+      "time": "20:30",
+      "ts": 1487079000000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2017-02-14",
+      "time": "22:00",
+      "ts": 1487084400000,
+      "curr": "USD",
+      "event": "Fed Chair Yellen Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-02-15",
+      "time": "03:30",
+      "ts": 1487104200000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "-42.4K",
+      "forecast": "1.1K",
+      "previous": "-20.5K"
+    },
+    {
+      "date": "2017-02-15",
+      "time": "03:30",
+      "ts": 1487104200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2017-02-15",
+      "time": "03:30",
+      "ts": 1487104200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.4%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2017-02-15",
+      "time": "03:30",
+      "ts": 1487104200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2017-02-15",
+      "time": "03:30",
+      "ts": 1487104200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.1%",
+      "previous": "1.0%"
+    },
+    {
+      "date": "2017-02-15",
+      "time": "03:30",
+      "ts": 1487104200000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2017-02-15",
+      "time": "16:30",
+      "ts": 1487151000000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "2.8%",
+      "previous": "2.8%"
+    },
+    {
+      "date": "2017-02-15",
+      "time": "20:30",
+      "ts": 1487165400000,
+      "curr": "CAD",
+      "event": "Manufacturing Sales m/m",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "1.4%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2017-02-15",
+      "time": "22:00",
+      "ts": 1487170800000,
+      "curr": "USD",
+      "event": "Fed Chair Yellen Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-02-15",
+      "time": "22:30",
+      "ts": 1487172600000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "9.5M",
+      "forecast": "3.7M",
+      "previous": "13.8M"
+    },
+    {
+      "date": "2017-02-16",
+      "time": "03:30",
+      "ts": 1487190600000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.7%",
+      "forecast": "5.8%",
+      "previous": "5.8%"
+    },
+    {
+      "date": "2017-02-16",
+      "time": "03:30",
+      "ts": 1487190600000,
+      "curr": "USD",
+      "event": "Philly Fed Manufacturing Index",
+      "impact": "High",
+      "actual": "43.3",
+      "forecast": "18.5",
+      "previous": "23.6"
+    },
+    {
+      "date": "2017-02-16",
+      "time": "03:30",
+      "ts": 1487190600000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "239K",
+      "forecast": "243K",
+      "previous": "234K"
+    },
+    {
+      "date": "2017-02-16",
+      "time": "07:30",
+      "ts": 1487205000000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "13.5K",
+      "forecast": "9.7K",
+      "previous": "16.3K"
+    },
+    {
+      "date": "2017-02-16",
+      "time": "20:30",
+      "ts": 1487251800000,
+      "curr": "USD",
+      "event": "Building Permits",
+      "impact": "High",
+      "actual": "1.29M",
+      "forecast": "1.23M",
+      "previous": "1.23M"
+    },
+    {
+      "date": "2017-02-17",
+      "time": "00:30",
+      "ts": 1487266200000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-02-17",
+      "time": "04:45",
+      "ts": 1487281500000,
+      "curr": "NZD",
+      "event": "Retail Sales q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "1.1%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2017-02-17",
+      "time": "16:30",
+      "ts": 1487323800000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "1.0%",
+      "previous": "-2.1%"
+    }
+  ]
+}

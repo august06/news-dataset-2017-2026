@@ -1,0 +1,153 @@
+{
+  "weekKey": "2025-W02",
+  "weekStart": "2025-01-06",
+  "weekEnd": "2025-01-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2025-01-07",
+      "time": "03:29",
+      "ts": 1736195399000,
+      "curr": "EUR",
+      "event": "German Prelim CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2025-01-07",
+      "time": "03:30",
+      "ts": 1736195400000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "8.10M",
+      "forecast": "7.73M",
+      "previous": "7.84M"
+    },
+    {
+      "date": "2025-01-07",
+      "time": "03:30",
+      "ts": 1736195400000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "54.1",
+      "forecast": "53.5",
+      "previous": "52.1"
+    },
+    {
+      "date": "2025-01-07",
+      "time": "14:30",
+      "ts": 1736235000000,
+      "curr": "CHF",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2025-01-08",
+      "time": "07:30",
+      "ts": 1736296200000,
+      "curr": "AUD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "2.2%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2025-01-08",
+      "time": "20:15",
+      "ts": 1736342100000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "122K",
+      "forecast": "139K",
+      "previous": "146K"
+    },
+    {
+      "date": "2025-01-08",
+      "time": "20:30",
+      "ts": 1736343000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "201K",
+      "forecast": "214K",
+      "previous": "211K"
+    },
+    {
+      "date": "2025-01-09",
+      "time": "02:00",
+      "ts": 1736362800000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-01-10",
+      "time": "03:30",
+      "ts": 1736454600000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.7%",
+      "forecast": "6.9%",
+      "previous": "6.8%"
+    },
+    {
+      "date": "2025-01-10",
+      "time": "03:30",
+      "ts": 1736454600000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.1%",
+      "forecast": "4.2%",
+      "previous": "4.2%"
+    },
+    {
+      "date": "2025-01-10",
+      "time": "03:30",
+      "ts": 1736454600000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "256K",
+      "forecast": "164K",
+      "previous": "212K"
+    },
+    {
+      "date": "2025-01-10",
+      "time": "03:30",
+      "ts": 1736454600000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2025-01-10",
+      "time": "20:30",
+      "ts": 1736515800000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "90.9K",
+      "forecast": "24.9K",
+      "previous": "50.5K"
+    }
+  ]
+}

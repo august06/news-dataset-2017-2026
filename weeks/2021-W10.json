@@ -1,0 +1,120 @@
+{
+  "weekKey": "2021-W10",
+  "weekStart": "2021-03-08",
+  "weekEnd": "2021-03-14",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2021-03-08",
+      "time": "17:00",
+      "ts": 1615197600000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-10",
+      "time": "03:30",
+      "ts": 1615321800000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2021-03-10",
+      "time": "05:00",
+      "ts": 1615327200000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-10",
+      "time": "19:30",
+      "ts": 1615379400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.7%",
+      "forecast": "1.7%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2021-03-10",
+      "time": "20:30",
+      "ts": 1615383000000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2021-03-10",
+      "time": "22:00",
+      "ts": 1615388400000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-11",
+      "time": "19:45",
+      "ts": 1615466700000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-11",
+      "time": "20:30",
+      "ts": 1615469400000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-12",
+      "time": "03:30",
+      "ts": 1615494600000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "8.2%",
+      "forecast": "9.2%",
+      "previous": "9.4%"
+    },
+    {
+      "date": "2021-03-12",
+      "time": "20:30",
+      "ts": 1615555800000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "259.2K",
+      "forecast": "98.5K",
+      "previous": "-212.8K"
+    }
+  ]
+}

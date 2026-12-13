@@ -1,0 +1,219 @@
+{
+  "weekKey": "2018-W42",
+  "weekStart": "2018-10-15",
+  "weekEnd": "2018-10-21",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 19,
+  "events": [
+    {
+      "date": "2018-10-15",
+      "time": "03:30",
+      "ts": 1539549000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.7%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-10-15",
+      "time": "19:30",
+      "ts": 1539606600000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.4%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2018-10-15",
+      "time": "21:30",
+      "ts": 1539613800000,
+      "curr": "CAD",
+      "event": "BOC Business Outlook Survey",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-10-15",
+      "time": "21:34",
+      "ts": 1539614040000,
+      "curr": "GBP",
+      "event": "Prime Minister May Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-10-16",
+      "time": "04:45",
+      "ts": 1539639900000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.7%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2018-10-16",
+      "time": "15:30",
+      "ts": 1539678600000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "2.7%",
+      "forecast": "2.6%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2018-10-17",
+      "time": "15:30",
+      "ts": 1539765000000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.6%",
+      "previous": "2.7%"
+    },
+    {
+      "date": "2018-10-18",
+      "time": "01:00",
+      "ts": 1539799200000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-10-18",
+      "time": "03:29",
+      "ts": 1539808199000,
+      "curr": "EUR",
+      "event": "EU Economic Summit",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-10-18",
+      "time": "03:30",
+      "ts": 1539808200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.0%",
+      "forecast": "5.3%",
+      "previous": "5.3%"
+    },
+    {
+      "date": "2018-10-18",
+      "time": "03:30",
+      "ts": 1539808200000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-10-18",
+      "time": "07:30",
+      "ts": 1539822600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "5.6K",
+      "forecast": "15.2K",
+      "previous": "44.6K"
+    },
+    {
+      "date": "2018-10-18",
+      "time": "15:30",
+      "ts": 1539851400000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.8%",
+      "forecast": "-0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2018-10-19",
+      "time": "03:29",
+      "ts": 1539894599000,
+      "curr": "EUR",
+      "event": "EU Economic Summit",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-10-19",
+      "time": "03:30",
+      "ts": 1539894600000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2018-10-19",
+      "time": "09:00",
+      "ts": 1539914400000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "6.5%",
+      "forecast": "6.6%",
+      "previous": "6.7%"
+    },
+    {
+      "date": "2018-10-19",
+      "time": "13:30",
+      "ts": 1539930600000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-10-19",
+      "time": "19:30",
+      "ts": 1539952200000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "0.1%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2018-10-19",
+      "time": "23:10",
+      "ts": 1539965400000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

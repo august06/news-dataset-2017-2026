@@ -1,0 +1,153 @@
+{
+  "weekKey": "2024-W49",
+  "weekStart": "2024-12-02",
+  "weekEnd": "2024-12-08",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2024-12-02",
+      "time": "22:00",
+      "ts": 1733151600000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "48.4",
+      "forecast": "47.7",
+      "previous": "46.5"
+    },
+    {
+      "date": "2024-12-03",
+      "time": "14:30",
+      "ts": 1733211000000,
+      "curr": "CHF",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2024-12-03",
+      "time": "22:00",
+      "ts": 1733238000000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "7.74M",
+      "forecast": "7.51M",
+      "previous": "7.37M"
+    },
+    {
+      "date": "2024-12-04",
+      "time": "07:30",
+      "ts": 1733272200000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.5%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-12-04",
+      "time": "20:15",
+      "ts": 1733318100000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "146K",
+      "forecast": "152K",
+      "previous": "184K"
+    },
+    {
+      "date": "2024-12-04",
+      "time": "22:00",
+      "ts": 1733324400000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "52.1",
+      "forecast": "55.7",
+      "previous": "56.0"
+    },
+    {
+      "date": "2024-12-05",
+      "time": "01:45",
+      "ts": 1733337900000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-12-05",
+      "time": "03:30",
+      "ts": 1733344200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "224K",
+      "forecast": "215K",
+      "previous": "215K"
+    },
+    {
+      "date": "2024-12-06",
+      "time": "03:30",
+      "ts": 1733430600000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.8%",
+      "forecast": "6.6%",
+      "previous": "6.5%"
+    },
+    {
+      "date": "2024-12-06",
+      "time": "03:30",
+      "ts": 1733430600000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "4.1%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "2024-12-06",
+      "time": "03:30",
+      "ts": 1733430600000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "227K",
+      "forecast": "218K",
+      "previous": "36K"
+    },
+    {
+      "date": "2024-12-06",
+      "time": "03:30",
+      "ts": 1733430600000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2024-12-06",
+      "time": "20:30",
+      "ts": 1733491800000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "50.5K",
+      "forecast": "24.7K",
+      "previous": "14.5K"
+    }
+  ]
+}

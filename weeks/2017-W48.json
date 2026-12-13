@@ -1,0 +1,252 @@
+{
+  "weekKey": "2017-W48",
+  "weekStart": "2017-11-27",
+  "weekEnd": "2017-12-03",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2017-11-28",
+      "time": "03:30",
+      "ts": 1511814600000,
+      "curr": "GBP",
+      "event": "Bank Stress Test Results",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-28",
+      "time": "14:30",
+      "ts": 1511854200000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-28",
+      "time": "21:45",
+      "ts": 1511880300000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-28",
+      "time": "22:00",
+      "ts": 1511881200000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "129.5",
+      "forecast": "123.9",
+      "previous": "126.2"
+    },
+    {
+      "date": "2017-11-28",
+      "time": "23:30",
+      "ts": 1511886600000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-29",
+      "time": "03:00",
+      "ts": 1511899200000,
+      "curr": "NZD",
+      "event": "RBNZ Financial Stability Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-29",
+      "time": "03:45",
+      "ts": 1511901900000,
+      "curr": "USD",
+      "event": "Treasury Sec Mnuchin Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-29",
+      "time": "07:00",
+      "ts": 1511913600000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Spencer Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-29",
+      "time": "20:30",
+      "ts": 1511962200000,
+      "curr": "USD",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "3.3%",
+      "previous": "3.0%"
+    },
+    {
+      "date": "2017-11-29",
+      "time": "21:00",
+      "ts": 1511964000000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-29",
+      "time": "22:00",
+      "ts": 1511967600000,
+      "curr": "USD",
+      "event": "Fed Chair Yellen Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-29",
+      "time": "22:30",
+      "ts": 1511969400000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-3.4M",
+      "forecast": "-2.5M",
+      "previous": "-1.9M"
+    },
+    {
+      "date": "2017-11-30",
+      "time": "03:29",
+      "ts": 1511987399000,
+      "curr": "ALL",
+      "event": "OPEC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-30",
+      "time": "03:30",
+      "ts": 1511987400000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "238K",
+      "forecast": "241K",
+      "previous": "240K"
+    },
+    {
+      "date": "2017-11-30",
+      "time": "07:00",
+      "ts": 1512000000000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-39.3",
+      "forecast": "",
+      "previous": "-10.1"
+    },
+    {
+      "date": "2017-11-30",
+      "time": "07:30",
+      "ts": 1512001800000,
+      "curr": "AUD",
+      "event": "Private Capital Expenditure q/q",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "1.1%",
+      "previous": "1.1%"
+    },
+    {
+      "date": "2017-11-30",
+      "time": "17:00",
+      "ts": 1512036000000,
+      "curr": "EUR",
+      "event": "CPI Flash Estimate y/y",
+      "impact": "High",
+      "actual": "1.5%",
+      "forecast": "1.6%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2017-12-01",
+      "time": "03:30",
+      "ts": 1512073800000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.9%",
+      "forecast": "6.2%",
+      "previous": "6.3%"
+    },
+    {
+      "date": "2017-12-01",
+      "time": "03:30",
+      "ts": 1512073800000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2017-12-01",
+      "time": "16:30",
+      "ts": 1512120600000,
+      "curr": "GBP",
+      "event": "Final Manufacturing PMI",
+      "impact": "High",
+      "actual": "58.2",
+      "forecast": "56.6",
+      "previous": "56.6"
+    },
+    {
+      "date": "2017-12-01",
+      "time": "20:30",
+      "ts": 1512135000000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "79.5K",
+      "forecast": "10.2K",
+      "previous": "35.3K"
+    },
+    {
+      "date": "2017-12-01",
+      "time": "22:00",
+      "ts": 1512140400000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "58.2",
+      "forecast": "58.4",
+      "previous": "58.7"
+    }
+  ]
+}

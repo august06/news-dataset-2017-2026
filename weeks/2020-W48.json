@@ -1,0 +1,76 @@
+{
+  "weekKey": "2020-W48",
+  "weekStart": "2020-11-23",
+  "weekEnd": "2020-11-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 6,
+  "events": [
+    {
+      "date": "2020-11-23",
+      "time": "03:30",
+      "ts": 1606077000000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "46.2",
+      "forecast": "46.1",
+      "previous": "49.5"
+    },
+    {
+      "date": "2020-11-23",
+      "time": "15:15",
+      "ts": 1606119300000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "38.0",
+      "forecast": "39.2",
+      "previous": "46.5"
+    },
+    {
+      "date": "2020-11-23",
+      "time": "15:30",
+      "ts": 1606120200000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "57.9",
+      "forecast": "56.0",
+      "previous": "58.2"
+    },
+    {
+      "date": "2020-11-23",
+      "time": "22:30",
+      "ts": 1606145400000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-11-25",
+      "time": "05:00",
+      "ts": 1606255200000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-11-26",
+      "time": "02:00",
+      "ts": 1606330800000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

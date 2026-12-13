@@ -1,0 +1,230 @@
+{
+  "weekKey": "2025-W07",
+  "weekStart": "2025-02-10",
+  "weekEnd": "2025-02-16",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2025-02-11",
+      "time": "04:30",
+      "ts": 1739223000000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-11",
+      "time": "19:15",
+      "ts": 1739276100000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-11",
+      "time": "22:00",
+      "ts": 1739286000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-12",
+      "time": "03:30",
+      "ts": 1739305800000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.0%",
+      "forecast": "2.9%",
+      "previous": "2.9%"
+    },
+    {
+      "date": "2025-02-12",
+      "time": "03:30",
+      "ts": 1739305800000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2025-02-12",
+      "time": "03:30",
+      "ts": 1739305800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-12",
+      "time": "03:40",
+      "ts": 1739306400000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-12",
+      "time": "20:30",
+      "ts": 1739367000000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2025-02-13",
+      "time": "03:29",
+      "ts": 1739392199000,
+      "curr": "EUR",
+      "event": "Greek Presidential Elections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-13",
+      "time": "03:30",
+      "ts": 1739392200000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2025-02-13",
+      "time": "03:30",
+      "ts": 1739392200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "213K",
+      "forecast": "217K",
+      "previous": "220K"
+    },
+    {
+      "date": "2025-02-13",
+      "time": "03:30",
+      "ts": 1739392200000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2025-02-13",
+      "time": "03:48",
+      "ts": 1739393280000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-13",
+      "time": "09:00",
+      "ts": 1739412000000,
+      "curr": "NZD",
+      "event": "Inflation Expectations q/q",
+      "impact": "High",
+      "actual": "2.06%",
+      "forecast": "",
+      "previous": "2.12%"
+    },
+    {
+      "date": "2025-02-13",
+      "time": "14:30",
+      "ts": 1739431800000,
+      "curr": "CHF",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2025-02-13",
+      "time": "20:30",
+      "ts": 1739453400000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2025-02-14",
+      "time": "01:36",
+      "ts": 1739471760000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-14",
+      "time": "03:30",
+      "ts": 1739478600000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.9%",
+      "forecast": "-0.2%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2025-02-14",
+      "time": "03:30",
+      "ts": 1739478600000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "0.3%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2025-02-15",
+      "time": "02:08",
+      "ts": 1739560080000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

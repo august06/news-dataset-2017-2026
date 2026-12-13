@@ -1,0 +1,197 @@
+{
+  "weekKey": "2018-W17",
+  "weekStart": "2018-04-23",
+  "weekEnd": "2018-04-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2018-04-24",
+      "time": "02:30",
+      "ts": 1524511800000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2018-04-24",
+      "time": "02:30",
+      "ts": 1524511800000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-24",
+      "time": "08:30",
+      "ts": 1524533400000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2018-04-24",
+      "time": "21:00",
+      "ts": 1524578400000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "128.7",
+      "forecast": "126.0",
+      "previous": "127.0"
+    },
+    {
+      "date": "2018-04-25",
+      "time": "21:30",
+      "ts": 1524666600000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "2.2M",
+      "forecast": "-1.6M",
+      "previous": "-1.1M"
+    },
+    {
+      "date": "2018-04-26",
+      "time": "02:30",
+      "ts": 1524684600000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-26",
+      "time": "02:30",
+      "ts": 1524684600000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.5%",
+      "previous": "1.0%"
+    },
+    {
+      "date": "2018-04-26",
+      "time": "03:15",
+      "ts": 1524687300000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-26",
+      "time": "18:45",
+      "ts": 1524743100000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2018-04-26",
+      "time": "19:30",
+      "ts": 1524745800000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-27",
+      "time": "02:30",
+      "ts": 1524771000000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-27",
+      "time": "10:03",
+      "ts": 1524798180000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-27",
+      "time": "13:29",
+      "ts": 1524810540000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-27",
+      "time": "15:00",
+      "ts": 1524816000000,
+      "curr": "CHF",
+      "event": "SNB Chairman Jordan Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-27",
+      "time": "15:30",
+      "ts": 1524817800000,
+      "curr": "GBP",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2018-04-27",
+      "time": "19:30",
+      "ts": 1524832200000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "2.0%",
+      "previous": "2.9%"
+    },
+    {
+      "date": "2018-04-27",
+      "time": "21:00",
+      "ts": 1524837600000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

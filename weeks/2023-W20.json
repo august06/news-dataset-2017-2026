@@ -1,0 +1,164 @@
+{
+  "weekKey": "2023-W20",
+  "weekStart": "2023-05-15",
+  "weekEnd": "2023-05-21",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2023-05-15",
+      "time": "18:30",
+      "ts": 1684150200000,
+      "curr": "USD",
+      "event": "Empire State Manufacturing Index",
+      "impact": "High",
+      "actual": "-31.8",
+      "forecast": "-3.7",
+      "previous": "10.8"
+    },
+    {
+      "date": "2023-05-16",
+      "time": "02:30",
+      "ts": 1684179000000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "4.3%",
+      "previous": "4.5%"
+    },
+    {
+      "date": "2023-05-16",
+      "time": "02:30",
+      "ts": 1684179000000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "4.1%",
+      "previous": "4.4%"
+    },
+    {
+      "date": "2023-05-16",
+      "time": "02:30",
+      "ts": 1684179000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.8%",
+      "previous": "-0.7%"
+    },
+    {
+      "date": "2023-05-16",
+      "time": "02:30",
+      "ts": 1684179000000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "-0.5%"
+    },
+    {
+      "date": "2023-05-16",
+      "time": "12:00",
+      "ts": 1684213200000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "46.7K",
+      "forecast": "31.2K",
+      "previous": "26.5K"
+    },
+    {
+      "date": "2023-05-16",
+      "time": "18:30",
+      "ts": 1684236600000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2023-05-17",
+      "time": "07:30",
+      "ts": 1684283400000,
+      "curr": "AUD",
+      "event": "Wage Price Index q/q",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.9%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2023-05-17",
+      "time": "15:50",
+      "ts": 1684313400000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-05-18",
+      "time": "02:30",
+      "ts": 1684351800000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.5%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2023-05-18",
+      "time": "02:30",
+      "ts": 1684351800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "242K",
+      "forecast": "253K",
+      "previous": "264K"
+    },
+    {
+      "date": "2023-05-18",
+      "time": "07:30",
+      "ts": 1684369800000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-4.3K",
+      "forecast": "24.8K",
+      "previous": "61.1K"
+    },
+    {
+      "date": "2023-05-18",
+      "time": "21:00",
+      "ts": 1684418400000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-05-19",
+      "time": "21:00",
+      "ts": 1684504800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

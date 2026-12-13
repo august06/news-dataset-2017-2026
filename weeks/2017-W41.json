@@ -1,0 +1,164 @@
+{
+  "weekKey": "2017-W41",
+  "weekStart": "2017-10-09",
+  "weekEnd": "2017-10-15",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2017-10-10",
+      "time": "15:30",
+      "ts": 1507624200000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.2%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2017-10-12",
+      "time": "01:00",
+      "ts": 1507744800000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-12",
+      "time": "03:30",
+      "ts": 1507753800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "243K",
+      "forecast": "251K",
+      "previous": "258K"
+    },
+    {
+      "date": "2017-10-12",
+      "time": "03:30",
+      "ts": 1507753800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2017-10-12",
+      "time": "21:30",
+      "ts": 1507818600000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-12",
+      "time": "22:00",
+      "ts": 1507820400000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-2.7M",
+      "forecast": "-1.9M",
+      "previous": "-6.0M"
+    },
+    {
+      "date": "2017-10-13",
+      "time": "03:30",
+      "ts": 1507840200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.6%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2017-10-13",
+      "time": "03:30",
+      "ts": 1507840200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.9%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2017-10-13",
+      "time": "03:30",
+      "ts": 1507840200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.2%",
+      "forecast": "2.3%",
+      "previous": "1.9%"
+    },
+    {
+      "date": "2017-10-13",
+      "time": "03:30",
+      "ts": 1507840200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.6%",
+      "forecast": "1.7%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2017-10-13",
+      "time": "19:30",
+      "ts": 1507897800000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2017-10-15",
+      "time": "00:00",
+      "ts": 1508000400000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-15",
+      "time": "03:30",
+      "ts": 1508013000000,
+      "curr": "USD",
+      "event": "Fed Chair Yellen Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-15",
+      "time": "20:00",
+      "ts": 1508072400000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

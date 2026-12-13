@@ -1,0 +1,87 @@
+{
+  "weekKey": "2022-W02",
+  "weekStart": "2022-01-10",
+  "weekEnd": "2022-01-16",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 7,
+  "events": [
+    {
+      "date": "2022-01-11",
+      "time": "22:00",
+      "ts": 1641913200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-01-12",
+      "time": "03:30",
+      "ts": 1641933000000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "7.0%",
+      "forecast": "7.0%",
+      "previous": "6.8%"
+    },
+    {
+      "date": "2022-01-12",
+      "time": "03:30",
+      "ts": 1641933000000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.4%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2022-01-12",
+      "time": "20:30",
+      "ts": 1641994200000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2022-01-13",
+      "time": "20:30",
+      "ts": 1642080600000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.4%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2022-01-14",
+      "time": "03:30",
+      "ts": 1642105800000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-1.9%",
+      "forecast": "0.0%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2022-01-14",
+      "time": "20:30",
+      "ts": 1642167000000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-2.3%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    }
+  ]
+}

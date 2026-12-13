@@ -1,0 +1,65 @@
+{
+  "weekKey": "2018-W47",
+  "weekStart": "2018-11-19",
+  "weekEnd": "2018-11-25",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 5,
+  "events": [
+    {
+      "date": "2018-11-20",
+      "time": "17:00",
+      "ts": 1542708000000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-11-21",
+      "time": "03:30",
+      "ts": 1542745800000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.4%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2018-11-22",
+      "time": "19:39",
+      "ts": 1542890340000,
+      "curr": "GBP",
+      "event": "Prime Minister May Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-11-23",
+      "time": "03:30",
+      "ts": 1542918600000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.1%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2018-11-23",
+      "time": "20:30",
+      "ts": 1542979800000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "-0.4%"
+    }
+  ]
+}

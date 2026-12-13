@@ -1,0 +1,65 @@
+{
+  "weekKey": "2020-W34",
+  "weekStart": "2020-08-17",
+  "weekEnd": "2020-08-23",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 5,
+  "events": [
+    {
+      "date": "2020-08-18",
+      "time": "08:30",
+      "ts": 1597714200000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-08-20",
+      "time": "02:29",
+      "ts": 1597865399000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-08-21",
+      "time": "02:30",
+      "ts": 1597951800000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "50.8",
+      "forecast": "55.3",
+      "previous": "55.6"
+    },
+    {
+      "date": "2020-08-21",
+      "time": "14:15",
+      "ts": 1597994100000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "51.9",
+      "forecast": "56.3",
+      "previous": "57.3"
+    },
+    {
+      "date": "2020-08-21",
+      "time": "14:30",
+      "ts": 1597995000000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "53.0",
+      "forecast": "52.2",
+      "previous": "51.0"
+    }
+  ]
+}

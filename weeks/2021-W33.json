@@ -1,0 +1,142 @@
+{
+  "weekKey": "2021-W33",
+  "weekStart": "2021-08-16",
+  "weekEnd": "2021-08-22",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 12,
+  "events": [
+    {
+      "date": "2021-08-17",
+      "time": "02:30",
+      "ts": 1629142200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "0.2%",
+      "previous": "1.6%"
+    },
+    {
+      "date": "2021-08-17",
+      "time": "02:30",
+      "ts": 1629142200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-1.1%",
+      "forecast": "-0.2%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2021-08-18",
+      "time": "00:30",
+      "ts": 1629221400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-08-18",
+      "time": "02:30",
+      "ts": 1629228600000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-08-18",
+      "time": "02:30",
+      "ts": 1629228600000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-08-18",
+      "time": "09:00",
+      "ts": 1629252000000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "0.25%",
+      "forecast": "0.50%",
+      "previous": "0.25%"
+    },
+    {
+      "date": "2021-08-18",
+      "time": "10:00",
+      "ts": 1629255600000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-08-18",
+      "time": "13:00",
+      "ts": 1629266400000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.0%",
+      "forecast": "2.3%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "2021-08-18",
+      "time": "19:30",
+      "ts": 1629289800000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2021-08-19",
+      "time": "01:00",
+      "ts": 1629309600000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-08-19",
+      "time": "02:30",
+      "ts": 1629315000000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.6%",
+      "forecast": "5.0%",
+      "previous": "4.9%"
+    },
+    {
+      "date": "2021-08-19",
+      "time": "08:30",
+      "ts": 1629336600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "2.2K",
+      "forecast": "-42.5K",
+      "previous": "29.1K"
+    }
+  ]
+}

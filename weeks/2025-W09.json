@@ -1,0 +1,131 @@
+{
+  "weekKey": "2025-W09",
+  "weekStart": "2025-02-24",
+  "weekEnd": "2025-03-02",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2025-02-24",
+      "time": "03:29",
+      "ts": 1740342599000,
+      "curr": "EUR",
+      "event": "German Federal Elections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-25",
+      "time": "02:49",
+      "ts": 1740426540000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-26",
+      "time": "03:59",
+      "ts": 1740517140000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-26",
+      "time": "07:30",
+      "ts": 1740529800000,
+      "curr": "AUD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.6%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "2025-02-27",
+      "time": "03:30",
+      "ts": 1740601800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "242K",
+      "forecast": "222K",
+      "previous": "220K"
+    },
+    {
+      "date": "2025-02-27",
+      "time": "03:30",
+      "ts": 1740601800000,
+      "curr": "USD",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "2.3%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2025-02-28",
+      "time": "03:30",
+      "ts": 1740688200000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2025-02-28",
+      "time": "20:30",
+      "ts": 1740749400000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2025-03-01",
+      "time": "00:15",
+      "ts": 1740762900000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-03-01",
+      "time": "03:29",
+      "ts": 1740774599000,
+      "curr": "EUR",
+      "event": "German Prelim CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2025-03-01",
+      "time": "08:30",
+      "ts": 1740792600000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.2",
+      "forecast": "49.9",
+      "previous": "49.1"
+    }
+  ]
+}

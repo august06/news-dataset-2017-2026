@@ -1,0 +1,263 @@
+{
+  "weekKey": "2018-W19",
+  "weekStart": "2018-05-07",
+  "weekEnd": "2018-05-13",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 23,
+  "events": [
+    {
+      "date": "2018-05-08",
+      "time": "08:30",
+      "ts": 1525743000000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.2%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2018-05-08",
+      "time": "10:00",
+      "ts": 1525748400000,
+      "curr": "NZD",
+      "event": "Inflation Expectations q/q",
+      "impact": "High",
+      "actual": "2.01%",
+      "forecast": "",
+      "previous": "2.11%"
+    },
+    {
+      "date": "2018-05-08",
+      "time": "14:15",
+      "ts": 1525763700000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-08",
+      "time": "16:30",
+      "ts": 1525771800000,
+      "curr": "AUD",
+      "event": "Annual Budget Release",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-09",
+      "time": "01:00",
+      "ts": 1525802400000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-09",
+      "time": "02:30",
+      "ts": 1525807800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2018-05-09",
+      "time": "21:30",
+      "ts": 1525876200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-2.2M",
+      "forecast": "-0.2M",
+      "previous": "6.2M"
+    },
+    {
+      "date": "2018-05-10",
+      "time": "02:30",
+      "ts": 1525894200000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-10",
+      "time": "02:30",
+      "ts": 1525894200000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "0.50%",
+      "forecast": "0.50%",
+      "previous": "0.50%"
+    },
+    {
+      "date": "2018-05-10",
+      "time": "02:30",
+      "ts": 1525894200000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "2-0-7",
+      "forecast": "2-0-7",
+      "previous": "2-0-7"
+    },
+    {
+      "date": "2018-05-10",
+      "time": "02:30",
+      "ts": 1525894200000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-10",
+      "time": "02:30",
+      "ts": 1525894200000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-10",
+      "time": "02:30",
+      "ts": 1525894200000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2018-05-10",
+      "time": "02:30",
+      "ts": 1525894200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.5%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "2018-05-10",
+      "time": "02:30",
+      "ts": 1525894200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2018-05-10",
+      "time": "04:00",
+      "ts": 1525899600000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2018-05-10",
+      "time": "05:00",
+      "ts": 1525903200000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-10",
+      "time": "08:10",
+      "ts": 1525914600000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-10",
+      "time": "15:30",
+      "ts": 1525941000000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.2%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2018-05-10",
+      "time": "18:00",
+      "ts": 1525950000000,
+      "curr": "GBP",
+      "event": "BOE Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-11",
+      "time": "02:30",
+      "ts": 1525980600000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.8%",
+      "forecast": "5.8%",
+      "previous": "5.8%"
+    },
+    {
+      "date": "2018-05-11",
+      "time": "19:30",
+      "ts": 1526041800000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-1.1K",
+      "forecast": "17.8K",
+      "previous": "32.3K"
+    },
+    {
+      "date": "2018-05-11",
+      "time": "20:15",
+      "ts": 1526044500000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

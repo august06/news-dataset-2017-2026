@@ -1,0 +1,120 @@
+{
+  "weekKey": "2020-W09",
+  "weekStart": "2020-02-24",
+  "weekEnd": "2020-03-01",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2020-02-24",
+      "time": "04:45",
+      "ts": 1582494300000,
+      "curr": "NZD",
+      "event": "Retail Sales q/q",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.8%",
+      "previous": "1.7%"
+    },
+    {
+      "date": "2020-02-24",
+      "time": "16:00",
+      "ts": 1582534800000,
+      "curr": "EUR",
+      "event": "German ifo Business Climate",
+      "impact": "High",
+      "actual": "96.1",
+      "forecast": "95.0",
+      "previous": "96.0"
+    },
+    {
+      "date": "2020-02-25",
+      "time": "22:00",
+      "ts": 1582642800000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "130.7",
+      "forecast": "132.6",
+      "previous": "130.4"
+    },
+    {
+      "date": "2020-02-26",
+      "time": "20:30",
+      "ts": 1582723800000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-27",
+      "time": "07:00",
+      "ts": 1582761600000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-19.4",
+      "forecast": "",
+      "previous": "-13.2"
+    },
+    {
+      "date": "2020-02-27",
+      "time": "07:30",
+      "ts": 1582763400000,
+      "curr": "AUD",
+      "event": "Private Capital Expenditure q/q",
+      "impact": "High",
+      "actual": "-2.8%",
+      "forecast": "0.5%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2020-02-28",
+      "time": "20:30",
+      "ts": 1582896600000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2020-02-29",
+      "time": "02:30",
+      "ts": 1582918200000,
+      "curr": "USD",
+      "event": "Fed Announcement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-29",
+      "time": "03:30",
+      "ts": 1582921800000,
+      "curr": "CNY",
+      "event": "Non-Manufacturing PMI",
+      "impact": "High",
+      "actual": "29.6",
+      "forecast": "51.4",
+      "previous": "54.1"
+    },
+    {
+      "date": "2020-02-29",
+      "time": "08:00",
+      "ts": 1582938000000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "35.7",
+      "forecast": "45.1",
+      "previous": "50.0"
+    }
+  ]
+}

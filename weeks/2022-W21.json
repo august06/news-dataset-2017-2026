@@ -1,0 +1,131 @@
+{
+  "weekKey": "2022-W21",
+  "weekStart": "2022-05-23",
+  "weekEnd": "2022-05-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2022-05-23",
+      "time": "02:30",
+      "ts": 1653247800000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-05-24",
+      "time": "02:30",
+      "ts": 1653334200000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "56.3",
+      "forecast": "57.2",
+      "previous": "57.6"
+    },
+    {
+      "date": "2022-05-24",
+      "time": "14:30",
+      "ts": 1653377400000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "54.7",
+      "forecast": "54.1",
+      "previous": "54.6"
+    },
+    {
+      "date": "2022-05-25",
+      "time": "02:30",
+      "ts": 1653420600000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-05-25",
+      "time": "02:30",
+      "ts": 1653420600000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-05-25",
+      "time": "09:00",
+      "ts": 1653444000000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "2.00%",
+      "forecast": "2.00%",
+      "previous": "1.50%"
+    },
+    {
+      "date": "2022-05-25",
+      "time": "10:00",
+      "ts": 1653447600000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-05-26",
+      "time": "01:00",
+      "ts": 1653501600000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-05-26",
+      "time": "02:30",
+      "ts": 1653507000000,
+      "curr": "USD",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "-1.5%",
+      "forecast": "-1.3%",
+      "previous": "-1.4%"
+    },
+    {
+      "date": "2022-05-26",
+      "time": "04:10",
+      "ts": 1653513000000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-05-27",
+      "time": "19:30",
+      "ts": 1653654600000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    }
+  ]
+}

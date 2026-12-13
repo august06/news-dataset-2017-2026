@@ -1,0 +1,32 @@
+{
+  "weekKey": "2024-W52",
+  "weekStart": "2024-12-23",
+  "weekEnd": "2024-12-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 2,
+  "events": [
+    {
+      "date": "2024-12-23",
+      "time": "20:30",
+      "ts": 1734960600000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-12-26",
+      "time": "20:30",
+      "ts": 1735219800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "219K",
+      "forecast": "223K",
+      "previous": "220K"
+    }
+  ]
+}

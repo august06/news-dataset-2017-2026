@@ -1,0 +1,98 @@
+{
+  "weekKey": "2023-W09",
+  "weekStart": "2023-02-27",
+  "weekEnd": "2023-03-05",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 8,
+  "events": [
+    {
+      "date": "2023-02-27",
+      "time": "11:10",
+      "ts": 1677471000000,
+      "curr": "JPY",
+      "event": "BOJ Gov Ueda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-02-28",
+      "time": "20:30",
+      "ts": 1677591000000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.0%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2023-02-28",
+      "time": "22:00",
+      "ts": 1677596400000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "102.9",
+      "forecast": "108.5",
+      "previous": "106.0"
+    },
+    {
+      "date": "2023-03-01",
+      "time": "03:30",
+      "ts": 1677616200000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-01",
+      "time": "07:30",
+      "ts": 1677630600000,
+      "curr": "AUD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "7.4%",
+      "forecast": "8.1%",
+      "previous": "8.4%"
+    },
+    {
+      "date": "2023-03-01",
+      "time": "22:00",
+      "ts": 1677682800000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "47.7",
+      "forecast": "47.9",
+      "previous": "47.4"
+    },
+    {
+      "date": "2023-03-03",
+      "time": "02:06",
+      "ts": 1677783960000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-03",
+      "time": "22:00",
+      "ts": 1677855600000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "55.1",
+      "forecast": "54.5",
+      "previous": "55.2"
+    }
+  ]
+}

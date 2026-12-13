@@ -1,0 +1,186 @@
+{
+  "weekKey": "2023-W46",
+  "weekStart": "2023-11-13",
+  "weekEnd": "2023-11-19",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 16,
+  "events": [
+    {
+      "date": "2023-11-14",
+      "time": "03:30",
+      "ts": 1699907400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2023-11-14",
+      "time": "03:30",
+      "ts": 1699907400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.2%",
+      "forecast": "3.3%",
+      "previous": "3.7%"
+    },
+    {
+      "date": "2023-11-14",
+      "time": "14:00",
+      "ts": 1699945200000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "17.8K",
+      "forecast": "15.0K",
+      "previous": "9.0K"
+    },
+    {
+      "date": "2023-11-14",
+      "time": "20:30",
+      "ts": 1699968600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2023-11-15",
+      "time": "03:30",
+      "ts": 1699993800000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "4.6%",
+      "forecast": "4.7%",
+      "previous": "6.7%"
+    },
+    {
+      "date": "2023-11-15",
+      "time": "03:30",
+      "ts": 1699993800000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2023-11-15",
+      "time": "03:30",
+      "ts": 1699993800000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "-0.1%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2023-11-15",
+      "time": "03:30",
+      "ts": 1699993800000,
+      "curr": "USD",
+      "event": "Empire State Manufacturing Index",
+      "impact": "High",
+      "actual": "9.1",
+      "forecast": "-3.3",
+      "previous": "-4.6"
+    },
+    {
+      "date": "2023-11-15",
+      "time": "03:30",
+      "ts": 1699993800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "-0.5%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2023-11-15",
+      "time": "03:30",
+      "ts": 1699993800000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.3%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2023-11-15",
+      "time": "07:30",
+      "ts": 1700008200000,
+      "curr": "AUD",
+      "event": "Wage Price Index q/q",
+      "impact": "High",
+      "actual": "1.3%",
+      "forecast": "1.3%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2023-11-15",
+      "time": "09:00",
+      "ts": 1700013600000,
+      "curr": "CNY",
+      "event": "Industrial Production y/y",
+      "impact": "High",
+      "actual": "4.6%",
+      "forecast": "4.5%",
+      "previous": "4.5%"
+    },
+    {
+      "date": "2023-11-16",
+      "time": "03:30",
+      "ts": 1700080200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.7%",
+      "previous": "3.6%"
+    },
+    {
+      "date": "2023-11-16",
+      "time": "07:30",
+      "ts": 1700094600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "55.0K",
+      "forecast": "22.8K",
+      "previous": "7.8K"
+    },
+    {
+      "date": "2023-11-16",
+      "time": "20:30",
+      "ts": 1700141400000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "231K",
+      "forecast": "221K",
+      "previous": "218K"
+    },
+    {
+      "date": "2023-11-17",
+      "time": "14:00",
+      "ts": 1700204400000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "0.5%",
+      "previous": "-1.1%"
+    }
+  ]
+}

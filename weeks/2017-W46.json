@@ -1,0 +1,263 @@
+{
+  "weekKey": "2017-W46",
+  "weekStart": "2017-11-13",
+  "weekEnd": "2017-11-19",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 23,
+  "events": [
+    {
+      "date": "2017-11-14",
+      "time": "00:45",
+      "ts": 1510595100000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-14",
+      "time": "03:30",
+      "ts": 1510605000000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-14",
+      "time": "03:30",
+      "ts": 1510605000000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-14",
+      "time": "03:30",
+      "ts": 1510605000000,
+      "curr": "USD",
+      "event": "Fed Chair Yellen Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-14",
+      "time": "09:00",
+      "ts": 1510624800000,
+      "curr": "CNY",
+      "event": "Industrial Production y/y",
+      "impact": "High",
+      "actual": "6.2%",
+      "forecast": "6.3%",
+      "previous": "6.6%"
+    },
+    {
+      "date": "2017-11-14",
+      "time": "16:30",
+      "ts": 1510651800000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.0%",
+      "forecast": "3.1%",
+      "previous": "3.0%"
+    },
+    {
+      "date": "2017-11-14",
+      "time": "17:00",
+      "ts": 1510653600000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-14",
+      "time": "20:30",
+      "ts": 1510666200000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2017-11-15",
+      "time": "03:30",
+      "ts": 1510691400000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "1.2%"
+    },
+    {
+      "date": "2017-11-15",
+      "time": "03:30",
+      "ts": 1510691400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2017-11-15",
+      "time": "03:30",
+      "ts": 1510691400000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.0%",
+      "previous": "1.9%"
+    },
+    {
+      "date": "2017-11-15",
+      "time": "03:30",
+      "ts": 1510691400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.0%",
+      "forecast": "2.0%",
+      "previous": "2.2%"
+    },
+    {
+      "date": "2017-11-15",
+      "time": "16:30",
+      "ts": 1510738200000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "2.2%",
+      "forecast": "2.1%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2017-11-15",
+      "time": "20:00",
+      "ts": 1510750800000,
+      "curr": "GBP",
+      "event": "MPC Member Broadbent Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-15",
+      "time": "20:30",
+      "ts": 1510752600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2017-11-15",
+      "time": "22:30",
+      "ts": 1510759800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "1.9M",
+      "forecast": "-2.1M",
+      "previous": "2.2M"
+    },
+    {
+      "date": "2017-11-16",
+      "time": "03:30",
+      "ts": 1510777800000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.4%",
+      "forecast": "5.5%",
+      "previous": "5.5%"
+    },
+    {
+      "date": "2017-11-16",
+      "time": "03:30",
+      "ts": 1510777800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "249K",
+      "forecast": "235K",
+      "previous": "239K"
+    },
+    {
+      "date": "2017-11-16",
+      "time": "07:30",
+      "ts": 1510792200000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "3.7K",
+      "forecast": "17.8K",
+      "previous": "26.6K"
+    },
+    {
+      "date": "2017-11-16",
+      "time": "16:30",
+      "ts": 1510824600000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.1%",
+      "previous": "-0.7%"
+    },
+    {
+      "date": "2017-11-17",
+      "time": "03:30",
+      "ts": 1510864200000,
+      "curr": "USD",
+      "event": "Building Permits",
+      "impact": "High",
+      "actual": "1.30M",
+      "forecast": "1.25M",
+      "previous": "1.23M"
+    },
+    {
+      "date": "2017-11-17",
+      "time": "15:30",
+      "ts": 1510907400000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-17",
+      "time": "20:30",
+      "ts": 1510925400000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.2%"
+    }
+  ]
+}

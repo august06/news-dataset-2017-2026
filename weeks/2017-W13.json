@@ -1,0 +1,109 @@
+{
+  "weekKey": "2017-W13",
+  "weekStart": "2017-03-27",
+  "weekEnd": "2017-04-02",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2017-03-27",
+      "time": "15:00",
+      "ts": 1490601600000,
+      "curr": "EUR",
+      "event": "German ifo Business Climate",
+      "impact": "High",
+      "actual": "112.3",
+      "forecast": "111.2",
+      "previous": "111.1"
+    },
+    {
+      "date": "2017-03-28",
+      "time": "21:00",
+      "ts": 1490709600000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "125.6",
+      "forecast": "113.9",
+      "previous": "116.1"
+    },
+    {
+      "date": "2017-03-28",
+      "time": "21:10",
+      "ts": 1490710200000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-03-29",
+      "time": "21:30",
+      "ts": 1490797800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "0.9M",
+      "forecast": "1.2M",
+      "previous": "5.0M"
+    },
+    {
+      "date": "2017-03-30",
+      "time": "02:30",
+      "ts": 1490815800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "258K",
+      "forecast": "244K",
+      "previous": "261K"
+    },
+    {
+      "date": "2017-03-30",
+      "time": "02:30",
+      "ts": 1490815800000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "2.0%",
+      "previous": "1.9%"
+    },
+    {
+      "date": "2017-03-31",
+      "time": "15:30",
+      "ts": 1490949000000,
+      "curr": "GBP",
+      "event": "Current Account",
+      "impact": "High",
+      "actual": "-12.1B",
+      "forecast": "-16.3B",
+      "previous": "-25.7B"
+    },
+    {
+      "date": "2017-03-31",
+      "time": "19:30",
+      "ts": 1490963400000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2017-04-01",
+      "time": "08:45",
+      "ts": 1491011100000,
+      "curr": "CNY",
+      "event": "Caixin Manufacturing PMI",
+      "impact": "High",
+      "actual": "51.2",
+      "forecast": "51.8",
+      "previous": "51.7"
+    }
+  ]
+}

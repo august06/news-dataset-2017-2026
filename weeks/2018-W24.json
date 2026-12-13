@@ -1,0 +1,263 @@
+{
+  "weekKey": "2018-W24",
+  "weekStart": "2018-06-11",
+  "weekEnd": "2018-06-17",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 23,
+  "events": [
+    {
+      "date": "2018-06-11",
+      "time": "15:30",
+      "ts": 1528705800000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "-1.4%",
+      "forecast": "0.3%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2018-06-12",
+      "time": "02:30",
+      "ts": 1528745400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.8%",
+      "forecast": "2.8%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "2018-06-12",
+      "time": "02:30",
+      "ts": 1528745400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2018-06-12",
+      "time": "15:30",
+      "ts": 1528792200000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.5%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2018-06-12",
+      "time": "19:30",
+      "ts": 1528806600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-06-13",
+      "time": "02:30",
+      "ts": 1528831800000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-13",
+      "time": "02:30",
+      "ts": 1528831800000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-13",
+      "time": "10:20",
+      "ts": 1528860000000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-13",
+      "time": "15:30",
+      "ts": 1528878600000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.4%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "2018-06-13",
+      "time": "19:30",
+      "ts": 1528893000000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-06-13",
+      "time": "21:30",
+      "ts": 1528900200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-4.1M",
+      "forecast": "-1.4M",
+      "previous": "2.1M"
+    },
+    {
+      "date": "2018-06-14",
+      "time": "01:00",
+      "ts": 1528912800000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "2.00%",
+      "forecast": "2.00%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2018-06-14",
+      "time": "01:30",
+      "ts": 1528914600000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-14",
+      "time": "02:30",
+      "ts": 1528918200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.4%",
+      "forecast": "5.5%",
+      "previous": "5.6%"
+    },
+    {
+      "date": "2018-06-14",
+      "time": "02:30",
+      "ts": 1528918200000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-14",
+      "time": "02:30",
+      "ts": 1528918200000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-14",
+      "time": "02:30",
+      "ts": 1528918200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2018-06-14",
+      "time": "02:30",
+      "ts": 1528918200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.5%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2018-06-14",
+      "time": "08:30",
+      "ts": 1528939800000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "12.0K",
+      "forecast": "18.8K",
+      "previous": "18.3K"
+    },
+    {
+      "date": "2018-06-14",
+      "time": "15:30",
+      "ts": 1528965000000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.3%",
+      "forecast": "0.5%",
+      "previous": "1.8%"
+    },
+    {
+      "date": "2018-06-14",
+      "time": "18:45",
+      "ts": 1528976700000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2018-06-15",
+      "time": "09:41",
+      "ts": 1529030460000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-15",
+      "time": "13:28",
+      "ts": 1529044080000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

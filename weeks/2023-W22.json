@@ -1,0 +1,153 @@
+{
+  "weekKey": "2023-W22",
+  "weekStart": "2023-05-29",
+  "weekEnd": "2023-06-04",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2023-05-30",
+      "time": "20:00",
+      "ts": 1685451600000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "102.3",
+      "forecast": "99.1",
+      "previous": "103.7"
+    },
+    {
+      "date": "2023-05-31",
+      "time": "05:00",
+      "ts": 1685484000000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-05-31",
+      "time": "07:30",
+      "ts": 1685493000000,
+      "curr": "AUD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "6.8%",
+      "forecast": "6.4%",
+      "previous": "6.3%"
+    },
+    {
+      "date": "2023-05-31",
+      "time": "18:30",
+      "ts": 1685532600000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "-0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2023-05-31",
+      "time": "20:00",
+      "ts": 1685538000000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "10.10M",
+      "forecast": "9.41M",
+      "previous": "9.75M"
+    },
+    {
+      "date": "2023-06-01",
+      "time": "02:29",
+      "ts": 1685561399000,
+      "curr": "EUR",
+      "event": "German Prelim CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.2%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2023-06-01",
+      "time": "15:00",
+      "ts": 1685606400000,
+      "curr": "EUR",
+      "event": "CPI Flash Estimate y/y",
+      "impact": "High",
+      "actual": "6.1%",
+      "forecast": "6.3%",
+      "previous": "7.0%"
+    },
+    {
+      "date": "2023-06-01",
+      "time": "18:15",
+      "ts": 1685618100000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "278K",
+      "forecast": "173K",
+      "previous": "291K"
+    },
+    {
+      "date": "2023-06-01",
+      "time": "18:30",
+      "ts": 1685619000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "232K",
+      "forecast": "236K",
+      "previous": "230K"
+    },
+    {
+      "date": "2023-06-01",
+      "time": "20:00",
+      "ts": 1685624400000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "46.9",
+      "forecast": "47.0",
+      "previous": "47.1"
+    },
+    {
+      "date": "2023-06-02",
+      "time": "02:30",
+      "ts": 1685647800000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.5%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2023-06-02",
+      "time": "02:30",
+      "ts": 1685647800000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "339K",
+      "forecast": "193K",
+      "previous": "294K"
+    },
+    {
+      "date": "2023-06-02",
+      "time": "18:30",
+      "ts": 1685705400000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    }
+  ]
+}

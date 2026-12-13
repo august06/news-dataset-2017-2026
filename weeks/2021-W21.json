@@ -1,0 +1,65 @@
+{
+  "weekKey": "2021-W21",
+  "weekStart": "2021-05-24",
+  "weekEnd": "2021-05-30",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 5,
+  "events": [
+    {
+      "date": "2021-05-24",
+      "time": "21:30",
+      "ts": 1621866600000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-05-26",
+      "time": "02:30",
+      "ts": 1621971000000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-05-26",
+      "time": "09:00",
+      "ts": 1621994400000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-05-26",
+      "time": "10:00",
+      "ts": 1621998000000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-05-27",
+      "time": "19:30",
+      "ts": 1622118600000,
+      "curr": "USD",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "6.4%",
+      "forecast": "6.5%",
+      "previous": "6.4%"
+    }
+  ]
+}

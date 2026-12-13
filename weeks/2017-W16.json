@@ -1,0 +1,197 @@
+{
+  "weekKey": "2017-W16",
+  "weekStart": "2017-04-17",
+  "weekEnd": "2017-04-23",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2017-04-17",
+      "time": "02:30",
+      "ts": 1492371000000,
+      "curr": "CNY",
+      "event": "Industrial Production y/y",
+      "impact": "High",
+      "actual": "7.6%",
+      "forecast": "6.2%",
+      "previous": "6.3%"
+    },
+    {
+      "date": "2017-04-17",
+      "time": "09:00",
+      "ts": 1492394400000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "6.9%",
+      "forecast": "6.8%",
+      "previous": "6.8%"
+    },
+    {
+      "date": "2017-04-17",
+      "time": "13:15",
+      "ts": 1492409700000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-18",
+      "time": "02:30",
+      "ts": 1492457400000,
+      "curr": "USD",
+      "event": "Building Permits",
+      "impact": "High",
+      "actual": "1.26M",
+      "forecast": "1.25M",
+      "previous": "1.22M"
+    },
+    {
+      "date": "2017-04-18",
+      "time": "08:30",
+      "ts": 1492479000000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-18",
+      "time": "17:05",
+      "ts": 1492509900000,
+      "curr": "GBP",
+      "event": "Prime Minister May Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-18",
+      "time": "21:19",
+      "ts": 1492525140000,
+      "curr": "NZD",
+      "event": "GDT Price Index",
+      "impact": "High",
+      "actual": "3.1%",
+      "forecast": "",
+      "previous": "1.6%"
+    },
+    {
+      "date": "2017-04-19",
+      "time": "21:30",
+      "ts": 1492612200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-1.0M",
+      "forecast": "-1.0M",
+      "previous": "-2.2M"
+    },
+    {
+      "date": "2017-04-20",
+      "time": "02:30",
+      "ts": 1492630200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "244K",
+      "forecast": "241K",
+      "previous": "234K"
+    },
+    {
+      "date": "2017-04-20",
+      "time": "05:45",
+      "ts": 1492641900000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.8%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2017-04-20",
+      "time": "19:30",
+      "ts": 1492691400000,
+      "curr": "USD",
+      "event": "Philly Fed Manufacturing Index",
+      "impact": "High",
+      "actual": "22.0",
+      "forecast": "25.6",
+      "previous": "32.8"
+    },
+    {
+      "date": "2017-04-20",
+      "time": "22:30",
+      "ts": 1492702200000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-20",
+      "time": "23:30",
+      "ts": 1492705800000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-21",
+      "time": "00:15",
+      "ts": 1492708500000,
+      "curr": "USD",
+      "event": "Treasury Sec Mnuchin Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-04-21",
+      "time": "15:30",
+      "ts": 1492763400000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-1.8%",
+      "forecast": "-0.3%",
+      "previous": "1.7%"
+    },
+    {
+      "date": "2017-04-21",
+      "time": "19:30",
+      "ts": 1492777800000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.4%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2017-04-23",
+      "time": "03:15",
+      "ts": 1492892100000,
+      "curr": "USD",
+      "event": "Treasury Sec Mnuchin Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

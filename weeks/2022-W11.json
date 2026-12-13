@@ -1,0 +1,175 @@
+{
+  "weekKey": "2022-W11",
+  "weekStart": "2022-03-14",
+  "weekEnd": "2022-03-20",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2022-03-15",
+      "time": "03:30",
+      "ts": 1647289800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "1.0%",
+      "previous": "1.0%"
+    },
+    {
+      "date": "2022-03-15",
+      "time": "07:30",
+      "ts": 1647304200000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-16",
+      "time": "03:30",
+      "ts": 1647376200000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-16",
+      "time": "03:30",
+      "ts": 1647376200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "4.9%"
+    },
+    {
+      "date": "2022-03-16",
+      "time": "03:30",
+      "ts": 1647376200000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-16",
+      "time": "03:30",
+      "ts": 1647376200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.9%",
+      "previous": "4.4%"
+    },
+    {
+      "date": "2022-03-16",
+      "time": "19:30",
+      "ts": 1647433800000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.9%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2022-03-17",
+      "time": "01:00",
+      "ts": 1647453600000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "0.50%",
+      "forecast": "0.50%",
+      "previous": "<0.25%"
+    },
+    {
+      "date": "2022-03-17",
+      "time": "01:30",
+      "ts": 1647455400000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-17",
+      "time": "03:30",
+      "ts": 1647462600000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.0%",
+      "forecast": "4.1%",
+      "previous": "4.2%"
+    },
+    {
+      "date": "2022-03-17",
+      "time": "03:30",
+      "ts": 1647462600000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "0.75%",
+      "forecast": "0.75%",
+      "previous": "0.50%"
+    },
+    {
+      "date": "2022-03-17",
+      "time": "03:30",
+      "ts": 1647462600000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "8-0-1",
+      "forecast": "9-0-0",
+      "previous": "9-0-0"
+    },
+    {
+      "date": "2022-03-17",
+      "time": "04:45",
+      "ts": 1647467100000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "3.0%",
+      "forecast": "3.3%",
+      "previous": "-3.6%"
+    },
+    {
+      "date": "2022-03-17",
+      "time": "07:30",
+      "ts": 1647477000000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "77.4K",
+      "forecast": "36.0K",
+      "previous": "28.3K"
+    },
+    {
+      "date": "2022-03-17",
+      "time": "19:00",
+      "ts": 1647518400000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

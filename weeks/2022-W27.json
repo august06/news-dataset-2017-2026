@@ -1,0 +1,120 @@
+{
+  "weekKey": "2022-W27",
+  "weekStart": "2022-07-04",
+  "weekEnd": "2022-07-10",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2022-07-04",
+      "time": "13:30",
+      "ts": 1656916200000,
+      "curr": "CHF",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.3%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2022-07-05",
+      "time": "02:30",
+      "ts": 1656963000000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-07-05",
+      "time": "11:30",
+      "ts": 1656995400000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "1.35%",
+      "forecast": "1.35%",
+      "previous": "0.85%"
+    },
+    {
+      "date": "2022-07-06",
+      "time": "21:00",
+      "ts": 1657116000000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "11.25M",
+      "forecast": "11.05M",
+      "previous": "11.68M"
+    },
+    {
+      "date": "2022-07-07",
+      "time": "01:00",
+      "ts": 1657130400000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-07-08",
+      "time": "02:30",
+      "ts": 1657222200000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.9%",
+      "forecast": "5.1%",
+      "previous": "5.1%"
+    },
+    {
+      "date": "2022-07-08",
+      "time": "02:30",
+      "ts": 1657222200000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "372K",
+      "forecast": "260K",
+      "previous": "384K"
+    },
+    {
+      "date": "2022-07-08",
+      "time": "02:30",
+      "ts": 1657222200000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.6%",
+      "forecast": "3.6%",
+      "previous": "3.6%"
+    },
+    {
+      "date": "2022-07-08",
+      "time": "02:30",
+      "ts": 1657222200000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2022-07-08",
+      "time": "19:30",
+      "ts": 1657283400000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-43.2K",
+      "forecast": "20.0K",
+      "previous": "39.8K"
+    }
+  ]
+}

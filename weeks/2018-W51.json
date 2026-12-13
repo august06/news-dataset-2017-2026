@@ -1,0 +1,230 @@
+{
+  "weekKey": "2018-W51",
+  "weekStart": "2018-12-17",
+  "weekEnd": "2018-12-23",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2018-12-19",
+      "time": "03:30",
+      "ts": 1545165000000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-12-19",
+      "time": "03:30",
+      "ts": 1545165000000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-12-19",
+      "time": "16:30",
+      "ts": 1545211800000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "2.3%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "2018-12-19",
+      "time": "20:30",
+      "ts": 1545226200000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "-0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2018-12-20",
+      "time": "02:00",
+      "ts": 1545246000000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "2.50%",
+      "forecast": "2.50%",
+      "previous": "2.25%"
+    },
+    {
+      "date": "2018-12-20",
+      "time": "02:30",
+      "ts": 1545247800000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-12-20",
+      "time": "03:30",
+      "ts": 1545251400000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.1%",
+      "forecast": "5.0%",
+      "previous": "5.0%"
+    },
+    {
+      "date": "2018-12-20",
+      "time": "03:30",
+      "ts": 1545251400000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-0-9",
+      "forecast": "0-0-9",
+      "previous": "0-0-9"
+    },
+    {
+      "date": "2018-12-20",
+      "time": "04:45",
+      "ts": 1545255900000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.6%",
+      "previous": "1.0%"
+    },
+    {
+      "date": "2018-12-20",
+      "time": "07:30",
+      "ts": 1545265800000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "37.0K",
+      "forecast": "20.0K",
+      "previous": "28.7K"
+    },
+    {
+      "date": "2018-12-20",
+      "time": "09:52",
+      "ts": 1545274320000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-12-20",
+      "time": "13:30",
+      "ts": 1545287400000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-12-20",
+      "time": "16:30",
+      "ts": 1545298200000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "0.3%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2018-12-20",
+      "time": "19:00",
+      "ts": 1545307200000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-12-21",
+      "time": "03:30",
+      "ts": 1545337800000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2018-12-21",
+      "time": "03:30",
+      "ts": 1545337800000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2018-12-21",
+      "time": "03:30",
+      "ts": 1545337800000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.5%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2018-12-21",
+      "time": "16:30",
+      "ts": 1545384600000,
+      "curr": "GBP",
+      "event": "Current Account",
+      "impact": "High",
+      "actual": "-26.5B",
+      "forecast": "-21.7B",
+      "previous": "-20.0B"
+    },
+    {
+      "date": "2018-12-21",
+      "time": "20:30",
+      "ts": 1545399000000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-12-21",
+      "time": "22:00",
+      "ts": 1545404400000,
+      "curr": "CAD",
+      "event": "BOC Business Outlook Survey",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

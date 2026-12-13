@@ -1,0 +1,175 @@
+{
+  "weekKey": "2017-W28",
+  "weekStart": "2017-07-10",
+  "weekEnd": "2017-07-16",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2017-07-12",
+      "time": "02:30",
+      "ts": 1499801400000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-07-12",
+      "time": "02:30",
+      "ts": 1499801400000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "0.75%",
+      "forecast": "0.75%",
+      "previous": "0.50%"
+    },
+    {
+      "date": "2017-07-12",
+      "time": "02:30",
+      "ts": 1499801400000,
+      "curr": "USD",
+      "event": "Fed Chair Yellen Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-07-12",
+      "time": "15:30",
+      "ts": 1499848200000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "1.8%",
+      "forecast": "1.8%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2017-07-12",
+      "time": "21:00",
+      "ts": 1499868000000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-07-12",
+      "time": "21:30",
+      "ts": 1499869800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-7.6M",
+      "forecast": "-3.2M",
+      "previous": "-6.3M"
+    },
+    {
+      "date": "2017-07-12",
+      "time": "22:15",
+      "ts": 1499872500000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-07-13",
+      "time": "02:30",
+      "ts": 1499887800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "247K",
+      "forecast": "245K",
+      "previous": "250K"
+    },
+    {
+      "date": "2017-07-13",
+      "time": "02:30",
+      "ts": 1499887800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.0%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2017-07-13",
+      "time": "20:30",
+      "ts": 1499952600000,
+      "curr": "USD",
+      "event": "Fed Chair Yellen Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-07-14",
+      "time": "02:30",
+      "ts": 1499974200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2017-07-14",
+      "time": "02:30",
+      "ts": 1499974200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "0.2%",
+      "previous": "-0.3%"
+    },
+    {
+      "date": "2017-07-14",
+      "time": "02:30",
+      "ts": 1499974200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.6%",
+      "forecast": "1.7%",
+      "previous": "1.9%"
+    },
+    {
+      "date": "2017-07-14",
+      "time": "02:30",
+      "ts": 1499974200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2017-07-14",
+      "time": "19:30",
+      "ts": 1500035400000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    }
+  ]
+}

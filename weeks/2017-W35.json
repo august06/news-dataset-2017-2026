@@ -1,0 +1,153 @@
+{
+  "weekKey": "2017-W35",
+  "weekStart": "2017-08-28",
+  "weekEnd": "2017-09-03",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2017-08-29",
+      "time": "21:00",
+      "ts": 1504015200000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "122.9",
+      "forecast": "120.9",
+      "previous": "120.0"
+    },
+    {
+      "date": "2017-08-30",
+      "time": "02:30",
+      "ts": 1504035000000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Wheeler Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-08-30",
+      "time": "02:30",
+      "ts": 1504035000000,
+      "curr": "USD",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "3.0%",
+      "forecast": "2.7%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2017-08-30",
+      "time": "19:15",
+      "ts": 1504095300000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "237K",
+      "forecast": "185K",
+      "previous": "201K"
+    },
+    {
+      "date": "2017-08-30",
+      "time": "21:30",
+      "ts": 1504103400000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-5.4M",
+      "forecast": "-1.8M",
+      "previous": "-3.3M"
+    },
+    {
+      "date": "2017-08-31",
+      "time": "02:30",
+      "ts": 1504121400000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "236K",
+      "forecast": "237K",
+      "previous": "235K"
+    },
+    {
+      "date": "2017-08-31",
+      "time": "08:30",
+      "ts": 1504143000000,
+      "curr": "AUD",
+      "event": "Private Capital Expenditure q/q",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.2%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2017-08-31",
+      "time": "19:30",
+      "ts": 1504182600000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.1%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2017-09-01",
+      "time": "02:30",
+      "ts": 1504207800000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "156K",
+      "forecast": "180K",
+      "previous": "189K"
+    },
+    {
+      "date": "2017-09-01",
+      "time": "02:30",
+      "ts": 1504207800000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.4%",
+      "forecast": "4.3%",
+      "previous": "4.3%"
+    },
+    {
+      "date": "2017-09-01",
+      "time": "15:30",
+      "ts": 1504254600000,
+      "curr": "GBP",
+      "event": "Final Manufacturing PMI",
+      "impact": "High",
+      "actual": "56.9",
+      "forecast": "55.0",
+      "previous": "55.3"
+    },
+    {
+      "date": "2017-09-01",
+      "time": "19:30",
+      "ts": 1504269000000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2017-09-01",
+      "time": "21:00",
+      "ts": 1504274400000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "58.8",
+      "forecast": "56.5",
+      "previous": "56.3"
+    }
+  ]
+}

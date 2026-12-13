@@ -1,0 +1,109 @@
+{
+  "weekKey": "2021-W01",
+  "weekStart": "2021-01-04",
+  "weekEnd": "2021-01-10",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2021-01-05",
+      "time": "03:29",
+      "ts": 1609792199000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-06",
+      "time": "03:29",
+      "ts": 1609878599000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-06",
+      "time": "21:30",
+      "ts": 1609943400000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-07",
+      "time": "02:00",
+      "ts": 1609959600000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-08",
+      "time": "03:30",
+      "ts": 1610051400000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "8.6%",
+      "forecast": "8.7%",
+      "previous": "8.5%"
+    },
+    {
+      "date": "2021-01-08",
+      "time": "03:30",
+      "ts": 1610051400000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.7%",
+      "forecast": "6.8%",
+      "previous": "6.7%"
+    },
+    {
+      "date": "2021-01-08",
+      "time": "03:30",
+      "ts": 1610051400000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "-140K",
+      "forecast": "60K",
+      "previous": "336K"
+    },
+    {
+      "date": "2021-01-08",
+      "time": "03:30",
+      "ts": 1610051400000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2021-01-08",
+      "time": "20:30",
+      "ts": 1610112600000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-62.6K",
+      "forecast": "-32.5K",
+      "previous": "62.1K"
+    }
+  ]
+}

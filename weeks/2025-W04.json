@@ -1,0 +1,252 @@
+{
+  "weekKey": "2025-W04",
+  "weekStart": "2025-01-20",
+  "weekEnd": "2025-01-26",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2025-01-21",
+      "time": "00:00",
+      "ts": 1737392400000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-01-21",
+      "time": "03:30",
+      "ts": 1737405000000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.5%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2025-01-21",
+      "time": "03:30",
+      "ts": 1737405000000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.5%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2025-01-21",
+      "time": "14:00",
+      "ts": 1737442800000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "0.7K",
+      "forecast": "10.3K",
+      "previous": "-25.1K"
+    },
+    {
+      "date": "2025-01-21",
+      "time": "20:30",
+      "ts": 1737466200000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "-0.7%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2025-01-22",
+      "time": "04:45",
+      "ts": 1737495900000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2025-01-23",
+      "time": "03:30",
+      "ts": 1737577800000,
+      "curr": "CAD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.2%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2025-01-23",
+      "time": "03:30",
+      "ts": 1737577800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "223K",
+      "forecast": "221K",
+      "previous": "217K"
+    },
+    {
+      "date": "2025-01-23",
+      "time": "20:30",
+      "ts": 1737639000000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.7%",
+      "forecast": "0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2025-01-23",
+      "time": "23:00",
+      "ts": 1737648000000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-01-24",
+      "time": "03:30",
+      "ts": 1737664200000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "52.5",
+      "forecast": "51.1",
+      "previous": "51.2"
+    },
+    {
+      "date": "2025-01-24",
+      "time": "03:30",
+      "ts": 1737664200000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "48.9",
+      "forecast": "49.3",
+      "previous": "49.3"
+    },
+    {
+      "date": "2025-01-24",
+      "time": "03:30",
+      "ts": 1737664200000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "51.2",
+      "forecast": "50.8",
+      "previous": "51.1"
+    },
+    {
+      "date": "2025-01-24",
+      "time": "03:30",
+      "ts": 1737664200000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-01-24",
+      "time": "03:30",
+      "ts": 1737664200000,
+      "curr": "JPY",
+      "event": "BOJ Policy Rate",
+      "impact": "High",
+      "actual": "<0.50%",
+      "forecast": "<0.50%",
+      "previous": "<0.25%"
+    },
+    {
+      "date": "2025-01-24",
+      "time": "03:30",
+      "ts": 1737664200000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "52.8",
+      "forecast": "56.4",
+      "previous": "56.8"
+    },
+    {
+      "date": "2025-01-24",
+      "time": "10:23",
+      "ts": 1737688980000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-01-24",
+      "time": "13:30",
+      "ts": 1737700200000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-01-24",
+      "time": "15:15",
+      "ts": 1737706500000,
+      "curr": "EUR",
+      "event": "French Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "45.3",
+      "forecast": "42.4",
+      "previous": "41.9"
+    },
+    {
+      "date": "2025-01-24",
+      "time": "15:30",
+      "ts": 1737707400000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "44.1",
+      "forecast": "42.7",
+      "previous": "42.5"
+    },
+    {
+      "date": "2025-01-24",
+      "time": "16:30",
+      "ts": 1737711000000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "48.2",
+      "forecast": "46.9",
+      "previous": "47.0"
+    },
+    {
+      "date": "2025-01-24",
+      "time": "21:45",
+      "ts": 1737729900000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.1",
+      "forecast": "49.8",
+      "previous": "49.4"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "weekKey": "2020-W13",
+  "weekStart": "2020-03-23",
+  "weekEnd": "2020-03-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 21,
+  "events": [
+    {
+      "date": "2020-03-23",
+      "time": "19:00",
+      "ts": 1584964800000,
+      "curr": "USD",
+      "event": "Fed Announcement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-24",
+      "time": "02:30",
+      "ts": 1584991800000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "34.5",
+      "forecast": "43.0",
+      "previous": "52.5"
+    },
+    {
+      "date": "2020-03-24",
+      "time": "02:30",
+      "ts": 1584991800000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "35.7",
+      "forecast": "45.0",
+      "previous": "53.2"
+    },
+    {
+      "date": "2020-03-24",
+      "time": "05:12",
+      "ts": 1585001520000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-24",
+      "time": "15:15",
+      "ts": 1585037700000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "29.0",
+      "forecast": "39.6",
+      "previous": "52.5"
+    },
+    {
+      "date": "2020-03-24",
+      "time": "15:30",
+      "ts": 1585038600000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "45.7",
+      "forecast": "40.1",
+      "previous": "48.0"
+    },
+    {
+      "date": "2020-03-24",
+      "time": "16:30",
+      "ts": 1585042200000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "48.0",
+      "forecast": "45.1",
+      "previous": "51.7"
+    },
+    {
+      "date": "2020-03-24",
+      "time": "20:45",
+      "ts": 1585057500000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.2",
+      "forecast": "45.1",
+      "previous": "50.7"
+    },
+    {
+      "date": "2020-03-24",
+      "time": "23:05",
+      "ts": 1585065900000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-25",
+      "time": "02:29",
+      "ts": 1585078199000,
+      "curr": "ALL",
+      "event": "G7 Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-25",
+      "time": "14:00",
+      "ts": 1585119600000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.7%",
+      "forecast": "1.7%",
+      "previous": "1.8%"
+    },
+    {
+      "date": "2020-03-26",
+      "time": "02:30",
+      "ts": 1585164600000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-0-9",
+      "forecast": "0-0-9",
+      "previous": "0-9-0"
+    },
+    {
+      "date": "2020-03-26",
+      "time": "02:30",
+      "ts": 1585164600000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "0.10%",
+      "forecast": "0.10%",
+      "previous": "0.10%"
+    },
+    {
+      "date": "2020-03-26",
+      "time": "18:06",
+      "ts": 1585220760000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-26",
+      "time": "19:00",
+      "ts": 1585224000000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-26",
+      "time": "19:30",
+      "ts": 1585225800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "3283K",
+      "forecast": "1648K",
+      "previous": "282K"
+    },
+    {
+      "date": "2020-03-27",
+      "time": "02:30",
+      "ts": 1585251000000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "0.25%",
+      "forecast": "",
+      "previous": "0.75%"
+    },
+    {
+      "date": "2020-03-27",
+      "time": "20:00",
+      "ts": 1585314000000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-27",
+      "time": "20:30",
+      "ts": 1585315800000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-28",
+      "time": "00:00",
+      "ts": 1585328400000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-28",
+      "time": "04:30",
+      "ts": 1585344600000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

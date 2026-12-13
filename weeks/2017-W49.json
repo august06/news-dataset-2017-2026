@@ -1,0 +1,230 @@
+{
+  "weekKey": "2017-W49",
+  "weekStart": "2017-12-04",
+  "weekEnd": "2017-12-10",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2017-12-04",
+      "time": "03:30",
+      "ts": 1512333000000,
+      "curr": "GBP",
+      "event": "Construction PMI",
+      "impact": "High",
+      "actual": "53.1",
+      "forecast": "51.2",
+      "previous": "50.8"
+    },
+    {
+      "date": "2017-12-05",
+      "time": "03:30",
+      "ts": 1512419400000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2017-12-05",
+      "time": "07:15",
+      "ts": 1512432900000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Spencer Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-12-05",
+      "time": "07:30",
+      "ts": 1512433800000,
+      "curr": "AUD",
+      "event": "Current Account",
+      "impact": "High",
+      "actual": "-9.1B",
+      "forecast": "-8.8B",
+      "previous": "-9.7B"
+    },
+    {
+      "date": "2017-12-05",
+      "time": "10:30",
+      "ts": 1512444600000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-12-05",
+      "time": "16:30",
+      "ts": 1512466200000,
+      "curr": "GBP",
+      "event": "Final Services PMI",
+      "impact": "High",
+      "actual": "53.8",
+      "forecast": "55.2",
+      "previous": "55.6"
+    },
+    {
+      "date": "2017-12-05",
+      "time": "20:30",
+      "ts": 1512480600000,
+      "curr": "CAD",
+      "event": "Trade Balance",
+      "impact": "High",
+      "actual": "-1.5B",
+      "forecast": "-2.3B",
+      "previous": "-3.4B"
+    },
+    {
+      "date": "2017-12-05",
+      "time": "22:00",
+      "ts": 1512486000000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "57.4",
+      "forecast": "59.2",
+      "previous": "60.1"
+    },
+    {
+      "date": "2017-12-06",
+      "time": "03:30",
+      "ts": 1512505800000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "1.00%",
+      "forecast": "1.00%",
+      "previous": "1.00%"
+    },
+    {
+      "date": "2017-12-06",
+      "time": "07:30",
+      "ts": 1512520200000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.7%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2017-12-06",
+      "time": "20:15",
+      "ts": 1512566100000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "190K",
+      "forecast": "189K",
+      "previous": "235K"
+    },
+    {
+      "date": "2017-12-06",
+      "time": "22:00",
+      "ts": 1512572400000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-12-06",
+      "time": "22:30",
+      "ts": 1512574200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-5.6M",
+      "forecast": "-3.2M",
+      "previous": "-3.4M"
+    },
+    {
+      "date": "2017-12-07",
+      "time": "03:30",
+      "ts": 1512592200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "236K",
+      "forecast": "239K",
+      "previous": "238K"
+    },
+    {
+      "date": "2017-12-07",
+      "time": "07:30",
+      "ts": 1512606600000,
+      "curr": "AUD",
+      "event": "Goods Trade Balance",
+      "impact": "High",
+      "actual": "0.11B",
+      "forecast": "1.37B",
+      "previous": "1.60B"
+    },
+    {
+      "date": "2017-12-07",
+      "time": "23:00",
+      "ts": 1512662400000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-12-08",
+      "time": "03:30",
+      "ts": 1512678600000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "228K",
+      "forecast": "198K",
+      "previous": "244K"
+    },
+    {
+      "date": "2017-12-08",
+      "time": "03:30",
+      "ts": 1512678600000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.1%",
+      "forecast": "4.1%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "2017-12-08",
+      "time": "03:30",
+      "ts": 1512678600000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2017-12-08",
+      "time": "16:30",
+      "ts": 1512725400000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.7%"
+    }
+  ]
+}

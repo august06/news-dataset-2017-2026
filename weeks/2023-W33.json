@@ -1,0 +1,219 @@
+{
+  "weekKey": "2023-W33",
+  "weekStart": "2023-08-14",
+  "weekEnd": "2023-08-20",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 19,
+  "events": [
+    {
+      "date": "2023-08-15",
+      "time": "02:30",
+      "ts": 1692041400000,
+      "curr": "AUD",
+      "event": "Wage Price Index q/q",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.9%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2023-08-15",
+      "time": "02:30",
+      "ts": 1692041400000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.7%",
+      "previous": "3.7%"
+    },
+    {
+      "date": "2023-08-15",
+      "time": "02:30",
+      "ts": 1692041400000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "3.6%",
+      "forecast": "3.6%",
+      "previous": "3.7%"
+    },
+    {
+      "date": "2023-08-15",
+      "time": "02:30",
+      "ts": 1692041400000,
+      "curr": "USD",
+      "event": "Empire State Manufacturing Index",
+      "impact": "High",
+      "actual": "-19.0",
+      "forecast": "-0.9",
+      "previous": "1.1"
+    },
+    {
+      "date": "2023-08-15",
+      "time": "02:30",
+      "ts": 1692041400000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.4%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2023-08-15",
+      "time": "02:30",
+      "ts": 1692041400000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2023-08-15",
+      "time": "07:30",
+      "ts": 1692059400000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-08-15",
+      "time": "08:00",
+      "ts": 1692061200000,
+      "curr": "CNY",
+      "event": "Industrial Production y/y",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "4.3%",
+      "previous": "4.4%"
+    },
+    {
+      "date": "2023-08-15",
+      "time": "12:00",
+      "ts": 1692075600000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "29.0K",
+      "forecast": "19.6K",
+      "previous": "16.2K"
+    },
+    {
+      "date": "2023-08-15",
+      "time": "18:30",
+      "ts": 1692099000000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2023-08-16",
+      "time": "02:30",
+      "ts": 1692127800000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-08-16",
+      "time": "02:30",
+      "ts": 1692127800000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-08-16",
+      "time": "08:00",
+      "ts": 1692147600000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "5.50%",
+      "forecast": "5.50%",
+      "previous": "5.50%"
+    },
+    {
+      "date": "2023-08-16",
+      "time": "09:00",
+      "ts": 1692151200000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-08-16",
+      "time": "12:00",
+      "ts": 1692162000000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "6.8%",
+      "forecast": "6.7%",
+      "previous": "7.9%"
+    },
+    {
+      "date": "2023-08-17",
+      "time": "00:00",
+      "ts": 1692205200000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-08-17",
+      "time": "02:30",
+      "ts": 1692214200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.6%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2023-08-17",
+      "time": "02:30",
+      "ts": 1692214200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "239K",
+      "forecast": "240K",
+      "previous": "250K"
+    },
+    {
+      "date": "2023-08-17",
+      "time": "07:30",
+      "ts": 1692232200000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-14.6K",
+      "forecast": "14.6K",
+      "previous": "31.6K"
+    }
+  ]
+}

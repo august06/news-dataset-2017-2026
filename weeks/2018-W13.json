@@ -1,0 +1,76 @@
+{
+  "weekKey": "2018-W13",
+  "weekStart": "2018-03-26",
+  "weekEnd": "2018-04-01",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 6,
+  "events": [
+    {
+      "date": "2018-03-27",
+      "time": "21:00",
+      "ts": 1522159200000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "127.7",
+      "forecast": "131.2",
+      "previous": "130.0"
+    },
+    {
+      "date": "2018-03-28",
+      "time": "07:00",
+      "ts": 1522195200000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-20.0",
+      "forecast": "",
+      "previous": "-19.0"
+    },
+    {
+      "date": "2018-03-28",
+      "time": "19:30",
+      "ts": 1522240200000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "2.9%",
+      "forecast": "2.7%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "2018-03-28",
+      "time": "21:30",
+      "ts": 1522247400000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "1.6M",
+      "forecast": "0.5M",
+      "previous": "-2.6M"
+    },
+    {
+      "date": "2018-03-29",
+      "time": "15:30",
+      "ts": 1522312200000,
+      "curr": "GBP",
+      "event": "Current Account",
+      "impact": "High",
+      "actual": "-18.4B",
+      "forecast": "-24.0B",
+      "previous": "-19.2B"
+    },
+    {
+      "date": "2018-03-29",
+      "time": "19:30",
+      "ts": 1522326600000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "0.2%"
+    }
+  ]
+}

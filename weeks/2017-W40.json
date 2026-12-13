@@ -1,0 +1,230 @@
+{
+  "weekKey": "2017-W40",
+  "weekStart": "2017-10-02",
+  "weekEnd": "2017-10-08",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2017-10-02",
+      "time": "15:30",
+      "ts": 1506933000000,
+      "curr": "GBP",
+      "event": "Final Manufacturing PMI",
+      "impact": "High",
+      "actual": "55.9",
+      "forecast": "56.3",
+      "previous": "56.7"
+    },
+    {
+      "date": "2017-10-02",
+      "time": "21:00",
+      "ts": 1506952800000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "60.8",
+      "forecast": "57.9",
+      "previous": "58.8"
+    },
+    {
+      "date": "2017-10-03",
+      "time": "10:30",
+      "ts": 1507001400000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-03",
+      "time": "15:30",
+      "ts": 1507019400000,
+      "curr": "GBP",
+      "event": "Construction PMI",
+      "impact": "High",
+      "actual": "48.1",
+      "forecast": "51.1",
+      "previous": "51.1"
+    },
+    {
+      "date": "2017-10-04",
+      "time": "15:30",
+      "ts": 1507105800000,
+      "curr": "GBP",
+      "event": "Final Services PMI",
+      "impact": "High",
+      "actual": "53.6",
+      "forecast": "53.2",
+      "previous": "53.2"
+    },
+    {
+      "date": "2017-10-04",
+      "time": "19:15",
+      "ts": 1507119300000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "135K",
+      "forecast": "131K",
+      "previous": "228K"
+    },
+    {
+      "date": "2017-10-04",
+      "time": "21:00",
+      "ts": 1507125600000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "59.8",
+      "forecast": "55.5",
+      "previous": "55.3"
+    },
+    {
+      "date": "2017-10-04",
+      "time": "21:30",
+      "ts": 1507127400000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-6.0M",
+      "forecast": "-0.5M",
+      "previous": "-1.8M"
+    },
+    {
+      "date": "2017-10-05",
+      "time": "00:15",
+      "ts": 1507137300000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-05",
+      "time": "02:15",
+      "ts": 1507144500000,
+      "curr": "USD",
+      "event": "Fed Chair Yellen Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-05",
+      "time": "03:30",
+      "ts": 1507149000000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.6%",
+      "forecast": "0.3%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2017-10-05",
+      "time": "03:30",
+      "ts": 1507149000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "260K",
+      "forecast": "266K",
+      "previous": "272K"
+    },
+    {
+      "date": "2017-10-05",
+      "time": "07:30",
+      "ts": 1507163400000,
+      "curr": "AUD",
+      "event": "Goods Trade Balance",
+      "impact": "High",
+      "actual": "0.99B",
+      "forecast": "0.88B",
+      "previous": "0.81B"
+    },
+    {
+      "date": "2017-10-05",
+      "time": "19:30",
+      "ts": 1507206600000,
+      "curr": "CAD",
+      "event": "Trade Balance",
+      "impact": "High",
+      "actual": "-3.4B",
+      "forecast": "-2.6B",
+      "previous": "-3.0B"
+    },
+    {
+      "date": "2017-10-05",
+      "time": "20:05",
+      "ts": 1507208700000,
+      "curr": "USD",
+      "event": "FOMC Member Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-06",
+      "time": "03:30",
+      "ts": 1507235400000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.2%",
+      "forecast": "6.3%",
+      "previous": "6.2%"
+    },
+    {
+      "date": "2017-10-06",
+      "time": "03:30",
+      "ts": 1507235400000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2017-10-06",
+      "time": "03:30",
+      "ts": 1507235400000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "4.4%",
+      "previous": "4.4%"
+    },
+    {
+      "date": "2017-10-06",
+      "time": "03:30",
+      "ts": 1507235400000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "-33K",
+      "forecast": "82K",
+      "previous": "169K"
+    },
+    {
+      "date": "2017-10-06",
+      "time": "19:30",
+      "ts": 1507293000000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "10.0K",
+      "forecast": "13.9K",
+      "previous": "22.2K"
+    }
+  ]
+}

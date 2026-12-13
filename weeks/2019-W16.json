@@ -1,0 +1,208 @@
+{
+  "weekKey": "2019-W16",
+  "weekStart": "2019-04-15",
+  "weekEnd": "2019-04-21",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2019-04-15",
+      "time": "21:30",
+      "ts": 1555338600000,
+      "curr": "CAD",
+      "event": "BOC Business Outlook Survey",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-16",
+      "time": "08:30",
+      "ts": 1555378200000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-16",
+      "time": "15:30",
+      "ts": 1555403400000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.5%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2019-04-17",
+      "time": "02:30",
+      "ts": 1555443000000,
+      "curr": "CAD",
+      "event": "Trade Balance",
+      "impact": "High",
+      "actual": "-2.9B",
+      "forecast": "-3.5B",
+      "previous": "-3.1B"
+    },
+    {
+      "date": "2019-04-17",
+      "time": "05:45",
+      "ts": 1555454700000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-04-17",
+      "time": "08:59",
+      "ts": 1555466340000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "6.4%",
+      "forecast": "6.3%",
+      "previous": "6.4%"
+    },
+    {
+      "date": "2019-04-17",
+      "time": "15:30",
+      "ts": 1555489800000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.9%",
+      "forecast": "2.0%",
+      "previous": "1.9%"
+    },
+    {
+      "date": "2019-04-17",
+      "time": "19:30",
+      "ts": 1555504200000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.7%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2019-04-17",
+      "time": "20:00",
+      "ts": 1555506000000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-18",
+      "time": "02:30",
+      "ts": 1555529400000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.0%",
+      "forecast": "5.0%",
+      "previous": "4.9%"
+    },
+    {
+      "date": "2019-04-18",
+      "time": "02:30",
+      "ts": 1555529400000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "55.6",
+      "forecast": "55.0",
+      "previous": "55.4"
+    },
+    {
+      "date": "2019-04-18",
+      "time": "02:30",
+      "ts": 1555529400000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.6%",
+      "forecast": "0.9%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2019-04-18",
+      "time": "02:30",
+      "ts": 1555529400000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.2%",
+      "forecast": "0.7%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2019-04-18",
+      "time": "08:30",
+      "ts": 1555551000000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "25.7K",
+      "forecast": "15.2K",
+      "previous": "10.7K"
+    },
+    {
+      "date": "2019-04-18",
+      "time": "14:15",
+      "ts": 1555571700000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "50.5",
+      "forecast": "49.8",
+      "previous": "49.1"
+    },
+    {
+      "date": "2019-04-18",
+      "time": "14:30",
+      "ts": 1555572600000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "44.5",
+      "forecast": "45.2",
+      "previous": "44.1"
+    },
+    {
+      "date": "2019-04-18",
+      "time": "15:30",
+      "ts": 1555576200000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.1%",
+      "forecast": "-0.3%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2019-04-18",
+      "time": "19:30",
+      "ts": 1555590600000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.2%",
+      "previous": "-0.6%"
+    }
+  ]
+}

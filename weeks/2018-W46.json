@@ -1,0 +1,175 @@
+{
+  "weekKey": "2018-W46",
+  "weekStart": "2018-11-12",
+  "weekEnd": "2018-11-18",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2018-11-13",
+      "time": "16:30",
+      "ts": 1542101400000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "3.0%",
+      "forecast": "3.0%",
+      "previous": "2.8%"
+    },
+    {
+      "date": "2018-11-14",
+      "time": "03:30",
+      "ts": 1542141000000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-11-14",
+      "time": "03:30",
+      "ts": 1542141000000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.5%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2018-11-14",
+      "time": "07:30",
+      "ts": 1542155400000,
+      "curr": "AUD",
+      "event": "Wage Price Index q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.6%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2018-11-14",
+      "time": "14:00",
+      "ts": 1542178800000,
+      "curr": "EUR",
+      "event": "German Prelim GDP q/q",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "-0.1%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2018-11-14",
+      "time": "16:30",
+      "ts": 1542187800000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.5%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "2018-11-14",
+      "time": "20:30",
+      "ts": 1542202200000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-11-15",
+      "time": "03:30",
+      "ts": 1542227400000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.0%",
+      "forecast": "5.1%",
+      "previous": "5.0%"
+    },
+    {
+      "date": "2018-11-15",
+      "time": "03:30",
+      "ts": 1542227400000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.5%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2018-11-15",
+      "time": "03:30",
+      "ts": 1542227400000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.6%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2018-11-15",
+      "time": "06:00",
+      "ts": 1542236400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-11-15",
+      "time": "07:30",
+      "ts": 1542241800000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "32.8K",
+      "forecast": "19.9K",
+      "previous": "7.8K"
+    },
+    {
+      "date": "2018-11-15",
+      "time": "16:30",
+      "ts": 1542274200000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.5%",
+      "forecast": "0.2%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2018-11-15",
+      "time": "23:30",
+      "ts": 1542299400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-11-16",
+      "time": "15:30",
+      "ts": 1542357000000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

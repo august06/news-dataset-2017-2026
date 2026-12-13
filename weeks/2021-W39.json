@@ -1,0 +1,109 @@
+{
+  "weekKey": "2021-W39",
+  "weekStart": "2021-09-27",
+  "weekEnd": "2021-10-03",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2021-09-27",
+      "time": "03:29",
+      "ts": 1632688199000,
+      "curr": "EUR",
+      "event": "German Federal Elections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-27",
+      "time": "22:00",
+      "ts": 1632754800000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-28",
+      "time": "21:00",
+      "ts": 1632837600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-29",
+      "time": "03:30",
+      "ts": 1632861000000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-29",
+      "time": "03:30",
+      "ts": 1632861000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-30",
+      "time": "21:00",
+      "ts": 1633010400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-01",
+      "time": "03:30",
+      "ts": 1633033800000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2021-10-01",
+      "time": "19:30",
+      "ts": 1633091400000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.2%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2021-10-01",
+      "time": "21:00",
+      "ts": 1633096800000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "61.1",
+      "forecast": "59.6",
+      "previous": "59.9"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "weekKey": "2021-W30",
+  "weekStart": "2021-07-26",
+  "weekEnd": "2021-08-01",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2021-07-27",
+      "time": "21:00",
+      "ts": 1627394400000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "129.1",
+      "forecast": "123.9",
+      "previous": "128.9"
+    },
+    {
+      "date": "2021-07-28",
+      "time": "02:30",
+      "ts": 1627414200000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2021-07-28",
+      "time": "08:30",
+      "ts": 1627435800000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.7%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2021-07-28",
+      "time": "19:30",
+      "ts": 1627475400000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2021-07-29",
+      "time": "01:00",
+      "ts": 1627495200000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-07-29",
+      "time": "01:30",
+      "ts": 1627497000000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-07-29",
+      "time": "19:30",
+      "ts": 1627561800000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "6.5%",
+      "forecast": "8.5%",
+      "previous": "6.4%"
+    },
+    {
+      "date": "2021-07-30",
+      "time": "02:30",
+      "ts": 1627587000000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.6%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2021-07-30",
+      "time": "19:30",
+      "ts": 1627648200000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "-0.3%",
+      "previous": "-0.5%"
+    }
+  ]
+}

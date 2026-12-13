@@ -1,0 +1,131 @@
+{
+  "weekKey": "2022-W41",
+  "weekStart": "2022-10-10",
+  "weekEnd": "2022-10-16",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2022-10-12",
+      "time": "01:35",
+      "ts": 1665513300000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-10-12",
+      "time": "13:00",
+      "ts": 1665554400000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "0.0%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2022-10-12",
+      "time": "19:30",
+      "ts": 1665577800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.2%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2022-10-13",
+      "time": "01:00",
+      "ts": 1665597600000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-10-13",
+      "time": "03:30",
+      "ts": 1665606600000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2022-10-13",
+      "time": "03:30",
+      "ts": 1665606600000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "8.2%",
+      "forecast": "8.1%",
+      "previous": "8.3%"
+    },
+    {
+      "date": "2022-10-13",
+      "time": "19:30",
+      "ts": 1665664200000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.4%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2022-10-14",
+      "time": "03:30",
+      "ts": 1665693000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.2%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2022-10-14",
+      "time": "03:30",
+      "ts": 1665693000000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "-0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2022-10-14",
+      "time": "21:00",
+      "ts": 1665756000000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "59.8",
+      "forecast": "58.7",
+      "previous": "58.6"
+    },
+    {
+      "date": "2022-10-15",
+      "time": "20:00",
+      "ts": 1665838800000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

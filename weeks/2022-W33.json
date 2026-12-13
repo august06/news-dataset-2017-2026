@@ -1,0 +1,164 @@
+{
+  "weekKey": "2022-W33",
+  "weekStart": "2022-08-15",
+  "weekEnd": "2022-08-21",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2022-08-16",
+      "time": "08:30",
+      "ts": 1660613400000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-08-16",
+      "time": "19:30",
+      "ts": 1660653000000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2022-08-17",
+      "time": "02:30",
+      "ts": 1660678200000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-08-17",
+      "time": "02:30",
+      "ts": 1660678200000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-08-17",
+      "time": "02:30",
+      "ts": 1660678200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2022-08-17",
+      "time": "08:30",
+      "ts": 1660699800000,
+      "curr": "AUD",
+      "event": "Wage Price Index q/q",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.8%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2022-08-17",
+      "time": "09:00",
+      "ts": 1660701600000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "3.00%",
+      "forecast": "3.00%",
+      "previous": "2.50%"
+    },
+    {
+      "date": "2022-08-17",
+      "time": "10:00",
+      "ts": 1660705200000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-08-17",
+      "time": "13:00",
+      "ts": 1660716000000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "10.1%",
+      "forecast": "9.8%",
+      "previous": "9.4%"
+    },
+    {
+      "date": "2022-08-17",
+      "time": "19:30",
+      "ts": 1660739400000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "-0.1%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2022-08-18",
+      "time": "01:00",
+      "ts": 1660759200000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-08-18",
+      "time": "02:30",
+      "ts": 1660764600000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.5%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2022-08-18",
+      "time": "02:30",
+      "ts": 1660764600000,
+      "curr": "USD",
+      "event": "Philly Fed Manufacturing Index",
+      "impact": "High",
+      "actual": "6.2",
+      "forecast": "-4.9",
+      "previous": "-12.3"
+    },
+    {
+      "date": "2022-08-18",
+      "time": "08:30",
+      "ts": 1660786200000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-40.9K",
+      "forecast": "26.5K",
+      "previous": "88.4K"
+    }
+  ]
+}

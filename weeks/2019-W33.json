@@ -1,0 +1,142 @@
+{
+  "weekKey": "2019-W33",
+  "weekStart": "2019-08-12",
+  "weekEnd": "2019-08-18",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 12,
+  "events": [
+    {
+      "date": "2019-08-13",
+      "time": "02:30",
+      "ts": 1565638200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-08-13",
+      "time": "02:30",
+      "ts": 1565638200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.8%",
+      "forecast": "1.7%",
+      "previous": "1.6%"
+    },
+    {
+      "date": "2019-08-13",
+      "time": "15:30",
+      "ts": 1565685000000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.7%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2019-08-13",
+      "time": "19:30",
+      "ts": 1565699400000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2019-08-14",
+      "time": "08:30",
+      "ts": 1565746200000,
+      "curr": "AUD",
+      "event": "Wage Price Index q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2019-08-14",
+      "time": "15:30",
+      "ts": 1565771400000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "1.9%",
+      "previous": "2.0%"
+    },
+    {
+      "date": "2019-08-15",
+      "time": "02:30",
+      "ts": 1565811000000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.2%",
+      "forecast": "5.2%",
+      "previous": "5.2%"
+    },
+    {
+      "date": "2019-08-15",
+      "time": "02:30",
+      "ts": 1565811000000,
+      "curr": "USD",
+      "event": "Philly Fed Manufacturing Index",
+      "impact": "High",
+      "actual": "16.8",
+      "forecast": "10.1",
+      "previous": "21.8"
+    },
+    {
+      "date": "2019-08-15",
+      "time": "02:30",
+      "ts": 1565811000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2019-08-15",
+      "time": "08:30",
+      "ts": 1565832600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "41.1K",
+      "forecast": "14.2K",
+      "previous": "-2.3K"
+    },
+    {
+      "date": "2019-08-15",
+      "time": "15:30",
+      "ts": 1565857800000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "-0.3%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2019-08-15",
+      "time": "19:30",
+      "ts": 1565872200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    }
+  ]
+}

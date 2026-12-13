@@ -1,0 +1,109 @@
+{
+  "weekKey": "2022-W22",
+  "weekStart": "2022-05-30",
+  "weekEnd": "2022-06-05",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2022-06-01",
+      "time": "02:30",
+      "ts": 1654025400000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "1.50%",
+      "forecast": "1.50%",
+      "previous": "1.00%"
+    },
+    {
+      "date": "2022-06-01",
+      "time": "02:30",
+      "ts": 1654025400000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "11.40M",
+      "forecast": "11.29M",
+      "previous": "11.86M"
+    },
+    {
+      "date": "2022-06-01",
+      "time": "02:30",
+      "ts": 1654025400000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "56.1",
+      "forecast": "54.4",
+      "previous": "55.4"
+    },
+    {
+      "date": "2022-06-01",
+      "time": "08:30",
+      "ts": 1654047000000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.6%",
+      "previous": "3.6%"
+    },
+    {
+      "date": "2022-06-01",
+      "time": "21:00",
+      "ts": 1654092000000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-06-02",
+      "time": "19:15",
+      "ts": 1654172100000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "128K",
+      "forecast": "295K",
+      "previous": "202K"
+    },
+    {
+      "date": "2022-06-03",
+      "time": "02:30",
+      "ts": 1654198200000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "390K",
+      "forecast": "325K",
+      "previous": "436K"
+    },
+    {
+      "date": "2022-06-03",
+      "time": "02:30",
+      "ts": 1654198200000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.6%",
+      "forecast": "3.5%",
+      "previous": "3.6%"
+    },
+    {
+      "date": "2022-06-03",
+      "time": "02:30",
+      "ts": 1654198200000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    }
+  ]
+}

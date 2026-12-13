@@ -1,0 +1,164 @@
+{
+  "weekKey": "2017-W43",
+  "weekStart": "2017-10-23",
+  "weekEnd": "2017-10-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2017-10-23",
+      "time": "03:29",
+      "ts": 1508704199000,
+      "curr": "JPY",
+      "event": "Lower House Elections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-25",
+      "time": "03:30",
+      "ts": 1508877000000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2017-10-25",
+      "time": "03:30",
+      "ts": 1508877000000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-25",
+      "time": "07:30",
+      "ts": 1508891400000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.8%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2017-10-25",
+      "time": "15:30",
+      "ts": 1508920200000,
+      "curr": "GBP",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2017-10-25",
+      "time": "19:30",
+      "ts": 1508934600000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2017-10-25",
+      "time": "21:00",
+      "ts": 1508940000000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-25",
+      "time": "21:30",
+      "ts": 1508941800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "0.9M",
+      "forecast": "-2.6M",
+      "previous": "-5.7M"
+    },
+    {
+      "date": "2017-10-25",
+      "time": "22:15",
+      "ts": 1508944500000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-26",
+      "time": "03:30",
+      "ts": 1508963400000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-26",
+      "time": "03:30",
+      "ts": 1508963400000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "233K",
+      "forecast": "235K",
+      "previous": "223K"
+    },
+    {
+      "date": "2017-10-26",
+      "time": "18:45",
+      "ts": 1509018300000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2017-10-26",
+      "time": "19:30",
+      "ts": 1509021000000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-27",
+      "time": "19:30",
+      "ts": 1509107400000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "3.0%",
+      "forecast": "2.6%",
+      "previous": "3.1%"
+    }
+  ]
+}

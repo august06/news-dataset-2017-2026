@@ -1,0 +1,252 @@
+{
+  "weekKey": "2019-W12",
+  "weekStart": "2019-03-18",
+  "weekEnd": "2019-03-24",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2019-03-19",
+      "time": "07:30",
+      "ts": 1552955400000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-19",
+      "time": "16:18",
+      "ts": 1552987080000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.2%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2019-03-20",
+      "time": "03:30",
+      "ts": 1553027400000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-20",
+      "time": "03:30",
+      "ts": 1553027400000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-20",
+      "time": "16:30",
+      "ts": 1553074200000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.9%",
+      "forecast": "1.8%",
+      "previous": "1.8%"
+    },
+    {
+      "date": "2019-03-21",
+      "time": "01:00",
+      "ts": 1553104800000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "2.50%",
+      "forecast": "2.50%",
+      "previous": "2.50%"
+    },
+    {
+      "date": "2019-03-21",
+      "time": "01:30",
+      "ts": 1553106600000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-21",
+      "time": "03:15",
+      "ts": 1553112900000,
+      "curr": "GBP",
+      "event": "Prime Minister May Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-21",
+      "time": "03:30",
+      "ts": 1553113800000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.9%",
+      "forecast": "5.0%",
+      "previous": "5.0%"
+    },
+    {
+      "date": "2019-03-21",
+      "time": "03:30",
+      "ts": 1553113800000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "0.75%",
+      "forecast": "0.75%",
+      "previous": "0.75%"
+    },
+    {
+      "date": "2019-03-21",
+      "time": "03:30",
+      "ts": 1553113800000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-0-9",
+      "forecast": "0-0-9",
+      "previous": "0-0-9"
+    },
+    {
+      "date": "2019-03-21",
+      "time": "04:45",
+      "ts": 1553118300000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.6%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2019-03-21",
+      "time": "07:30",
+      "ts": 1553128200000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "4.6K",
+      "forecast": "14.8K",
+      "previous": "38.3K"
+    },
+    {
+      "date": "2019-03-21",
+      "time": "15:30",
+      "ts": 1553157000000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-21",
+      "time": "16:30",
+      "ts": 1553160600000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "-0.4%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2019-03-21",
+      "time": "19:00",
+      "ts": 1553169600000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-22",
+      "time": "02:30",
+      "ts": 1553196600000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.6%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-03-22",
+      "time": "02:30",
+      "ts": 1553196600000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "54.9",
+      "forecast": "54.8",
+      "previous": "55.3"
+    },
+    {
+      "date": "2019-03-22",
+      "time": "03:29",
+      "ts": 1553200199000,
+      "curr": "EUR",
+      "event": "EU Economic Summit",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-22",
+      "time": "15:15",
+      "ts": 1553242500000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "48.7",
+      "forecast": "50.6",
+      "previous": "50.2"
+    },
+    {
+      "date": "2019-03-22",
+      "time": "15:30",
+      "ts": 1553243400000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "44.7",
+      "forecast": "48.0",
+      "previous": "47.6"
+    },
+    {
+      "date": "2019-03-22",
+      "time": "19:30",
+      "ts": 1553257800000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "-0.8%"
+    }
+  ]
+}

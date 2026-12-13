@@ -1,0 +1,98 @@
+{
+  "weekKey": "2021-W26",
+  "weekStart": "2021-06-28",
+  "weekEnd": "2021-07-04",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 8,
+  "events": [
+    {
+      "date": "2021-06-29",
+      "time": "11:10",
+      "ts": 1624939800000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-07-01",
+      "time": "02:30",
+      "ts": 1625081400000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-07-01",
+      "time": "21:00",
+      "ts": 1625148000000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "60.6",
+      "forecast": "61.0",
+      "previous": "61.2"
+    },
+    {
+      "date": "2021-07-02",
+      "time": "02:29",
+      "ts": 1625167799000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-07-02",
+      "time": "02:30",
+      "ts": 1625167800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2021-07-02",
+      "time": "02:30",
+      "ts": 1625167800000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.9%",
+      "forecast": "5.6%",
+      "previous": "5.8%"
+    },
+    {
+      "date": "2021-07-02",
+      "time": "02:30",
+      "ts": 1625167800000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "850K",
+      "forecast": "725K",
+      "previous": "583K"
+    },
+    {
+      "date": "2021-07-03",
+      "time": "02:29",
+      "ts": 1625254199000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

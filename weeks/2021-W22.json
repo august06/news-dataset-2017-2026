@@ -1,0 +1,142 @@
+{
+  "weekKey": "2021-W22",
+  "weekStart": "2021-05-31",
+  "weekEnd": "2021-06-06",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 12,
+  "events": [
+    {
+      "date": "2021-06-01",
+      "time": "11:30",
+      "ts": 1622521800000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-06-01",
+      "time": "21:00",
+      "ts": 1622556000000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "61.2",
+      "forecast": "60.8",
+      "previous": "60.7"
+    },
+    {
+      "date": "2021-06-01",
+      "time": "22:00",
+      "ts": 1622559600000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-06-02",
+      "time": "02:29",
+      "ts": 1622575799000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-06-02",
+      "time": "08:30",
+      "ts": 1622597400000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "1.8%",
+      "forecast": "1.5%",
+      "previous": "3.2%"
+    },
+    {
+      "date": "2021-06-03",
+      "time": "21:00",
+      "ts": 1622728800000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "64.0",
+      "forecast": "63.0",
+      "previous": "62.7"
+    },
+    {
+      "date": "2021-06-04",
+      "time": "02:30",
+      "ts": 1622748600000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "8.2%",
+      "forecast": "8.2%",
+      "previous": "8.1%"
+    },
+    {
+      "date": "2021-06-04",
+      "time": "02:30",
+      "ts": 1622748600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-06-04",
+      "time": "02:30",
+      "ts": 1622748600000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.8%",
+      "forecast": "5.9%",
+      "previous": "6.1%"
+    },
+    {
+      "date": "2021-06-04",
+      "time": "02:30",
+      "ts": 1622748600000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.2%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2021-06-04",
+      "time": "02:30",
+      "ts": 1622748600000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "559K",
+      "forecast": "645K",
+      "previous": "278K"
+    },
+    {
+      "date": "2021-06-04",
+      "time": "19:30",
+      "ts": 1622809800000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-68.0K",
+      "forecast": "-23.5K",
+      "previous": "-207.1K"
+    }
+  ]
+}

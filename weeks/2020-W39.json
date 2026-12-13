@@ -1,0 +1,175 @@
+{
+  "weekKey": "2020-W39",
+  "weekStart": "2020-09-21",
+  "weekEnd": "2020-09-27",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2020-09-21",
+      "time": "19:20",
+      "ts": 1600690800000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-21",
+      "time": "21:00",
+      "ts": 1600696800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-22",
+      "time": "14:30",
+      "ts": 1600759800000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-22",
+      "time": "21:30",
+      "ts": 1600785000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-23",
+      "time": "03:30",
+      "ts": 1600806600000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "49.1",
+      "forecast": "53.0",
+      "previous": "52.5"
+    },
+    {
+      "date": "2020-09-23",
+      "time": "03:30",
+      "ts": 1600806600000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-23",
+      "time": "09:00",
+      "ts": 1600826400000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "0.25%",
+      "forecast": "0.25%",
+      "previous": "0.25%"
+    },
+    {
+      "date": "2020-09-23",
+      "time": "14:15",
+      "ts": 1600845300000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "47.5",
+      "forecast": "52.2",
+      "previous": "51.5"
+    },
+    {
+      "date": "2020-09-23",
+      "time": "14:30",
+      "ts": 1600846200000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "56.6",
+      "forecast": "52.0",
+      "previous": "52.2"
+    },
+    {
+      "date": "2020-09-23",
+      "time": "20:45",
+      "ts": 1600868700000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "53.5",
+      "forecast": "52.5",
+      "previous": "53.1"
+    },
+    {
+      "date": "2020-09-23",
+      "time": "21:00",
+      "ts": 1600869600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-24",
+      "time": "03:30",
+      "ts": 1600893000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-24",
+      "time": "03:30",
+      "ts": 1600893000000,
+      "curr": "USD",
+      "event": "Treasury Sec Mnuchin Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-24",
+      "time": "14:30",
+      "ts": 1600932600000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-24",
+      "time": "15:15",
+      "ts": 1600935300000,
+      "curr": "CHF",
+      "event": "SNB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

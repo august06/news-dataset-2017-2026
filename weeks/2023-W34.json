@@ -1,0 +1,175 @@
+{
+  "weekKey": "2023-W34",
+  "weekStart": "2023-08-21",
+  "weekEnd": "2023-08-27",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2023-08-21",
+      "time": "07:15",
+      "ts": 1692576900000,
+      "curr": "CNY",
+      "event": "1-y Loan Prime Rate",
+      "impact": "High",
+      "actual": "3.45%",
+      "forecast": "3.40%",
+      "previous": "3.55%"
+    },
+    {
+      "date": "2023-08-23",
+      "time": "02:30",
+      "ts": 1692732600000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "46.7",
+      "forecast": "47.5",
+      "previous": "47.1"
+    },
+    {
+      "date": "2023-08-23",
+      "time": "02:30",
+      "ts": 1692732600000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "47.3",
+      "forecast": "51.5",
+      "previous": "52.3"
+    },
+    {
+      "date": "2023-08-23",
+      "time": "02:30",
+      "ts": 1692732600000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "48.7",
+      "forecast": "50.9",
+      "previous": "51.5"
+    },
+    {
+      "date": "2023-08-23",
+      "time": "02:30",
+      "ts": 1692732600000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "51.0",
+      "forecast": "52.1",
+      "previous": "52.3"
+    },
+    {
+      "date": "2023-08-23",
+      "time": "13:15",
+      "ts": 1692771300000,
+      "curr": "EUR",
+      "event": "French Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "46.4",
+      "forecast": "45.1",
+      "previous": "45.1"
+    },
+    {
+      "date": "2023-08-23",
+      "time": "13:30",
+      "ts": 1692772200000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "39.1",
+      "forecast": "38.9",
+      "previous": "38.8"
+    },
+    {
+      "date": "2023-08-23",
+      "time": "14:30",
+      "ts": 1692775800000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "42.5",
+      "forecast": "45.1",
+      "previous": "45.3"
+    },
+    {
+      "date": "2023-08-23",
+      "time": "19:45",
+      "ts": 1692794700000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "47.0",
+      "forecast": "48.9",
+      "previous": "49.0"
+    },
+    {
+      "date": "2023-08-24",
+      "time": "02:30",
+      "ts": 1692819000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "230K",
+      "forecast": "239K",
+      "previous": "240K"
+    },
+    {
+      "date": "2023-08-25",
+      "time": "14:00",
+      "ts": 1692946800000,
+      "curr": "EUR",
+      "event": "German ifo Business Climate",
+      "impact": "High",
+      "actual": "85.7",
+      "forecast": "86.8",
+      "previous": "87.4"
+    },
+    {
+      "date": "2023-08-25",
+      "time": "20:00",
+      "ts": 1692968400000,
+      "curr": "USD",
+      "event": "Revised UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "69.5",
+      "forecast": "71.2",
+      "previous": "71.2"
+    },
+    {
+      "date": "2023-08-25",
+      "time": "20:05",
+      "ts": 1692968700000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-08-26",
+      "time": "01:00",
+      "ts": 1692986400000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-08-26",
+      "time": "02:29",
+      "ts": 1692991799000,
+      "curr": "ALL",
+      "event": "Jackson Hole Symposium",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "weekKey": "2025-W11",
+  "weekStart": "2025-03-10",
+  "weekEnd": "2025-03-16",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2025-03-11",
+      "time": "21:00",
+      "ts": 1741701600000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "7.74M",
+      "forecast": "7.65M",
+      "previous": "7.51M"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "03:30",
+      "ts": 1741725000000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "2.75%",
+      "forecast": "2.75%",
+      "previous": "3.00%"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "03:30",
+      "ts": 1741725000000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.8%",
+      "forecast": "2.9%",
+      "previous": "3.0%"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "03:30",
+      "ts": 1741725000000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "19:30",
+      "ts": 1741782600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2025-03-12",
+      "time": "20:45",
+      "ts": 1741787100000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-03-12",
+      "time": "21:30",
+      "ts": 1741789800000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-03-13",
+      "time": "03:30",
+      "ts": 1741811400000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.3%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2025-03-13",
+      "time": "03:30",
+      "ts": 1741811400000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.3%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2025-03-13",
+      "time": "03:30",
+      "ts": 1741811400000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "220K",
+      "forecast": "226K",
+      "previous": "222K"
+    },
+    {
+      "date": "2025-03-14",
+      "time": "03:30",
+      "ts": 1741897800000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2025-03-14",
+      "time": "03:30",
+      "ts": 1741897800000,
+      "curr": "USD",
+      "event": "Prelim UoM Inflation Expectations",
+      "impact": "High",
+      "actual": "4.9%",
+      "forecast": "",
+      "previous": "4.3%"
+    },
+    {
+      "date": "2025-03-14",
+      "time": "21:00",
+      "ts": 1741960800000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "57.9",
+      "forecast": "63.1",
+      "previous": "64.7"
+    }
+  ]
+}

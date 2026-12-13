@@ -1,0 +1,175 @@
+{
+  "weekKey": "2021-W11",
+  "weekStart": "2021-03-15",
+  "weekEnd": "2021-03-21",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2021-03-15",
+      "time": "06:15",
+      "ts": 1615763700000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-16",
+      "time": "03:30",
+      "ts": 1615840200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-3.0%",
+      "forecast": "-0.5%",
+      "previous": "7.6%"
+    },
+    {
+      "date": "2021-03-16",
+      "time": "03:30",
+      "ts": 1615840200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-2.7%",
+      "forecast": "0.2%",
+      "previous": "8.3%"
+    },
+    {
+      "date": "2021-03-17",
+      "time": "03:30",
+      "ts": 1615926600000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-17",
+      "time": "19:30",
+      "ts": 1615984200000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.7%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2021-03-18",
+      "time": "01:00",
+      "ts": 1616004000000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-18",
+      "time": "01:30",
+      "ts": 1616005800000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-18",
+      "time": "03:30",
+      "ts": 1616013000000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.8%",
+      "forecast": "6.3%",
+      "previous": "6.3%"
+    },
+    {
+      "date": "2021-03-18",
+      "time": "03:30",
+      "ts": 1616013000000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-0-9",
+      "forecast": "0-0-9",
+      "previous": "0-0-9"
+    },
+    {
+      "date": "2021-03-18",
+      "time": "03:30",
+      "ts": 1616013000000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "0.10%",
+      "forecast": "0.10%",
+      "previous": "0.10%"
+    },
+    {
+      "date": "2021-03-18",
+      "time": "04:45",
+      "ts": 1616017500000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "-1.0%",
+      "forecast": "0.2%",
+      "previous": "13.9%"
+    },
+    {
+      "date": "2021-03-18",
+      "time": "07:30",
+      "ts": 1616027400000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "88.7K",
+      "forecast": "30.5K",
+      "previous": "29.5K"
+    },
+    {
+      "date": "2021-03-18",
+      "time": "19:00",
+      "ts": 1616068800000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-18",
+      "time": "22:55",
+      "ts": 1616082900000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-03-19",
+      "time": "03:30",
+      "ts": 1616099400000,
+      "curr": "USD",
+      "event": "Fed Announcement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

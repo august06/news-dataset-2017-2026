@@ -1,0 +1,252 @@
+{
+  "weekKey": "2022-W38",
+  "weekStart": "2022-09-19",
+  "weekEnd": "2022-09-25",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2022-09-19",
+      "time": "10:00",
+      "ts": 1663556400000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-20",
+      "time": "08:30",
+      "ts": 1663637400000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-20",
+      "time": "19:30",
+      "ts": 1663677000000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "-0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2022-09-21",
+      "time": "02:30",
+      "ts": 1663702200000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-21",
+      "time": "02:30",
+      "ts": 1663702200000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-22",
+      "time": "01:00",
+      "ts": 1663783200000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "3.25%",
+      "forecast": "3.25%",
+      "previous": "2.50%"
+    },
+    {
+      "date": "2022-09-22",
+      "time": "01:30",
+      "ts": 1663785000000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-22",
+      "time": "03:30",
+      "ts": 1663792200000,
+      "curr": "CHF",
+      "event": "SNB Policy Rate",
+      "impact": "High",
+      "actual": "0.50%",
+      "forecast": "0.50%",
+      "previous": "-0.25%"
+    },
+    {
+      "date": "2022-09-22",
+      "time": "03:30",
+      "ts": 1663792200000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "2.25%",
+      "forecast": "2.25%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2022-09-22",
+      "time": "03:30",
+      "ts": 1663792200000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "9-0-0",
+      "forecast": "9-0-0",
+      "previous": "9-0-0"
+    },
+    {
+      "date": "2022-09-22",
+      "time": "09:51",
+      "ts": 1663815060000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-22",
+      "time": "13:30",
+      "ts": 1663828200000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-22",
+      "time": "14:30",
+      "ts": 1663831800000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-22",
+      "time": "15:00",
+      "ts": 1663833600000,
+      "curr": "CHF",
+      "event": "SNB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-22",
+      "time": "18:00",
+      "ts": 1663844400000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-23",
+      "time": "03:30",
+      "ts": 1663878600000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "45.4",
+      "forecast": "47.2",
+      "previous": "47.7"
+    },
+    {
+      "date": "2022-09-23",
+      "time": "03:30",
+      "ts": 1663878600000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "49.2",
+      "forecast": "49.9",
+      "previous": "50.9"
+    },
+    {
+      "date": "2022-09-23",
+      "time": "14:15",
+      "ts": 1663917300000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "53.0",
+      "forecast": "50.5",
+      "previous": "51.2"
+    },
+    {
+      "date": "2022-09-23",
+      "time": "14:30",
+      "ts": 1663918200000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "48.3",
+      "forecast": "48.3",
+      "previous": "49.1"
+    },
+    {
+      "date": "2022-09-23",
+      "time": "15:30",
+      "ts": 1663921800000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "48.5",
+      "forecast": "47.4",
+      "previous": "47.3"
+    },
+    {
+      "date": "2022-09-23",
+      "time": "20:45",
+      "ts": 1663940700000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "49.2",
+      "forecast": "45.5",
+      "previous": "43.7"
+    },
+    {
+      "date": "2022-09-24",
+      "time": "01:00",
+      "ts": 1663956000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

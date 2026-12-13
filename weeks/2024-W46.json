@@ -1,0 +1,197 @@
+{
+  "weekKey": "2024-W46",
+  "weekStart": "2024-11-11",
+  "weekEnd": "2024-11-17",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2024-11-11",
+      "time": "09:00",
+      "ts": 1731290400000,
+      "curr": "NZD",
+      "event": "Inflation Expectations q/q",
+      "impact": "High",
+      "actual": "2.12%",
+      "forecast": "",
+      "previous": "2.03%"
+    },
+    {
+      "date": "2024-11-12",
+      "time": "03:30",
+      "ts": 1731357000000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "26.7K",
+      "forecast": "30.5K",
+      "previous": "10.1K"
+    },
+    {
+      "date": "2024-11-13",
+      "time": "03:30",
+      "ts": 1731443400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-11-13",
+      "time": "03:30",
+      "ts": 1731443400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "2.6%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "2024-11-13",
+      "time": "07:30",
+      "ts": 1731457800000,
+      "curr": "AUD",
+      "event": "Wage Price Index q/q",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.9%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2024-11-13",
+      "time": "20:30",
+      "ts": 1731504600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-11-14",
+      "time": "03:30",
+      "ts": 1731529800000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.1%",
+      "forecast": "4.1%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "2024-11-14",
+      "time": "03:30",
+      "ts": 1731529800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "217K",
+      "forecast": "224K",
+      "previous": "221K"
+    },
+    {
+      "date": "2024-11-14",
+      "time": "03:30",
+      "ts": 1731529800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2024-11-14",
+      "time": "06:00",
+      "ts": 1731538800000,
+      "curr": "AUD",
+      "event": "RBA Gov Bullock Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-11-14",
+      "time": "07:30",
+      "ts": 1731544200000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "15.9K",
+      "forecast": "25.2K",
+      "previous": "61.3K"
+    },
+    {
+      "date": "2024-11-14",
+      "time": "20:30",
+      "ts": 1731591000000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-11-15",
+      "time": "03:00",
+      "ts": 1731614400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-11-15",
+      "time": "03:30",
+      "ts": 1731616200000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-11-15",
+      "time": "03:30",
+      "ts": 1731616200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2024-11-15",
+      "time": "03:30",
+      "ts": 1731616200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "1.0%"
+    },
+    {
+      "date": "2024-11-15",
+      "time": "03:43",
+      "ts": 1731616980000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "weekKey": "2020-W15",
+  "weekStart": "2020-04-06",
+  "weekEnd": "2020-04-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2020-04-06",
+      "time": "05:45",
+      "ts": 1586126700000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-06",
+      "time": "21:30",
+      "ts": 1586183400000,
+      "curr": "CAD",
+      "event": "BOC Business Outlook Survey",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-07",
+      "time": "02:30",
+      "ts": 1586201400000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-07",
+      "time": "04:42",
+      "ts": 1586209320000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-07",
+      "time": "11:30",
+      "ts": 1586233800000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "0.25%",
+      "forecast": "0.25%",
+      "previous": "0.25%"
+    },
+    {
+      "date": "2020-04-08",
+      "time": "04:42",
+      "ts": 1586295720000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-08",
+      "time": "08:00",
+      "ts": 1586307600000,
+      "curr": "NZD",
+      "event": "Prelim ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-73.1",
+      "forecast": "",
+      "previous": "-63.5"
+    },
+    {
+      "date": "2020-04-09",
+      "time": "02:30",
+      "ts": 1586374200000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "7.8%",
+      "forecast": "7.4%",
+      "previous": "5.6%"
+    },
+    {
+      "date": "2020-04-09",
+      "time": "02:30",
+      "ts": 1586374200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "6606K",
+      "forecast": "5000K",
+      "previous": "6867K"
+    },
+    {
+      "date": "2020-04-09",
+      "time": "02:30",
+      "ts": 1586374200000,
+      "curr": "USD",
+      "event": "Fed Announcement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-09",
+      "time": "04:46",
+      "ts": 1586382360000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-09",
+      "time": "18:30",
+      "ts": 1586431800000,
+      "curr": "EUR",
+      "event": "ECB Monetary Policy Meeting Accounts",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-09",
+      "time": "19:30",
+      "ts": 1586435400000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-1010.7K",
+      "forecast": "-427.0K",
+      "previous": "30.3K"
+    },
+    {
+      "date": "2020-04-09",
+      "time": "21:00",
+      "ts": 1586440800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-10",
+      "time": "02:29",
+      "ts": 1586460599000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-10",
+      "time": "02:29",
+      "ts": 1586460599000,
+      "curr": "ALL",
+      "event": "OPEC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-10",
+      "time": "02:30",
+      "ts": 1586460600000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.5%",
+      "forecast": "1.6%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2020-04-10",
+      "time": "02:30",
+      "ts": 1586460600000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "-0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2020-04-10",
+      "time": "05:24",
+      "ts": 1586471040000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-10",
+      "time": "19:30",
+      "ts": 1586521800000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2020-04-11",
+      "time": "01:00",
+      "ts": 1586541600000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-11",
+      "time": "02:29",
+      "ts": 1586546999000,
+      "curr": "ALL",
+      "event": "G20 Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

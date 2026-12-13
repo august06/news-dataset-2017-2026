@@ -1,0 +1,142 @@
+{
+  "weekKey": "2021-W15",
+  "weekStart": "2021-04-12",
+  "weekEnd": "2021-04-18",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 12,
+  "events": [
+    {
+      "date": "2021-04-12",
+      "time": "06:00",
+      "ts": 1618182000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-04-12",
+      "time": "21:30",
+      "ts": 1618237800000,
+      "curr": "CAD",
+      "event": "BOC Business Outlook Survey",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-04-13",
+      "time": "02:30",
+      "ts": 1618255800000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "2.5%",
+      "previous": "1.7%"
+    },
+    {
+      "date": "2021-04-13",
+      "time": "02:30",
+      "ts": 1618255800000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.5%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2021-04-13",
+      "time": "19:30",
+      "ts": 1618317000000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2021-04-14",
+      "time": "09:00",
+      "ts": 1618365600000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-04-14",
+      "time": "23:00",
+      "ts": 1618416000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-04-15",
+      "time": "02:30",
+      "ts": 1618428600000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.6%",
+      "forecast": "5.7%",
+      "previous": "5.8%"
+    },
+    {
+      "date": "2021-04-15",
+      "time": "02:30",
+      "ts": 1618428600000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "8.4%",
+      "forecast": "5.1%",
+      "previous": "-2.5%"
+    },
+    {
+      "date": "2021-04-15",
+      "time": "02:30",
+      "ts": 1618428600000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "9.8%",
+      "forecast": "5.8%",
+      "previous": "-2.7%"
+    },
+    {
+      "date": "2021-04-15",
+      "time": "08:30",
+      "ts": 1618450200000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "70.7K",
+      "forecast": "35.2K",
+      "previous": "88.7K"
+    },
+    {
+      "date": "2021-04-16",
+      "time": "09:00",
+      "ts": 1618538400000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "18.3%",
+      "forecast": "18.3%",
+      "previous": "6.5%"
+    }
+  ]
+}

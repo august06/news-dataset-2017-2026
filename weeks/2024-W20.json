@@ -1,0 +1,175 @@
+{
+  "weekKey": "2024-W20",
+  "weekStart": "2024-05-13",
+  "weekEnd": "2024-05-19",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2024-05-13",
+      "time": "09:00",
+      "ts": 1715565600000,
+      "curr": "NZD",
+      "event": "Inflation Expectations q/q",
+      "impact": "High",
+      "actual": "2.33%",
+      "forecast": "",
+      "previous": "2.50%"
+    },
+    {
+      "date": "2024-05-14",
+      "time": "02:30",
+      "ts": 1715628600000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "8.9K",
+      "forecast": "13.9K",
+      "previous": "-2.4K"
+    },
+    {
+      "date": "2024-05-14",
+      "time": "02:30",
+      "ts": 1715628600000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.3%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2024-05-14",
+      "time": "02:30",
+      "ts": 1715628600000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2024-05-14",
+      "time": "20:00",
+      "ts": 1715691600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-15",
+      "time": "02:30",
+      "ts": 1715715000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.4%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2024-05-15",
+      "time": "02:30",
+      "ts": 1715715000000,
+      "curr": "USD",
+      "event": "Empire State Manufacturing Index",
+      "impact": "High",
+      "actual": "-15.6",
+      "forecast": "-9.9",
+      "previous": "-14.3"
+    },
+    {
+      "date": "2024-05-15",
+      "time": "02:30",
+      "ts": 1715715000000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.4%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2024-05-15",
+      "time": "02:30",
+      "ts": 1715715000000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2024-05-15",
+      "time": "02:30",
+      "ts": 1715715000000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2024-05-15",
+      "time": "02:30",
+      "ts": 1715715000000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2024-05-15",
+      "time": "07:30",
+      "ts": 1715733000000,
+      "curr": "AUD",
+      "event": "Wage Price Index q/q",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.9%",
+      "previous": "1.0%"
+    },
+    {
+      "date": "2024-05-16",
+      "time": "02:30",
+      "ts": 1715801400000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.1%",
+      "forecast": "3.9%",
+      "previous": "3.9%"
+    },
+    {
+      "date": "2024-05-16",
+      "time": "07:30",
+      "ts": 1715819400000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "38.5K",
+      "forecast": "22.4K",
+      "previous": "-5.9K"
+    },
+    {
+      "date": "2024-05-16",
+      "time": "18:30",
+      "ts": 1715859000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "222K",
+      "forecast": "219K",
+      "previous": "232K"
+    }
+  ]
+}

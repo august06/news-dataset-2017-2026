@@ -1,0 +1,109 @@
+{
+  "weekKey": "2019-W43",
+  "weekStart": "2019-10-21",
+  "weekEnd": "2019-10-27",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2019-10-22",
+      "time": "03:30",
+      "ts": 1571689800000,
+      "curr": "CAD",
+      "event": "BOC Business Outlook Survey",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-22",
+      "time": "19:30",
+      "ts": 1571747400000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "0.0%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2019-10-23",
+      "time": "01:16",
+      "ts": 1571768160000,
+      "curr": "GBP",
+      "event": "Parliament Brexit Vote",
+      "impact": "High",
+      "actual": "Pass",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-23",
+      "time": "01:32",
+      "ts": 1571769120000,
+      "curr": "GBP",
+      "event": "Parliament Brexit Vote",
+      "impact": "High",
+      "actual": "Reject",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-24",
+      "time": "03:30",
+      "ts": 1571862600000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "51.2",
+      "forecast": "52.0",
+      "previous": "51.4"
+    },
+    {
+      "date": "2019-10-24",
+      "time": "14:15",
+      "ts": 1571901300000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "52.9",
+      "forecast": "51.6",
+      "previous": "51.1"
+    },
+    {
+      "date": "2019-10-24",
+      "time": "14:30",
+      "ts": 1571902200000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "41.9",
+      "forecast": "42.0",
+      "previous": "41.7"
+    },
+    {
+      "date": "2019-10-24",
+      "time": "18:45",
+      "ts": 1571917500000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-24",
+      "time": "19:30",
+      "ts": 1571920200000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

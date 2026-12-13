@@ -1,0 +1,120 @@
+{
+  "weekKey": "2020-W31",
+  "weekStart": "2020-07-27",
+  "weekEnd": "2020-08-02",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2020-07-28",
+      "time": "20:30",
+      "ts": 1595943000000,
+      "curr": "USD",
+      "event": "Fed Announcement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-07-29",
+      "time": "02:30",
+      "ts": 1595964600000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2020-07-29",
+      "time": "08:30",
+      "ts": 1595986200000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "-1.9%",
+      "forecast": "-2.0%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2020-07-29",
+      "time": "21:00",
+      "ts": 1596031200000,
+      "curr": "USD",
+      "event": "Pending Home Sales m/m",
+      "impact": "High",
+      "actual": "16.6%",
+      "forecast": "15.6%",
+      "previous": "44.3%"
+    },
+    {
+      "date": "2020-07-30",
+      "time": "01:00",
+      "ts": 1596045600000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-07-30",
+      "time": "01:30",
+      "ts": 1596047400000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-07-30",
+      "time": "15:00",
+      "ts": 1596096000000,
+      "curr": "EUR",
+      "event": "German Prelim GDP q/q",
+      "impact": "High",
+      "actual": "-10.1%",
+      "forecast": "-9.0%",
+      "previous": "-2.0%"
+    },
+    {
+      "date": "2020-07-30",
+      "time": "19:30",
+      "ts": 1596112200000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "-32.9%",
+      "forecast": "-34.5%",
+      "previous": "-5.0%"
+    },
+    {
+      "date": "2020-07-31",
+      "time": "08:00",
+      "ts": 1596157200000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "51.1",
+      "forecast": "50.8",
+      "previous": "50.9"
+    },
+    {
+      "date": "2020-07-31",
+      "time": "19:30",
+      "ts": 1596198600000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "4.5%",
+      "forecast": "3.5%",
+      "previous": "-11.7%"
+    }
+  ]
+}

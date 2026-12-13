@@ -1,0 +1,197 @@
+{
+  "weekKey": "2019-W11",
+  "weekStart": "2019-03-11",
+  "weekEnd": "2019-03-17",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2019-03-11",
+      "time": "03:30",
+      "ts": 1552249800000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.0%",
+      "previous": "-1.6%"
+    },
+    {
+      "date": "2019-03-11",
+      "time": "06:00",
+      "ts": 1552258800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-11",
+      "time": "19:30",
+      "ts": 1552307400000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.4%",
+      "previous": "-2.1%"
+    },
+    {
+      "date": "2019-03-12",
+      "time": "03:30",
+      "ts": 1552336200000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.2%",
+      "previous": "-0.7%"
+    },
+    {
+      "date": "2019-03-12",
+      "time": "03:30",
+      "ts": 1552336200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2019-03-12",
+      "time": "03:30",
+      "ts": 1552336200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.5%",
+      "forecast": "1.6%",
+      "previous": "1.6%"
+    },
+    {
+      "date": "2019-03-12",
+      "time": "06:00",
+      "ts": 1552345200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-12",
+      "time": "16:30",
+      "ts": 1552383000000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.2%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2019-03-12",
+      "time": "19:30",
+      "ts": 1552393800000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2019-03-13",
+      "time": "02:22",
+      "ts": 1552418520000,
+      "curr": "GBP",
+      "event": "Parliament Brexit Vote",
+      "impact": "High",
+      "actual": "Reject",
+      "forecast": "Reject",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-13",
+      "time": "03:30",
+      "ts": 1552422600000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2019-03-13",
+      "time": "19:30",
+      "ts": 1552480200000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2019-03-13",
+      "time": "19:42",
+      "ts": 1552480920000,
+      "curr": "GBP",
+      "event": "Annual Budget Release",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-14",
+      "time": "02:16",
+      "ts": 1552504560000,
+      "curr": "GBP",
+      "event": "Parliament Brexit Vote",
+      "impact": "High",
+      "actual": "Reject",
+      "forecast": "Reject",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-15",
+      "time": "01:23",
+      "ts": 1552587780000,
+      "curr": "GBP",
+      "event": "Parliament Brexit Vote",
+      "impact": "High",
+      "actual": "Pass",
+      "forecast": "Pass",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-15",
+      "time": "09:40",
+      "ts": 1552617600000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-15",
+      "time": "13:32",
+      "ts": 1552631520000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

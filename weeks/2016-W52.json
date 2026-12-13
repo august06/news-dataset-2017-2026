@@ -1,0 +1,21 @@
+{
+  "weekKey": "2016-W52",
+  "weekStart": "2016-12-26",
+  "weekEnd": "2017-01-01",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 1,
+  "events": [
+    {
+      "date": "2017-01-01",
+      "time": "08:00",
+      "ts": 1483232400000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "51.4",
+      "forecast": "51.6",
+      "previous": "51.7"
+    }
+  ]
+}

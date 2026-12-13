@@ -1,0 +1,186 @@
+{
+  "weekKey": "2023-W14",
+  "weekStart": "2023-04-03",
+  "weekEnd": "2023-04-09",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 16,
+  "events": [
+    {
+      "date": "2023-04-03",
+      "time": "02:30",
+      "ts": 1680463800000,
+      "curr": "CHF",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.4%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2023-04-03",
+      "time": "20:00",
+      "ts": 1680526800000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "46.3",
+      "forecast": "47.5",
+      "previous": "47.7"
+    },
+    {
+      "date": "2023-04-04",
+      "time": "02:30",
+      "ts": 1680550200000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-04",
+      "time": "10:30",
+      "ts": 1680579000000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "3.60%",
+      "forecast": "3.60%",
+      "previous": "3.60%"
+    },
+    {
+      "date": "2023-04-04",
+      "time": "20:00",
+      "ts": 1680613200000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "9.93M",
+      "forecast": "10.49M",
+      "previous": "10.56M"
+    },
+    {
+      "date": "2023-04-05",
+      "time": "02:30",
+      "ts": 1680636600000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-05",
+      "time": "08:00",
+      "ts": 1680656400000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "5.25%",
+      "forecast": "5.00%",
+      "previous": "4.75%"
+    },
+    {
+      "date": "2023-04-05",
+      "time": "08:30",
+      "ts": 1680658200000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-05",
+      "time": "18:15",
+      "ts": 1680693300000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "145K",
+      "forecast": "208K",
+      "previous": "261K"
+    },
+    {
+      "date": "2023-04-05",
+      "time": "20:00",
+      "ts": 1680699600000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "51.2",
+      "forecast": "54.3",
+      "previous": "55.1"
+    },
+    {
+      "date": "2023-04-06",
+      "time": "02:30",
+      "ts": 1680723000000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.0%",
+      "forecast": "5.1%",
+      "previous": "5.0%"
+    },
+    {
+      "date": "2023-04-06",
+      "time": "02:30",
+      "ts": 1680723000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "228K",
+      "forecast": "200K",
+      "previous": "246K"
+    },
+    {
+      "date": "2023-04-06",
+      "time": "18:30",
+      "ts": 1680780600000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "34.7K",
+      "forecast": "10.2K",
+      "previous": "21.8K"
+    },
+    {
+      "date": "2023-04-07",
+      "time": "02:30",
+      "ts": 1680809400000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "236K",
+      "forecast": "228K",
+      "previous": "326K"
+    },
+    {
+      "date": "2023-04-07",
+      "time": "02:30",
+      "ts": 1680809400000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.6%",
+      "previous": "3.6%"
+    },
+    {
+      "date": "2023-04-07",
+      "time": "18:30",
+      "ts": 1680867000000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    }
+  ]
+}

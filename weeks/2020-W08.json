@@ -1,0 +1,208 @@
+{
+  "weekKey": "2020-W08",
+  "weekStart": "2020-02-17",
+  "weekEnd": "2020-02-23",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2020-02-18",
+      "time": "07:30",
+      "ts": 1581985800000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-18",
+      "time": "17:00",
+      "ts": 1582020000000,
+      "curr": "EUR",
+      "event": "German ZEW Economic Sentiment",
+      "impact": "High",
+      "actual": "8.7",
+      "forecast": "20.0",
+      "previous": "26.7"
+    },
+    {
+      "date": "2020-02-19",
+      "time": "07:30",
+      "ts": 1582072200000,
+      "curr": "AUD",
+      "event": "Wage Price Index q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2020-02-19",
+      "time": "16:30",
+      "ts": 1582104600000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.8%",
+      "forecast": "1.6%",
+      "previous": "1.3%"
+    },
+    {
+      "date": "2020-02-19",
+      "time": "20:30",
+      "ts": 1582119000000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2020-02-20",
+      "time": "02:00",
+      "ts": 1582138800000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-20",
+      "time": "03:30",
+      "ts": 1582144200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.3%",
+      "forecast": "5.2%",
+      "previous": "5.1%"
+    },
+    {
+      "date": "2020-02-20",
+      "time": "07:30",
+      "ts": 1582158600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "13.5K",
+      "forecast": "10.0K",
+      "previous": "28.7K"
+    },
+    {
+      "date": "2020-02-20",
+      "time": "16:30",
+      "ts": 1582191000000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.7%",
+      "previous": "-0.5%"
+    },
+    {
+      "date": "2020-02-20",
+      "time": "19:30",
+      "ts": 1582201800000,
+      "curr": "EUR",
+      "event": "ECB Monetary Policy Meeting Accounts",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-21",
+      "time": "03:30",
+      "ts": 1582230600000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "53.3",
+      "forecast": "53.9",
+      "previous": "54.2"
+    },
+    {
+      "date": "2020-02-21",
+      "time": "03:30",
+      "ts": 1582230600000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "53.3",
+      "forecast": "53.4",
+      "previous": "53.9"
+    },
+    {
+      "date": "2020-02-21",
+      "time": "06:00",
+      "ts": 1582239600000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-21",
+      "time": "15:15",
+      "ts": 1582272900000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "52.6",
+      "forecast": "51.4",
+      "previous": "51.0"
+    },
+    {
+      "date": "2020-02-21",
+      "time": "15:30",
+      "ts": 1582273800000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "47.8",
+      "forecast": "44.8",
+      "previous": "45.3"
+    },
+    {
+      "date": "2020-02-21",
+      "time": "16:30",
+      "ts": 1582277400000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "51.9",
+      "forecast": "49.7",
+      "previous": "50.0"
+    },
+    {
+      "date": "2020-02-21",
+      "time": "20:30",
+      "ts": 1582291800000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.4%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2020-02-21",
+      "time": "21:45",
+      "ts": 1582296300000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.8",
+      "forecast": "51.5",
+      "previous": "51.9"
+    }
+  ]
+}

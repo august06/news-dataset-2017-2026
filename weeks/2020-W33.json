@@ -1,0 +1,142 @@
+{
+  "weekKey": "2020-W33",
+  "weekStart": "2020-08-10",
+  "weekEnd": "2020-08-16",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 12,
+  "events": [
+    {
+      "date": "2020-08-12",
+      "time": "02:30",
+      "ts": 1597174200000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-08-12",
+      "time": "02:30",
+      "ts": 1597174200000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-08-12",
+      "time": "02:30",
+      "ts": 1597174200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.7%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2020-08-12",
+      "time": "02:30",
+      "ts": 1597174200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.3%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2020-08-12",
+      "time": "09:00",
+      "ts": 1597197600000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "0.25%",
+      "forecast": "0.25%",
+      "previous": "0.25%"
+    },
+    {
+      "date": "2020-08-12",
+      "time": "10:00",
+      "ts": 1597201200000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-08-12",
+      "time": "19:30",
+      "ts": 1597235400000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2020-08-13",
+      "time": "02:30",
+      "ts": 1597260600000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "7.5%",
+      "forecast": "7.8%",
+      "previous": "7.4%"
+    },
+    {
+      "date": "2020-08-13",
+      "time": "08:30",
+      "ts": 1597282200000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "114.7K",
+      "forecast": "30.0K",
+      "previous": "228.4K"
+    },
+    {
+      "date": "2020-08-14",
+      "time": "02:30",
+      "ts": 1597347000000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.9%",
+      "forecast": "1.3%",
+      "previous": "8.3%"
+    },
+    {
+      "date": "2020-08-14",
+      "time": "02:30",
+      "ts": 1597347000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.2%",
+      "forecast": "2.0%",
+      "previous": "8.4%"
+    },
+    {
+      "date": "2020-08-14",
+      "time": "06:30",
+      "ts": 1597361400000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

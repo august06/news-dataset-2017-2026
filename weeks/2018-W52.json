@@ -1,0 +1,21 @@
+{
+  "weekKey": "2018-W52",
+  "weekStart": "2018-12-24",
+  "weekEnd": "2018-12-30",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 1,
+  "events": [
+    {
+      "date": "2018-12-27",
+      "time": "22:00",
+      "ts": 1545922800000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "128.1",
+      "forecast": "133.7",
+      "previous": "136.4"
+    }
+  ]
+}

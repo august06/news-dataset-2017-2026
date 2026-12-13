@@ -1,0 +1,208 @@
+{
+  "weekKey": "2018-W27",
+  "weekStart": "2018-07-02",
+  "weekEnd": "2018-07-08",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2018-07-02",
+      "time": "15:30",
+      "ts": 1530520200000,
+      "curr": "GBP",
+      "event": "Final Manufacturing PMI",
+      "impact": "High",
+      "actual": "54.4",
+      "forecast": "54.1",
+      "previous": "54.3"
+    },
+    {
+      "date": "2018-07-02",
+      "time": "21:00",
+      "ts": 1530540000000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "60.2",
+      "forecast": "58.2",
+      "previous": "58.7"
+    },
+    {
+      "date": "2018-07-03",
+      "time": "11:30",
+      "ts": 1530592200000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-07-03",
+      "time": "15:30",
+      "ts": 1530606600000,
+      "curr": "GBP",
+      "event": "Construction PMI",
+      "impact": "High",
+      "actual": "53.1",
+      "forecast": "52.6",
+      "previous": "52.5"
+    },
+    {
+      "date": "2018-07-04",
+      "time": "02:30",
+      "ts": 1530646200000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2018-07-04",
+      "time": "08:30",
+      "ts": 1530667800000,
+      "curr": "AUD",
+      "event": "Goods Trade Balance",
+      "impact": "High",
+      "actual": "0.83B",
+      "forecast": "1.21B",
+      "previous": "0.47B"
+    },
+    {
+      "date": "2018-07-04",
+      "time": "15:30",
+      "ts": 1530693000000,
+      "curr": "GBP",
+      "event": "Final Services PMI",
+      "impact": "High",
+      "actual": "55.1",
+      "forecast": "54.0",
+      "previous": "54.0"
+    },
+    {
+      "date": "2018-07-05",
+      "time": "16:45",
+      "ts": 1530783900000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-07-05",
+      "time": "19:15",
+      "ts": 1530792900000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "177K",
+      "forecast": "190K",
+      "previous": "189K"
+    },
+    {
+      "date": "2018-07-05",
+      "time": "21:00",
+      "ts": 1530799200000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "59.1",
+      "forecast": "58.3",
+      "previous": "58.6"
+    },
+    {
+      "date": "2018-07-05",
+      "time": "22:00",
+      "ts": 1530802800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "1.2M",
+      "forecast": "-4.4M",
+      "previous": "-9.9M"
+    },
+    {
+      "date": "2018-07-06",
+      "time": "01:00",
+      "ts": 1530813600000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-07-06",
+      "time": "02:30",
+      "ts": 1530819000000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.0%",
+      "forecast": "5.8%",
+      "previous": "5.8%"
+    },
+    {
+      "date": "2018-07-06",
+      "time": "02:30",
+      "ts": 1530819000000,
+      "curr": "CAD",
+      "event": "Trade Balance",
+      "impact": "High",
+      "actual": "-2.8B",
+      "forecast": "-2.2B",
+      "previous": "-1.9B"
+    },
+    {
+      "date": "2018-07-06",
+      "time": "02:30",
+      "ts": 1530819000000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2018-07-06",
+      "time": "02:30",
+      "ts": 1530819000000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.0%",
+      "forecast": "3.8%",
+      "previous": "3.8%"
+    },
+    {
+      "date": "2018-07-06",
+      "time": "02:30",
+      "ts": 1530819000000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "213K",
+      "forecast": "195K",
+      "previous": "244K"
+    },
+    {
+      "date": "2018-07-06",
+      "time": "19:30",
+      "ts": 1530880200000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "31.8K",
+      "forecast": "22.3K",
+      "previous": "-7.5K"
+    }
+  ]
+}

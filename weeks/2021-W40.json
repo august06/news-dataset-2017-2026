@@ -1,0 +1,153 @@
+{
+  "weekKey": "2021-W40",
+  "weekStart": "2021-10-04",
+  "weekEnd": "2021-10-10",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2021-10-05",
+      "time": "03:29",
+      "ts": 1633379399000,
+      "curr": "ALL",
+      "event": "OPEC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-05",
+      "time": "03:29",
+      "ts": 1633379399000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-05",
+      "time": "10:30",
+      "ts": 1633404600000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-05",
+      "time": "21:00",
+      "ts": 1633442400000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "61.9",
+      "forecast": "59.9",
+      "previous": "61.7"
+    },
+    {
+      "date": "2021-10-06",
+      "time": "03:30",
+      "ts": 1633465800000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-06",
+      "time": "08:00",
+      "ts": 1633482000000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "0.50%",
+      "forecast": "0.50%",
+      "previous": "0.25%"
+    },
+    {
+      "date": "2021-10-06",
+      "time": "19:15",
+      "ts": 1633522500000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "568K",
+      "forecast": "425K",
+      "previous": "340K"
+    },
+    {
+      "date": "2021-10-07",
+      "time": "23:00",
+      "ts": 1633622400000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-08",
+      "time": "03:30",
+      "ts": 1633638600000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.9%",
+      "forecast": "6.9%",
+      "previous": "7.1%"
+    },
+    {
+      "date": "2021-10-08",
+      "time": "03:30",
+      "ts": 1633638600000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2021-10-08",
+      "time": "03:30",
+      "ts": 1633638600000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "194K",
+      "forecast": "490K",
+      "previous": "366K"
+    },
+    {
+      "date": "2021-10-08",
+      "time": "03:30",
+      "ts": 1633638600000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.8%",
+      "forecast": "5.1%",
+      "previous": "5.2%"
+    },
+    {
+      "date": "2021-10-08",
+      "time": "19:30",
+      "ts": 1633696200000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "157.1K",
+      "forecast": "59.5K",
+      "previous": "90.2K"
+    }
+  ]
+}

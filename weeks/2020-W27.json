@@ -1,0 +1,98 @@
+{
+  "weekKey": "2020-W27",
+  "weekStart": "2020-06-29",
+  "weekEnd": "2020-07-05",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 8,
+  "events": [
+    {
+      "date": "2020-06-30",
+      "time": "08:00",
+      "ts": 1593478800000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.9",
+      "forecast": "50.4",
+      "previous": "50.6"
+    },
+    {
+      "date": "2020-06-30",
+      "time": "19:30",
+      "ts": 1593520200000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-11.6%",
+      "forecast": "-12.5%",
+      "previous": "-7.5%"
+    },
+    {
+      "date": "2020-06-30",
+      "time": "23:30",
+      "ts": 1593534600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-07-01",
+      "time": "19:15",
+      "ts": 1593605700000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "2369K",
+      "forecast": "2850K",
+      "previous": "3065K"
+    },
+    {
+      "date": "2020-07-02",
+      "time": "02:30",
+      "ts": 1593631800000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "11.1%",
+      "forecast": "12.4%",
+      "previous": "13.3%"
+    },
+    {
+      "date": "2020-07-02",
+      "time": "02:30",
+      "ts": 1593631800000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "4800K",
+      "forecast": "3037K",
+      "previous": "2699K"
+    },
+    {
+      "date": "2020-07-02",
+      "time": "02:30",
+      "ts": 1593631800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "-1.2%",
+      "forecast": "-0.8%",
+      "previous": "-1.0%"
+    },
+    {
+      "date": "2020-07-02",
+      "time": "02:30",
+      "ts": 1593631800000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "weekKey": "2023-W19",
+  "weekStart": "2023-05-08",
+  "weekEnd": "2023-05-14",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2023-05-10",
+      "time": "02:30",
+      "ts": 1683660600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2023-05-10",
+      "time": "02:30",
+      "ts": 1683660600000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "4.9%",
+      "forecast": "5.0%",
+      "previous": "5.0%"
+    },
+    {
+      "date": "2023-05-10",
+      "time": "02:30",
+      "ts": 1683660600000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2023-05-11",
+      "time": "02:30",
+      "ts": 1683747000000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-05-11",
+      "time": "02:30",
+      "ts": 1683747000000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "4.50%",
+      "forecast": "4.50%",
+      "previous": "4.25%"
+    },
+    {
+      "date": "2023-05-11",
+      "time": "02:30",
+      "ts": 1683747000000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "7-0-2",
+      "forecast": "7-0-2",
+      "previous": "7-0-2"
+    },
+    {
+      "date": "2023-05-11",
+      "time": "02:30",
+      "ts": 1683747000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "264K",
+      "forecast": "245K",
+      "previous": "242K"
+    },
+    {
+      "date": "2023-05-11",
+      "time": "02:30",
+      "ts": 1683747000000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2023-05-11",
+      "time": "17:00",
+      "ts": 1683799200000,
+      "curr": "GBP",
+      "event": "BOE Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-05-11",
+      "time": "17:30",
+      "ts": 1683801000000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-05-11",
+      "time": "18:30",
+      "ts": 1683804600000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2023-05-12",
+      "time": "09:00",
+      "ts": 1683856800000,
+      "curr": "NZD",
+      "event": "Inflation Expectations q/q",
+      "impact": "High",
+      "actual": "2.79%",
+      "forecast": "",
+      "previous": "3.30%"
+    },
+    {
+      "date": "2023-05-12",
+      "time": "12:00",
+      "ts": 1683867600000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "0.0%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2023-05-12",
+      "time": "20:00",
+      "ts": 1683896400000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "57.7",
+      "forecast": "63.0",
+      "previous": "63.5"
+    }
+  ]
+}

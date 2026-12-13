@@ -1,0 +1,175 @@
+{
+  "weekKey": "2024-W42",
+  "weekStart": "2024-10-14",
+  "weekEnd": "2024-10-20",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2024-10-15",
+      "time": "03:30",
+      "ts": 1728937800000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.4%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "2024-10-15",
+      "time": "03:30",
+      "ts": 1728937800000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "2.3%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2024-10-15",
+      "time": "03:30",
+      "ts": 1728937800000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "27.9K",
+      "forecast": "20.2K",
+      "previous": "0.3K"
+    },
+    {
+      "date": "2024-10-15",
+      "time": "19:30",
+      "ts": 1728995400000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "-0.2%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2024-10-16",
+      "time": "04:45",
+      "ts": 1729028700000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.7%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2024-10-16",
+      "time": "13:00",
+      "ts": 1729058400000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.7%",
+      "forecast": "1.9%",
+      "previous": "2.2%"
+    },
+    {
+      "date": "2024-10-17",
+      "time": "03:30",
+      "ts": 1729110600000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.1%",
+      "forecast": "4.2%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "2024-10-17",
+      "time": "03:30",
+      "ts": 1729110600000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-10-17",
+      "time": "03:30",
+      "ts": 1729110600000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "241K",
+      "forecast": "241K",
+      "previous": "260K"
+    },
+    {
+      "date": "2024-10-17",
+      "time": "03:30",
+      "ts": 1729110600000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2024-10-17",
+      "time": "03:30",
+      "ts": 1729110600000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.1%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-10-17",
+      "time": "07:30",
+      "ts": 1729125000000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "64.1K",
+      "forecast": "25.2K",
+      "previous": "42.6K"
+    },
+    {
+      "date": "2024-10-17",
+      "time": "19:15",
+      "ts": 1729167300000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "3.40%",
+      "forecast": "3.40%",
+      "previous": "3.65%"
+    },
+    {
+      "date": "2024-10-17",
+      "time": "19:45",
+      "ts": 1729169100000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-10-18",
+      "time": "13:00",
+      "ts": 1729231200000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "-0.4%",
+      "previous": "1.0%"
+    }
+  ]
+}

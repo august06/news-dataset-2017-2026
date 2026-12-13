@@ -1,0 +1,208 @@
+{
+  "weekKey": "2024-W43",
+  "weekStart": "2024-10-21",
+  "weekEnd": "2024-10-27",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2024-10-22",
+      "time": "20:25",
+      "ts": 1729603500000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-10-23",
+      "time": "03:30",
+      "ts": 1729629000000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-10-23",
+      "time": "03:30",
+      "ts": 1729629000000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "3.75%",
+      "forecast": "3.75%",
+      "previous": "4.25%"
+    },
+    {
+      "date": "2024-10-23",
+      "time": "20:45",
+      "ts": 1729691100000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-10-23",
+      "time": "21:30",
+      "ts": 1729693800000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-10-24",
+      "time": "01:45",
+      "ts": 1729709100000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-10-24",
+      "time": "03:30",
+      "ts": 1729715400000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "51.4",
+      "forecast": "50.6",
+      "previous": "50.6"
+    },
+    {
+      "date": "2024-10-24",
+      "time": "03:30",
+      "ts": 1729715400000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "48.3",
+      "forecast": "49.8",
+      "previous": "49.6"
+    },
+    {
+      "date": "2024-10-24",
+      "time": "03:30",
+      "ts": 1729715400000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "51.8",
+      "forecast": "52.3",
+      "previous": "52.4"
+    },
+    {
+      "date": "2024-10-24",
+      "time": "03:30",
+      "ts": 1729715400000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "55.3",
+      "forecast": "55.0",
+      "previous": "55.2"
+    },
+    {
+      "date": "2024-10-24",
+      "time": "14:15",
+      "ts": 1729754100000,
+      "curr": "EUR",
+      "event": "French Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "44.5",
+      "forecast": "44.9",
+      "previous": "44.6"
+    },
+    {
+      "date": "2024-10-24",
+      "time": "14:30",
+      "ts": 1729755000000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "42.6",
+      "forecast": "40.7",
+      "previous": "40.6"
+    },
+    {
+      "date": "2024-10-24",
+      "time": "15:30",
+      "ts": 1729758600000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.3",
+      "forecast": "51.5",
+      "previous": "51.5"
+    },
+    {
+      "date": "2024-10-24",
+      "time": "19:30",
+      "ts": 1729773000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "227K",
+      "forecast": "243K",
+      "previous": "242K"
+    },
+    {
+      "date": "2024-10-24",
+      "time": "20:45",
+      "ts": 1729777500000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "47.8",
+      "forecast": "47.5",
+      "previous": "47.3"
+    },
+    {
+      "date": "2024-10-25",
+      "time": "02:45",
+      "ts": 1729799100000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-10-25",
+      "time": "03:30",
+      "ts": 1729801800000,
+      "curr": "CAD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2024-10-25",
+      "time": "19:30",
+      "ts": 1729859400000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.7%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    }
+  ]
+}

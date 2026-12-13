@@ -1,0 +1,164 @@
+{
+  "weekKey": "2023-W39",
+  "weekStart": "2023-09-25",
+  "weekEnd": "2023-10-01",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2023-09-25",
+      "time": "12:35",
+      "ts": 1695620100000,
+      "curr": "JPY",
+      "event": "BOJ Gov Ueda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-09-25",
+      "time": "15:00",
+      "ts": 1695628800000,
+      "curr": "EUR",
+      "event": "German ifo Business Climate",
+      "impact": "High",
+      "actual": "85.7",
+      "forecast": "85.1",
+      "previous": "85.8"
+    },
+    {
+      "date": "2023-09-26",
+      "time": "21:00",
+      "ts": 1695736800000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "103.0",
+      "forecast": "105.5",
+      "previous": "108.7"
+    },
+    {
+      "date": "2023-09-27",
+      "time": "08:30",
+      "ts": 1695778200000,
+      "curr": "AUD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "5.2%",
+      "forecast": "5.2%",
+      "previous": "4.9%"
+    },
+    {
+      "date": "2023-09-28",
+      "time": "03:30",
+      "ts": 1695846600000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "204K",
+      "forecast": "214K",
+      "previous": "202K"
+    },
+    {
+      "date": "2023-09-28",
+      "time": "14:00",
+      "ts": 1695884400000,
+      "curr": "EUR",
+      "event": "Spanish Flash CPI y/y",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.5%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2023-09-28",
+      "time": "19:30",
+      "ts": 1695904200000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "2.2%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2023-09-29",
+      "time": "03:00",
+      "ts": 1695931200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-09-29",
+      "time": "03:29",
+      "ts": 1695932999000,
+      "curr": "EUR",
+      "event": "German Prelim CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2023-09-29",
+      "time": "03:30",
+      "ts": 1695933000000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2023-09-29",
+      "time": "19:30",
+      "ts": 1695990600000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2023-09-29",
+      "time": "21:00",
+      "ts": 1695996000000,
+      "curr": "USD",
+      "event": "Revised UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "68.1",
+      "forecast": "67.7",
+      "previous": "67.7"
+    },
+    {
+      "date": "2023-09-30",
+      "time": "08:30",
+      "ts": 1696037400000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.2",
+      "forecast": "50.2",
+      "previous": "49.7"
+    },
+    {
+      "date": "2023-09-30",
+      "time": "13:01",
+      "ts": 1696053660000,
+      "curr": "JPY",
+      "event": "BOJ Gov Ueda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

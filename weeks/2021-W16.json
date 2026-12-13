@@ -1,0 +1,120 @@
+{
+  "weekKey": "2021-W16",
+  "weekStart": "2021-04-19",
+  "weekEnd": "2021-04-25",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2021-04-21",
+      "time": "02:30",
+      "ts": 1618947000000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-04-21",
+      "time": "05:45",
+      "ts": 1618958700000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.8%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2021-04-21",
+      "time": "08:30",
+      "ts": 1618968600000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "1.0%",
+      "previous": "-0.8%"
+    },
+    {
+      "date": "2021-04-21",
+      "time": "21:00",
+      "ts": 1619013600000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-04-21",
+      "time": "22:00",
+      "ts": 1619017200000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-04-22",
+      "time": "02:30",
+      "ts": 1619033400000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-04-22",
+      "time": "18:45",
+      "ts": 1619091900000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-04-23",
+      "time": "02:30",
+      "ts": 1619119800000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "50.1",
+      "forecast": "51.1",
+      "previous": "51.5"
+    },
+    {
+      "date": "2021-04-23",
+      "time": "14:15",
+      "ts": 1619162100000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "50.4",
+      "forecast": "46.6",
+      "previous": "48.2"
+    },
+    {
+      "date": "2021-04-23",
+      "time": "14:30",
+      "ts": 1619163000000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "66.4",
+      "forecast": "65.8",
+      "previous": "66.6"
+    }
+  ]
+}

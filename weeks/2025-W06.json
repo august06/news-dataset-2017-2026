@@ -1,0 +1,219 @@
+{
+  "weekKey": "2025-W06",
+  "weekStart": "2025-02-03",
+  "weekEnd": "2025-02-09",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 19,
+  "events": [
+    {
+      "date": "2025-02-03",
+      "time": "22:00",
+      "ts": 1738594800000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.9",
+      "forecast": "49.3",
+      "previous": "49.3"
+    },
+    {
+      "date": "2025-02-04",
+      "time": "22:00",
+      "ts": 1738681200000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "7.60M",
+      "forecast": "8.01M",
+      "previous": "8.16M"
+    },
+    {
+      "date": "2025-02-05",
+      "time": "03:30",
+      "ts": 1738701000000,
+      "curr": "NZD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.1%",
+      "forecast": "5.1%",
+      "previous": "4.8%"
+    },
+    {
+      "date": "2025-02-05",
+      "time": "04:45",
+      "ts": 1738705500000,
+      "curr": "NZD",
+      "event": "Employment Change q/q",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.2%",
+      "previous": "-0.6%"
+    },
+    {
+      "date": "2025-02-05",
+      "time": "05:10",
+      "ts": 1738707000000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-05",
+      "time": "20:15",
+      "ts": 1738761300000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "183K",
+      "forecast": "148K",
+      "previous": "176K"
+    },
+    {
+      "date": "2025-02-05",
+      "time": "22:00",
+      "ts": 1738767600000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "52.8",
+      "forecast": "54.2",
+      "previous": "54.1"
+    },
+    {
+      "date": "2025-02-06",
+      "time": "03:30",
+      "ts": 1738787400000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "4.50%",
+      "forecast": "4.50%",
+      "previous": "4.75%"
+    },
+    {
+      "date": "2025-02-06",
+      "time": "03:30",
+      "ts": 1738787400000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-9-0",
+      "forecast": "0-8-1",
+      "previous": "0-3-6"
+    },
+    {
+      "date": "2025-02-06",
+      "time": "03:30",
+      "ts": 1738787400000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-06",
+      "time": "19:00",
+      "ts": 1738843200000,
+      "curr": "GBP",
+      "event": "BOE Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-06",
+      "time": "19:30",
+      "ts": 1738845000000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-06",
+      "time": "20:30",
+      "ts": 1738848600000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "219K",
+      "forecast": "214K",
+      "previous": "208K"
+    },
+    {
+      "date": "2025-02-07",
+      "time": "03:30",
+      "ts": 1738873800000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.6%",
+      "forecast": "6.8%",
+      "previous": "6.7%"
+    },
+    {
+      "date": "2025-02-07",
+      "time": "03:30",
+      "ts": 1738873800000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.0%",
+      "forecast": "4.1%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "2025-02-07",
+      "time": "03:30",
+      "ts": 1738873800000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "143K",
+      "forecast": "169K",
+      "previous": "307K"
+    },
+    {
+      "date": "2025-02-07",
+      "time": "03:30",
+      "ts": 1738873800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2025-02-07",
+      "time": "04:05",
+      "ts": 1738875900000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-02-07",
+      "time": "20:30",
+      "ts": 1738935000000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "76.0K",
+      "forecast": "25.5K",
+      "previous": "90.9K"
+    }
+  ]
+}

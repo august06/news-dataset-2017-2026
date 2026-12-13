@@ -1,0 +1,109 @@
+{
+  "weekKey": "2022-W16",
+  "weekStart": "2022-04-18",
+  "weekEnd": "2022-04-24",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2022-04-18",
+      "time": "09:00",
+      "ts": 1650247200000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "4.8%",
+      "forecast": "4.2%",
+      "previous": "4.0%"
+    },
+    {
+      "date": "2022-04-19",
+      "time": "03:00",
+      "ts": 1650312000000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-04-20",
+      "time": "19:30",
+      "ts": 1650457800000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "0.9%",
+      "previous": "1.0%"
+    },
+    {
+      "date": "2022-04-21",
+      "time": "02:30",
+      "ts": 1650483000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-04-21",
+      "time": "05:45",
+      "ts": 1650494700000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "1.8%",
+      "forecast": "2.0%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2022-04-21",
+      "time": "23:30",
+      "ts": 1650558600000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-04-22",
+      "time": "02:30",
+      "ts": 1650569400000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "57.9",
+      "forecast": "55.4",
+      "previous": "56.1"
+    },
+    {
+      "date": "2022-04-22",
+      "time": "14:30",
+      "ts": 1650612600000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "54.1",
+      "forecast": "54.6",
+      "previous": "56.9"
+    },
+    {
+      "date": "2022-04-22",
+      "time": "21:30",
+      "ts": 1650637800000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

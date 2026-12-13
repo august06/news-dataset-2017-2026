@@ -1,0 +1,175 @@
+{
+  "weekKey": "2017-W51",
+  "weekStart": "2017-12-18",
+  "weekEnd": "2017-12-24",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2017-12-19",
+      "time": "07:00",
+      "ts": 1513641600000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-37.8",
+      "forecast": "",
+      "previous": "-39.3"
+    },
+    {
+      "date": "2017-12-19",
+      "time": "07:30",
+      "ts": 1513643400000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-12-19",
+      "time": "20:30",
+      "ts": 1513690200000,
+      "curr": "USD",
+      "event": "Building Permits",
+      "impact": "High",
+      "actual": "1.30M",
+      "forecast": "1.27M",
+      "previous": "1.32M"
+    },
+    {
+      "date": "2017-12-20",
+      "time": "20:15",
+      "ts": 1513775700000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-12-20",
+      "time": "22:30",
+      "ts": 1513783800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-6.5M",
+      "forecast": "-3.6M",
+      "previous": "-5.1M"
+    },
+    {
+      "date": "2017-12-21",
+      "time": "03:00",
+      "ts": 1513800000000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-12-21",
+      "time": "03:30",
+      "ts": 1513801800000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2017-12-21",
+      "time": "03:30",
+      "ts": 1513801800000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "3.2%",
+      "forecast": "3.3%",
+      "previous": "3.3%"
+    },
+    {
+      "date": "2017-12-21",
+      "time": "04:45",
+      "ts": 1513806300000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.6%",
+      "previous": "1.0%"
+    },
+    {
+      "date": "2017-12-21",
+      "time": "09:46",
+      "ts": 1513824360000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-12-21",
+      "time": "13:30",
+      "ts": 1513837800000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-12-21",
+      "time": "20:30",
+      "ts": 1513863000000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2017-12-22",
+      "time": "03:30",
+      "ts": 1513888200000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.5%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2017-12-22",
+      "time": "16:30",
+      "ts": 1513935000000,
+      "curr": "GBP",
+      "event": "Current Account",
+      "impact": "High",
+      "actual": "-22.8B",
+      "forecast": "-21.5B",
+      "previous": "-25.8B"
+    },
+    {
+      "date": "2017-12-22",
+      "time": "20:30",
+      "ts": 1513949400000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    }
+  ]
+}

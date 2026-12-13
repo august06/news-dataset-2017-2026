@@ -1,0 +1,120 @@
+{
+  "weekKey": "2018-W34",
+  "weekStart": "2018-08-20",
+  "weekEnd": "2018-08-26",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2018-08-21",
+      "time": "05:00",
+      "ts": 1534802400000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-08-21",
+      "time": "08:30",
+      "ts": 1534815000000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-08-22",
+      "time": "05:45",
+      "ts": 1534891500000,
+      "curr": "NZD",
+      "event": "Retail Sales q/q",
+      "impact": "High",
+      "actual": "1.1%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2018-08-22",
+      "time": "19:30",
+      "ts": 1534941000000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.1%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2018-08-22",
+      "time": "21:30",
+      "ts": 1534948200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-5.8M",
+      "forecast": "-1.6M",
+      "previous": "6.8M"
+    },
+    {
+      "date": "2018-08-23",
+      "time": "01:00",
+      "ts": 1534960800000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-08-24",
+      "time": "19:30",
+      "ts": 1535113800000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.5%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2018-08-24",
+      "time": "21:00",
+      "ts": 1535119200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-08-25",
+      "time": "03:15",
+      "ts": 1535141700000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-08-25",
+      "time": "23:25",
+      "ts": 1535214300000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

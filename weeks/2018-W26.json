@@ -1,0 +1,153 @@
+{
+  "weekKey": "2018-W26",
+  "weekStart": "2018-06-25",
+  "weekEnd": "2018-07-01",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2018-06-26",
+      "time": "21:00",
+      "ts": 1530021600000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "126.4",
+      "forecast": "127.6",
+      "previous": "128.8"
+    },
+    {
+      "date": "2018-06-27",
+      "time": "08:00",
+      "ts": 1530061200000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-39.0",
+      "forecast": "",
+      "previous": "-27.2"
+    },
+    {
+      "date": "2018-06-27",
+      "time": "17:00",
+      "ts": 1530093600000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-27",
+      "time": "19:30",
+      "ts": 1530102600000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "0.5%",
+      "previous": "1.9%"
+    },
+    {
+      "date": "2018-06-27",
+      "time": "21:30",
+      "ts": 1530109800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-9.9M",
+      "forecast": "-2.4M",
+      "previous": "-5.9M"
+    },
+    {
+      "date": "2018-06-28",
+      "time": "02:00",
+      "ts": 1530126000000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-28",
+      "time": "02:30",
+      "ts": 1530127800000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-28",
+      "time": "04:00",
+      "ts": 1530133200000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2018-06-28",
+      "time": "19:30",
+      "ts": 1530189000000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "2.0%",
+      "forecast": "2.2%",
+      "previous": "2.2%"
+    },
+    {
+      "date": "2018-06-29",
+      "time": "02:29",
+      "ts": 1530214199000,
+      "curr": "EUR",
+      "event": "EU Economic Summit",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-29",
+      "time": "15:30",
+      "ts": 1530261000000,
+      "curr": "GBP",
+      "event": "Current Account",
+      "impact": "High",
+      "actual": "-17.7B",
+      "forecast": "-18.0B",
+      "previous": "-19.5B"
+    },
+    {
+      "date": "2018-06-29",
+      "time": "19:30",
+      "ts": 1530275400000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.0%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2018-06-29",
+      "time": "21:30",
+      "ts": 1530282600000,
+      "curr": "CAD",
+      "event": "BOC Business Outlook Survey",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

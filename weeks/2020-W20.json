@@ -1,0 +1,219 @@
+{
+  "weekKey": "2020-W20",
+  "weekStart": "2020-05-11",
+  "weekEnd": "2020-05-17",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 19,
+  "events": [
+    {
+      "date": "2020-05-11",
+      "time": "08:00",
+      "ts": 1589158800000,
+      "curr": "NZD",
+      "event": "Prelim ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-45.6",
+      "forecast": "",
+      "previous": "-66.6"
+    },
+    {
+      "date": "2020-05-12",
+      "time": "02:30",
+      "ts": 1589225400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "1.5%"
+    },
+    {
+      "date": "2020-05-12",
+      "time": "02:30",
+      "ts": 1589225400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.8%",
+      "forecast": "-0.7%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2020-05-12",
+      "time": "19:30",
+      "ts": 1589286600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "-0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2020-05-13",
+      "time": "02:30",
+      "ts": 1589311800000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-05-13",
+      "time": "02:30",
+      "ts": 1589311800000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-05-13",
+      "time": "09:00",
+      "ts": 1589335200000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "0.25%",
+      "forecast": "0.25%",
+      "previous": "0.25%"
+    },
+    {
+      "date": "2020-05-13",
+      "time": "10:00",
+      "ts": 1589338800000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-05-13",
+      "time": "13:00",
+      "ts": 1589349600000,
+      "curr": "GBP",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "-2.0%",
+      "forecast": "-2.6%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2020-05-13",
+      "time": "20:00",
+      "ts": 1589374800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-05-14",
+      "time": "02:30",
+      "ts": 1589398200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.2%",
+      "forecast": "8.3%",
+      "previous": "5.2%"
+    },
+    {
+      "date": "2020-05-14",
+      "time": "03:10",
+      "ts": 1589400600000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-05-14",
+      "time": "08:30",
+      "ts": 1589419800000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-594.3K",
+      "forecast": "-575.0K",
+      "previous": "0.7K"
+    },
+    {
+      "date": "2020-05-14",
+      "time": "09:00",
+      "ts": 1589421600000,
+      "curr": "NZD",
+      "event": "Annual Budget Release",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-05-14",
+      "time": "17:30",
+      "ts": 1589452200000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-05-14",
+      "time": "21:30",
+      "ts": 1589466600000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-05-15",
+      "time": "02:30",
+      "ts": 1589484600000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-16.4%",
+      "forecast": "-12.0%",
+      "previous": "-8.3%"
+    },
+    {
+      "date": "2020-05-15",
+      "time": "02:30",
+      "ts": 1589484600000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-17.2%",
+      "forecast": "-8.6%",
+      "previous": "-4.0%"
+    },
+    {
+      "date": "2020-05-15",
+      "time": "15:00",
+      "ts": 1589529600000,
+      "curr": "EUR",
+      "event": "German Prelim GDP q/q",
+      "impact": "High",
+      "actual": "-2.2%",
+      "forecast": "-2.2%",
+      "previous": "-0.1%"
+    }
+  ]
+}

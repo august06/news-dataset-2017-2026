@@ -1,0 +1,87 @@
+{
+  "weekKey": "2022-W03",
+  "weekStart": "2022-01-17",
+  "weekEnd": "2022-01-23",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 7,
+  "events": [
+    {
+      "date": "2022-01-17",
+      "time": "09:00",
+      "ts": 1642384800000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "4.0%",
+      "forecast": "3.3%",
+      "previous": "4.9%"
+    },
+    {
+      "date": "2022-01-18",
+      "time": "09:45",
+      "ts": 1642473900000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-01-19",
+      "time": "03:30",
+      "ts": 1642537800000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "5.4%",
+      "forecast": "5.2%",
+      "previous": "5.1%"
+    },
+    {
+      "date": "2022-01-19",
+      "time": "20:30",
+      "ts": 1642599000000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.1%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2022-01-19",
+      "time": "21:15",
+      "ts": 1642601700000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-01-20",
+      "time": "03:30",
+      "ts": 1642624200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "4.5%",
+      "previous": "4.6%"
+    },
+    {
+      "date": "2022-01-20",
+      "time": "07:30",
+      "ts": 1642638600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "64.8K",
+      "forecast": "60.0K",
+      "previous": "366.1K"
+    }
+  ]
+}

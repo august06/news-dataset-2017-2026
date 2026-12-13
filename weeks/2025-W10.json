@@ -1,0 +1,197 @@
+{
+  "weekKey": "2025-W10",
+  "weekStart": "2025-03-03",
+  "weekEnd": "2025-03-09",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2025-03-03",
+      "time": "22:00",
+      "ts": 1741014000000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.3",
+      "forecast": "50.6",
+      "previous": "50.9"
+    },
+    {
+      "date": "2025-03-05",
+      "time": "07:30",
+      "ts": 1741134600000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.6%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2025-03-05",
+      "time": "09:10",
+      "ts": 1741140600000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-03-05",
+      "time": "14:30",
+      "ts": 1741159800000,
+      "curr": "CHF",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.5%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2025-03-05",
+      "time": "20:15",
+      "ts": 1741180500000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "77K",
+      "forecast": "141K",
+      "previous": "186K"
+    },
+    {
+      "date": "2025-03-05",
+      "time": "22:00",
+      "ts": 1741186800000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "53.5",
+      "forecast": "52.5",
+      "previous": "52.8"
+    },
+    {
+      "date": "2025-03-06",
+      "time": "03:30",
+      "ts": 1741206600000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-03-06",
+      "time": "03:30",
+      "ts": 1741206600000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "221K",
+      "forecast": "234K",
+      "previous": "242K"
+    },
+    {
+      "date": "2025-03-06",
+      "time": "20:15",
+      "ts": 1741266900000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "2.65%",
+      "forecast": "2.65%",
+      "previous": "2.90%"
+    },
+    {
+      "date": "2025-03-06",
+      "time": "20:45",
+      "ts": 1741268700000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-03-07",
+      "time": "03:29",
+      "ts": 1741292999000,
+      "curr": "EUR",
+      "event": "Euro Summit",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-03-07",
+      "time": "03:30",
+      "ts": 1741293000000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.6%",
+      "forecast": "6.7%",
+      "previous": "6.6%"
+    },
+    {
+      "date": "2025-03-07",
+      "time": "03:30",
+      "ts": 1741293000000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2025-03-07",
+      "time": "03:30",
+      "ts": 1741293000000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "151K",
+      "forecast": "159K",
+      "previous": "125K"
+    },
+    {
+      "date": "2025-03-07",
+      "time": "03:30",
+      "ts": 1741293000000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.1%",
+      "forecast": "4.0%",
+      "previous": "4.0%"
+    },
+    {
+      "date": "2025-03-07",
+      "time": "20:30",
+      "ts": 1741354200000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "1.1K",
+      "forecast": "19.7K",
+      "previous": "76.0K"
+    },
+    {
+      "date": "2025-03-08",
+      "time": "00:30",
+      "ts": 1741368600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

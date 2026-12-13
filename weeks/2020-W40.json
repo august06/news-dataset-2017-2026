@@ -1,0 +1,76 @@
+{
+  "weekKey": "2020-W40",
+  "weekStart": "2020-09-28",
+  "weekEnd": "2020-10-04",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 6,
+  "events": [
+    {
+      "date": "2020-09-28",
+      "time": "20:45",
+      "ts": 1601300700000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-09-30",
+      "time": "14:20",
+      "ts": 1601450400000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-10-01",
+      "time": "21:00",
+      "ts": 1601560800000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "55.4",
+      "forecast": "56.0",
+      "previous": "56.0"
+    },
+    {
+      "date": "2020-10-02",
+      "time": "03:30",
+      "ts": 1601584200000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "7.9%",
+      "forecast": "8.2%",
+      "previous": "8.4%"
+    },
+    {
+      "date": "2020-10-02",
+      "time": "03:30",
+      "ts": 1601584200000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "661K",
+      "forecast": "900K",
+      "previous": "1489K"
+    },
+    {
+      "date": "2020-10-02",
+      "time": "19:30",
+      "ts": 1601641800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.5%",
+      "previous": "0.3%"
+    }
+  ]
+}

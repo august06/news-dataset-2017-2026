@@ -1,0 +1,230 @@
+{
+  "weekKey": "2024-W17",
+  "weekStart": "2024-04-22",
+  "weekEnd": "2024-04-28",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2024-04-23",
+      "time": "02:30",
+      "ts": 1713814200000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "53.3",
+      "forecast": "50.6",
+      "previous": "50.1"
+    },
+    {
+      "date": "2024-04-23",
+      "time": "02:30",
+      "ts": 1713814200000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "50.5",
+      "forecast": "48.9",
+      "previous": "48.3"
+    },
+    {
+      "date": "2024-04-23",
+      "time": "02:30",
+      "ts": 1713814200000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "54.9",
+      "forecast": "53.0",
+      "previous": "53.1"
+    },
+    {
+      "date": "2024-04-23",
+      "time": "02:30",
+      "ts": 1713814200000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "50.9",
+      "forecast": "52.0",
+      "previous": "51.7"
+    },
+    {
+      "date": "2024-04-23",
+      "time": "13:15",
+      "ts": 1713852900000,
+      "curr": "EUR",
+      "event": "French Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "44.9",
+      "forecast": "46.9",
+      "previous": "46.2"
+    },
+    {
+      "date": "2024-04-23",
+      "time": "13:30",
+      "ts": 1713853800000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "42.2",
+      "forecast": "42.8",
+      "previous": "41.9"
+    },
+    {
+      "date": "2024-04-23",
+      "time": "14:30",
+      "ts": 1713857400000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "48.7",
+      "forecast": "50.3",
+      "previous": "50.3"
+    },
+    {
+      "date": "2024-04-23",
+      "time": "19:45",
+      "ts": 1713876300000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.9",
+      "forecast": "52.0",
+      "previous": "51.9"
+    },
+    {
+      "date": "2024-04-24",
+      "time": "02:30",
+      "ts": 1713900600000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.8%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2024-04-24",
+      "time": "02:30",
+      "ts": 1713900600000,
+      "curr": "AUD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.4%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2024-04-24",
+      "time": "07:30",
+      "ts": 1713918600000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.8%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2024-04-25",
+      "time": "02:30",
+      "ts": 1713987000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "207K",
+      "forecast": "214K",
+      "previous": "212K"
+    },
+    {
+      "date": "2024-04-25",
+      "time": "18:30",
+      "ts": 1714044600000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "1.6%",
+      "forecast": "2.5%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2024-04-25",
+      "time": "20:00",
+      "ts": 1714050000000,
+      "curr": "USD",
+      "event": "Pending Home Sales m/m",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "0.3%",
+      "previous": "1.6%"
+    },
+    {
+      "date": "2024-04-26",
+      "time": "02:30",
+      "ts": 1714073400000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-04-26",
+      "time": "02:30",
+      "ts": 1714073400000,
+      "curr": "JPY",
+      "event": "BOJ Policy Rate",
+      "impact": "High",
+      "actual": "<0.10%",
+      "forecast": "<0.10%",
+      "previous": "<0.10%"
+    },
+    {
+      "date": "2024-04-26",
+      "time": "09:22",
+      "ts": 1714098120000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-04-26",
+      "time": "12:30",
+      "ts": 1714109400000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-04-26",
+      "time": "18:30",
+      "ts": 1714131000000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-04-26",
+      "time": "20:00",
+      "ts": 1714136400000,
+      "curr": "USD",
+      "event": "Revised UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "77.2",
+      "forecast": "77.9",
+      "previous": "77.9"
+    }
+  ]
+}

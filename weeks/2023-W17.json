@@ -1,0 +1,164 @@
+{
+  "weekKey": "2023-W17",
+  "weekStart": "2023-04-24",
+  "weekEnd": "2023-04-30",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2023-04-25",
+      "time": "20:00",
+      "ts": 1682427600000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "101.3",
+      "forecast": "104.1",
+      "previous": "104.0"
+    },
+    {
+      "date": "2023-04-26",
+      "time": "02:30",
+      "ts": 1682451000000,
+      "curr": "AUD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "6.3%",
+      "forecast": "6.5%",
+      "previous": "6.8%"
+    },
+    {
+      "date": "2023-04-26",
+      "time": "02:30",
+      "ts": 1682451000000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "1.2%",
+      "forecast": "1.4%",
+      "previous": "1.7%"
+    },
+    {
+      "date": "2023-04-26",
+      "time": "07:30",
+      "ts": 1682469000000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "1.3%",
+      "previous": "1.9%"
+    },
+    {
+      "date": "2023-04-27",
+      "time": "02:30",
+      "ts": 1682537400000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "230K",
+      "forecast": "247K",
+      "previous": "246K"
+    },
+    {
+      "date": "2023-04-27",
+      "time": "18:30",
+      "ts": 1682595000000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "1.1%",
+      "forecast": "2.0%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2023-04-28",
+      "time": "02:30",
+      "ts": 1682623800000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-28",
+      "time": "02:30",
+      "ts": 1682623800000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-28",
+      "time": "02:30",
+      "ts": 1682623800000,
+      "curr": "USD",
+      "event": "Employment Cost Index q/q",
+      "impact": "High",
+      "actual": "1.2%",
+      "forecast": "1.1%",
+      "previous": "1.0%"
+    },
+    {
+      "date": "2023-04-28",
+      "time": "02:30",
+      "ts": 1682623800000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2023-04-28",
+      "time": "05:30",
+      "ts": 1682634600000,
+      "curr": "JPY",
+      "event": "Tokyo Core CPI y/y",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.2%",
+      "previous": "3.2%"
+    },
+    {
+      "date": "2023-04-28",
+      "time": "10:00",
+      "ts": 1682650800000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-04-28",
+      "time": "18:30",
+      "ts": 1682681400000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2023-04-29",
+      "time": "02:29",
+      "ts": 1682710199000,
+      "curr": "EUR",
+      "event": "German Prelim CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.6%",
+      "previous": "0.8%"
+    }
+  ]
+}

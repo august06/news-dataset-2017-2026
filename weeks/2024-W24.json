@@ -1,0 +1,241 @@
+{
+  "weekKey": "2024-W24",
+  "weekStart": "2024-06-10",
+  "weekEnd": "2024-06-16",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 21,
+  "events": [
+    {
+      "date": "2024-06-10",
+      "time": "02:29",
+      "ts": 1717961399000,
+      "curr": "EUR",
+      "event": "European Parliamentary Elections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-06-11",
+      "time": "12:00",
+      "ts": 1718082000000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "50.4K",
+      "forecast": "10.2K",
+      "previous": "8.4K"
+    },
+    {
+      "date": "2024-06-12",
+      "time": "02:30",
+      "ts": 1718134200000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.0%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2024-06-12",
+      "time": "02:30",
+      "ts": 1718134200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "3.4%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2024-06-12",
+      "time": "02:30",
+      "ts": 1718134200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-06-12",
+      "time": "02:30",
+      "ts": 1718134200000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-06-12",
+      "time": "02:30",
+      "ts": 1718134200000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-06-12",
+      "time": "18:30",
+      "ts": 1718191800000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-06-13",
+      "time": "00:00",
+      "ts": 1718211600000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "5.50%",
+      "forecast": "5.50%",
+      "previous": "5.50%"
+    },
+    {
+      "date": "2024-06-13",
+      "time": "00:30",
+      "ts": 1718213400000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-06-13",
+      "time": "01:15",
+      "ts": 1718216100000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-06-13",
+      "time": "02:30",
+      "ts": 1718220600000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.0%",
+      "forecast": "4.0%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "2024-06-13",
+      "time": "02:30",
+      "ts": 1718220600000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "242K",
+      "forecast": "225K",
+      "previous": "229K"
+    },
+    {
+      "date": "2024-06-13",
+      "time": "02:30",
+      "ts": 1718220600000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "0.1%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2024-06-13",
+      "time": "07:30",
+      "ts": 1718238600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "39.7K",
+      "forecast": "30.5K",
+      "previous": "37.4K"
+    },
+    {
+      "date": "2024-06-13",
+      "time": "18:30",
+      "ts": 1718278200000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.3%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2024-06-13",
+      "time": "23:00",
+      "ts": 1718294400000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-06-14",
+      "time": "02:30",
+      "ts": 1718307000000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-06-14",
+      "time": "09:23",
+      "ts": 1718331780000,
+      "curr": "JPY",
+      "event": "BOJ Policy Rate",
+      "impact": "High",
+      "actual": "<0.10%",
+      "forecast": "<0.10%",
+      "previous": "<0.10%"
+    },
+    {
+      "date": "2024-06-14",
+      "time": "12:30",
+      "ts": 1718343000000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-06-14",
+      "time": "20:00",
+      "ts": 1718370000000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "65.6",
+      "forecast": "72.1",
+      "previous": "69.1"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "weekKey": "2021-W04",
+  "weekStart": "2021-01-25",
+  "weekEnd": "2021-01-31",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 5,
+  "events": [
+    {
+      "date": "2021-01-27",
+      "time": "03:30",
+      "ts": 1611693000000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2021-01-27",
+      "time": "07:30",
+      "ts": 1611707400000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.7%",
+      "previous": "1.6%"
+    },
+    {
+      "date": "2021-01-28",
+      "time": "02:00",
+      "ts": 1611774000000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-28",
+      "time": "02:30",
+      "ts": 1611775800000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-01-28",
+      "time": "03:30",
+      "ts": 1611779400000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "4.0%",
+      "forecast": "4.2%",
+      "previous": "33.4%"
+    }
+  ]
+}

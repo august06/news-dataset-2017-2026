@@ -1,0 +1,164 @@
+{
+  "weekKey": "2018-W23",
+  "weekStart": "2018-06-04",
+  "weekEnd": "2018-06-10",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2018-06-04",
+      "time": "02:30",
+      "ts": 1528054200000,
+      "curr": "GBP",
+      "event": "Construction PMI",
+      "impact": "High",
+      "actual": "52.5",
+      "forecast": "52.0",
+      "previous": "52.5"
+    },
+    {
+      "date": "2018-06-04",
+      "time": "08:30",
+      "ts": 1528075800000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2018-06-05",
+      "time": "11:30",
+      "ts": 1528173000000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-05",
+      "time": "15:30",
+      "ts": 1528187400000,
+      "curr": "GBP",
+      "event": "Final Services PMI",
+      "impact": "High",
+      "actual": "54.0",
+      "forecast": "52.9",
+      "previous": "52.8"
+    },
+    {
+      "date": "2018-06-05",
+      "time": "21:00",
+      "ts": 1528207200000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "58.6",
+      "forecast": "57.9",
+      "previous": "56.8"
+    },
+    {
+      "date": "2018-06-06",
+      "time": "08:30",
+      "ts": 1528248600000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.9%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2018-06-06",
+      "time": "19:30",
+      "ts": 1528288200000,
+      "curr": "CAD",
+      "event": "Trade Balance",
+      "impact": "High",
+      "actual": "-1.9B",
+      "forecast": "-3.4B",
+      "previous": "-3.9B"
+    },
+    {
+      "date": "2018-06-06",
+      "time": "21:30",
+      "ts": 1528295400000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "2.1M",
+      "forecast": "-2.0M",
+      "previous": "-3.6M"
+    },
+    {
+      "date": "2018-06-07",
+      "time": "08:30",
+      "ts": 1528335000000,
+      "curr": "AUD",
+      "event": "Goods Trade Balance",
+      "impact": "High",
+      "actual": "0.98B",
+      "forecast": "0.98B",
+      "previous": "1.73B"
+    },
+    {
+      "date": "2018-06-07",
+      "time": "22:15",
+      "ts": 1528384500000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-08",
+      "time": "02:30",
+      "ts": 1528399800000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.8%",
+      "forecast": "5.8%",
+      "previous": "5.8%"
+    },
+    {
+      "date": "2018-06-08",
+      "time": "19:30",
+      "ts": 1528461000000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-7.5K",
+      "forecast": "19.1K",
+      "previous": "-1.1K"
+    },
+    {
+      "date": "2018-06-09",
+      "time": "02:29",
+      "ts": 1528486199000,
+      "curr": "ALL",
+      "event": "G7 Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-06-10",
+      "time": "02:29",
+      "ts": 1528572599000,
+      "curr": "ALL",
+      "event": "G7 Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

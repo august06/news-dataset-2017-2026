@@ -1,0 +1,208 @@
+{
+  "weekKey": "2021-W31",
+  "weekStart": "2021-08-02",
+  "weekEnd": "2021-08-08",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2021-08-02",
+      "time": "21:00",
+      "ts": 1627912800000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "59.5",
+      "forecast": "60.8",
+      "previous": "60.6"
+    },
+    {
+      "date": "2021-08-03",
+      "time": "11:30",
+      "ts": 1627965000000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-08-04",
+      "time": "02:30",
+      "ts": 1628019000000,
+      "curr": "NZD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.0%",
+      "forecast": "4.4%",
+      "previous": "4.6%"
+    },
+    {
+      "date": "2021-08-04",
+      "time": "05:45",
+      "ts": 1628030700000,
+      "curr": "NZD",
+      "event": "Employment Change q/q",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.7%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2021-08-04",
+      "time": "19:15",
+      "ts": 1628079300000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "330K",
+      "forecast": "695K",
+      "previous": "680K"
+    },
+    {
+      "date": "2021-08-04",
+      "time": "21:00",
+      "ts": 1628085600000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "64.1",
+      "forecast": "60.5",
+      "previous": "60.1"
+    },
+    {
+      "date": "2021-08-05",
+      "time": "02:30",
+      "ts": 1628105400000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-08-05",
+      "time": "02:30",
+      "ts": 1628105400000,
+      "curr": "GBP",
+      "event": "MPC Asset Purchase Facility Votes",
+      "impact": "High",
+      "actual": "0-1-7",
+      "forecast": "0-1-7",
+      "previous": "0-1-8"
+    },
+    {
+      "date": "2021-08-05",
+      "time": "02:30",
+      "ts": 1628105400000,
+      "curr": "GBP",
+      "event": "BOE Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-08-05",
+      "time": "18:00",
+      "ts": 1628161200000,
+      "curr": "GBP",
+      "event": "Asset Purchase Facility",
+      "impact": "High",
+      "actual": "875B",
+      "forecast": "875B",
+      "previous": "875B"
+    },
+    {
+      "date": "2021-08-05",
+      "time": "19:00",
+      "ts": 1628164800000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-08-06",
+      "time": "02:30",
+      "ts": 1628191800000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "7.5%",
+      "forecast": "7.4%",
+      "previous": "7.8%"
+    },
+    {
+      "date": "2021-08-06",
+      "time": "02:30",
+      "ts": 1628191800000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "943K",
+      "forecast": "870K",
+      "previous": "938K"
+    },
+    {
+      "date": "2021-08-06",
+      "time": "02:30",
+      "ts": 1628191800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2021-08-06",
+      "time": "02:30",
+      "ts": 1628191800000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.4%",
+      "forecast": "5.7%",
+      "previous": "5.9%"
+    },
+    {
+      "date": "2021-08-06",
+      "time": "06:30",
+      "ts": 1628206200000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-08-06",
+      "time": "18:15",
+      "ts": 1628248500000,
+      "curr": "GBP",
+      "event": "MPC Member Broadbent Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-08-06",
+      "time": "19:30",
+      "ts": 1628253000000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "94.0K",
+      "forecast": "148.5K",
+      "previous": "230.7K"
+    }
+  ]
+}

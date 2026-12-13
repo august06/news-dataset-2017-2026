@@ -1,0 +1,164 @@
+{
+  "weekKey": "2024-W11",
+  "weekStart": "2024-03-11",
+  "weekEnd": "2024-03-17",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2024-03-12",
+      "time": "03:30",
+      "ts": 1710189000000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "16.8K",
+      "forecast": "20.3K",
+      "previous": "3.1K"
+    },
+    {
+      "date": "2024-03-12",
+      "time": "03:30",
+      "ts": 1710189000000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-03-12",
+      "time": "03:30",
+      "ts": 1710189000000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.2%",
+      "forecast": "3.1%",
+      "previous": "3.1%"
+    },
+    {
+      "date": "2024-03-12",
+      "time": "19:30",
+      "ts": 1710246600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2024-03-13",
+      "time": "00:01",
+      "ts": 1710262860000,
+      "curr": "USD",
+      "event": "10-y Bond Auction",
+      "impact": "High",
+      "actual": "4.17|2.5",
+      "forecast": "",
+      "previous": "4.09|2.6"
+    },
+    {
+      "date": "2024-03-13",
+      "time": "03:30",
+      "ts": 1710275400000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2024-03-14",
+      "time": "00:01",
+      "ts": 1710349260000,
+      "curr": "USD",
+      "event": "30-y Bond Auction",
+      "impact": "High",
+      "actual": "4.33|2.5",
+      "forecast": "",
+      "previous": "4.36|2.4"
+    },
+    {
+      "date": "2024-03-14",
+      "time": "03:30",
+      "ts": 1710361800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "209K",
+      "forecast": "218K",
+      "previous": "210K"
+    },
+    {
+      "date": "2024-03-14",
+      "time": "03:30",
+      "ts": 1710361800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-03-14",
+      "time": "03:30",
+      "ts": 1710361800000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.5%",
+      "previous": "-0.8%"
+    },
+    {
+      "date": "2024-03-14",
+      "time": "03:30",
+      "ts": 1710361800000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2024-03-14",
+      "time": "03:30",
+      "ts": 1710361800000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.8%",
+      "previous": "-1.1%"
+    },
+    {
+      "date": "2024-03-15",
+      "time": "03:30",
+      "ts": 1710448200000,
+      "curr": "USD",
+      "event": "Empire State Manufacturing Index",
+      "impact": "High",
+      "actual": "-20.9",
+      "forecast": "-7.0",
+      "previous": "-2.4"
+    },
+    {
+      "date": "2024-03-15",
+      "time": "21:00",
+      "ts": 1710511200000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "76.5",
+      "forecast": "77.1",
+      "previous": "76.9"
+    }
+  ]
+}

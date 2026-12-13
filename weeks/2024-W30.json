@@ -1,0 +1,175 @@
+{
+  "weekKey": "2024-W30",
+  "weekStart": "2024-07-22",
+  "weekEnd": "2024-07-28",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2024-07-24",
+      "time": "02:30",
+      "ts": 1721763000000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-07-24",
+      "time": "02:30",
+      "ts": 1721763000000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "4.50%",
+      "forecast": "4.50%",
+      "previous": "4.75%"
+    },
+    {
+      "date": "2024-07-24",
+      "time": "02:30",
+      "ts": 1721763000000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "50.7",
+      "forecast": "49.7",
+      "previous": "49.6"
+    },
+    {
+      "date": "2024-07-24",
+      "time": "02:30",
+      "ts": 1721763000000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "52.0",
+      "forecast": "53.2",
+      "previous": "53.1"
+    },
+    {
+      "date": "2024-07-24",
+      "time": "02:30",
+      "ts": 1721763000000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "52.4",
+      "forecast": "52.5",
+      "previous": "52.1"
+    },
+    {
+      "date": "2024-07-24",
+      "time": "02:30",
+      "ts": 1721763000000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.5",
+      "forecast": "51.7",
+      "previous": "51.6"
+    },
+    {
+      "date": "2024-07-24",
+      "time": "02:30",
+      "ts": 1721763000000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "56.0",
+      "forecast": "54.7",
+      "previous": "55.3"
+    },
+    {
+      "date": "2024-07-24",
+      "time": "13:15",
+      "ts": 1721801700000,
+      "curr": "EUR",
+      "event": "French Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "44.1",
+      "forecast": "45.8",
+      "previous": "45.4"
+    },
+    {
+      "date": "2024-07-24",
+      "time": "13:30",
+      "ts": 1721802600000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "42.6",
+      "forecast": "44.1",
+      "previous": "43.5"
+    },
+    {
+      "date": "2024-07-24",
+      "time": "14:30",
+      "ts": 1721806200000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "51.8",
+      "forecast": "51.1",
+      "previous": "50.9"
+    },
+    {
+      "date": "2024-07-24",
+      "time": "19:45",
+      "ts": 1721825100000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-07-24",
+      "time": "20:30",
+      "ts": 1721827800000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-07-25",
+      "time": "02:30",
+      "ts": 1721849400000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "235K",
+      "forecast": "237K",
+      "previous": "245K"
+    },
+    {
+      "date": "2024-07-25",
+      "time": "18:30",
+      "ts": 1721907000000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "2.8%",
+      "forecast": "2.0%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2024-07-26",
+      "time": "18:30",
+      "ts": 1721993400000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    }
+  ]
+}

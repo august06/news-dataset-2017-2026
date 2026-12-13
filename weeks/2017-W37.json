@@ -1,0 +1,208 @@
+{
+  "weekKey": "2017-W37",
+  "weekStart": "2017-09-11",
+  "weekEnd": "2017-09-17",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2017-09-12",
+      "time": "15:30",
+      "ts": 1505205000000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.9%",
+      "forecast": "2.8%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2017-09-13",
+      "time": "15:30",
+      "ts": 1505291400000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "2.3%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2017-09-13",
+      "time": "19:30",
+      "ts": 1505305800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2017-09-13",
+      "time": "21:30",
+      "ts": 1505313000000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "5.9M",
+      "forecast": "4.1M",
+      "previous": "4.6M"
+    },
+    {
+      "date": "2017-09-14",
+      "time": "02:30",
+      "ts": 1505331000000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.6%",
+      "forecast": "5.6%",
+      "previous": "5.6%"
+    },
+    {
+      "date": "2017-09-14",
+      "time": "02:30",
+      "ts": 1505331000000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-09-14",
+      "time": "02:30",
+      "ts": 1505331000000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "0.25%",
+      "forecast": "0.25%",
+      "previous": "0.25%"
+    },
+    {
+      "date": "2017-09-14",
+      "time": "02:30",
+      "ts": 1505331000000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "2-0-7",
+      "forecast": "2-0-7",
+      "previous": "2-0-6"
+    },
+    {
+      "date": "2017-09-14",
+      "time": "02:30",
+      "ts": 1505331000000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.9%",
+      "forecast": "1.8%",
+      "previous": "1.7%"
+    },
+    {
+      "date": "2017-09-14",
+      "time": "02:30",
+      "ts": 1505331000000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2017-09-14",
+      "time": "02:30",
+      "ts": 1505331000000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2017-09-14",
+      "time": "02:30",
+      "ts": 1505331000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "284K",
+      "forecast": "303K",
+      "previous": "298K"
+    },
+    {
+      "date": "2017-09-14",
+      "time": "08:30",
+      "ts": 1505352600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "54.2K",
+      "forecast": "17.5K",
+      "previous": "29.3K"
+    },
+    {
+      "date": "2017-09-14",
+      "time": "09:00",
+      "ts": 1505354400000,
+      "curr": "CNY",
+      "event": "Industrial Production y/y",
+      "impact": "High",
+      "actual": "6.0%",
+      "forecast": "6.6%",
+      "previous": "6.4%"
+    },
+    {
+      "date": "2017-09-14",
+      "time": "14:30",
+      "ts": 1505374200000,
+      "curr": "CHF",
+      "event": "Libor Rate",
+      "impact": "High",
+      "actual": "-0.75%",
+      "forecast": "-0.75%",
+      "previous": "-0.75%"
+    },
+    {
+      "date": "2017-09-14",
+      "time": "18:00",
+      "ts": 1505386800000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-09-15",
+      "time": "02:30",
+      "ts": 1505417400000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "0.1%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2017-09-15",
+      "time": "19:30",
+      "ts": 1505478600000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.5%",
+      "previous": "0.4%"
+    }
+  ]
+}

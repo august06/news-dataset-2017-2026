@@ -1,0 +1,120 @@
+{
+  "weekKey": "2019-W30",
+  "weekStart": "2019-07-22",
+  "weekEnd": "2019-07-28",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2019-07-24",
+      "time": "02:30",
+      "ts": 1563910200000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "55.4",
+      "forecast": "55.3",
+      "previous": "55.8"
+    },
+    {
+      "date": "2019-07-24",
+      "time": "14:15",
+      "ts": 1563952500000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "52.2",
+      "forecast": "52.7",
+      "previous": "52.9"
+    },
+    {
+      "date": "2019-07-24",
+      "time": "14:30",
+      "ts": 1563953400000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "43.1",
+      "forecast": "45.1",
+      "previous": "45.0"
+    },
+    {
+      "date": "2019-07-25",
+      "time": "02:30",
+      "ts": 1563996600000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-25",
+      "time": "02:30",
+      "ts": 1563996600000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "1.2%",
+      "forecast": "0.2%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-07-25",
+      "time": "10:05",
+      "ts": 1564023900000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-25",
+      "time": "17:30",
+      "ts": 1564050600000,
+      "curr": "GBP",
+      "event": "Prime Minister Johnson Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-25",
+      "time": "18:45",
+      "ts": 1564055100000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2019-07-25",
+      "time": "19:30",
+      "ts": 1564057800000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-26",
+      "time": "19:30",
+      "ts": 1564144200000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "1.8%",
+      "previous": "3.1%"
+    }
+  ]
+}

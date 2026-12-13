@@ -1,0 +1,219 @@
+{
+  "weekKey": "2024-W29",
+  "weekStart": "2024-07-15",
+  "weekEnd": "2024-07-21",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 19,
+  "events": [
+    {
+      "date": "2024-07-15",
+      "time": "02:30",
+      "ts": 1720985400000,
+      "curr": "USD",
+      "event": "Empire State Manufacturing Index",
+      "impact": "High",
+      "actual": "-6.6",
+      "forecast": "-5.5",
+      "previous": "-6.0"
+    },
+    {
+      "date": "2024-07-15",
+      "time": "22:30",
+      "ts": 1721057400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-07-16",
+      "time": "02:30",
+      "ts": 1721071800000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "2.9%",
+      "forecast": "2.8%",
+      "previous": "2.9%"
+    },
+    {
+      "date": "2024-07-16",
+      "time": "02:30",
+      "ts": 1721071800000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "2.7%",
+      "previous": "2.7%"
+    },
+    {
+      "date": "2024-07-16",
+      "time": "02:30",
+      "ts": 1721071800000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "-0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-07-16",
+      "time": "02:30",
+      "ts": 1721071800000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2024-07-16",
+      "time": "18:30",
+      "ts": 1721129400000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2024-07-17",
+      "time": "04:45",
+      "ts": 1721166300000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2024-07-17",
+      "time": "12:00",
+      "ts": 1721192400000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.0%",
+      "forecast": "1.9%",
+      "previous": "2.0%"
+    },
+    {
+      "date": "2024-07-18",
+      "time": "02:30",
+      "ts": 1721244600000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.1%",
+      "forecast": "4.1%",
+      "previous": "4.0%"
+    },
+    {
+      "date": "2024-07-18",
+      "time": "02:30",
+      "ts": 1721244600000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-07-18",
+      "time": "02:30",
+      "ts": 1721244600000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "32.3K",
+      "forecast": "23.4K",
+      "previous": "51.9K"
+    },
+    {
+      "date": "2024-07-18",
+      "time": "07:30",
+      "ts": 1721262600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "50.2K",
+      "forecast": "19.9K",
+      "previous": "39.5K"
+    },
+    {
+      "date": "2024-07-18",
+      "time": "18:15",
+      "ts": 1721301300000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "4.25%",
+      "forecast": "4.25%",
+      "previous": "4.25%"
+    },
+    {
+      "date": "2024-07-18",
+      "time": "18:30",
+      "ts": 1721302200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "243K",
+      "forecast": "229K",
+      "previous": "223K"
+    },
+    {
+      "date": "2024-07-18",
+      "time": "18:45",
+      "ts": 1721303100000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-07-19",
+      "time": "02:30",
+      "ts": 1721331000000,
+      "curr": "CAD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.8%",
+      "forecast": "-0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2024-07-19",
+      "time": "02:30",
+      "ts": 1721331000000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-1.2%",
+      "forecast": "-0.6%",
+      "previous": "2.9%"
+    },
+    {
+      "date": "2024-07-19",
+      "time": "18:30",
+      "ts": 1721388600000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-1.3%",
+      "forecast": "-0.5%",
+      "previous": "1.7%"
+    }
+  ]
+}

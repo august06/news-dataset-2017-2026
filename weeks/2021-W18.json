@@ -1,0 +1,175 @@
+{
+  "weekKey": "2021-W18",
+  "weekStart": "2021-05-03",
+  "weekEnd": "2021-05-09",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2021-05-04",
+      "time": "01:20",
+      "ts": 1620066000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-05-04",
+      "time": "11:30",
+      "ts": 1620102600000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-05-05",
+      "time": "02:30",
+      "ts": 1620156600000,
+      "curr": "NZD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.7%",
+      "forecast": "4.9%",
+      "previous": "4.9%"
+    },
+    {
+      "date": "2021-05-05",
+      "time": "05:45",
+      "ts": 1620168300000,
+      "curr": "NZD",
+      "event": "Employment Change q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.3%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2021-05-06",
+      "time": "02:30",
+      "ts": 1620243000000,
+      "curr": "GBP",
+      "event": "BOE Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-05-06",
+      "time": "02:30",
+      "ts": 1620243000000,
+      "curr": "GBP",
+      "event": "MPC Asset Purchase Facility Votes",
+      "impact": "High",
+      "actual": "0-1-8",
+      "forecast": "0-0-9",
+      "previous": "0-0-9"
+    },
+    {
+      "date": "2021-05-06",
+      "time": "02:30",
+      "ts": 1620243000000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-05-06",
+      "time": "18:00",
+      "ts": 1620298800000,
+      "curr": "GBP",
+      "event": "Asset Purchase Facility",
+      "impact": "High",
+      "actual": "875B",
+      "forecast": "875B",
+      "previous": "875B"
+    },
+    {
+      "date": "2021-05-06",
+      "time": "19:00",
+      "ts": 1620302400000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-05-07",
+      "time": "02:30",
+      "ts": 1620329400000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "8.1%",
+      "forecast": "7.8%",
+      "previous": "7.5%"
+    },
+    {
+      "date": "2021-05-07",
+      "time": "02:30",
+      "ts": 1620329400000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.1%",
+      "forecast": "5.8%",
+      "previous": "6.0%"
+    },
+    {
+      "date": "2021-05-07",
+      "time": "02:30",
+      "ts": 1620329400000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.0%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2021-05-07",
+      "time": "02:30",
+      "ts": 1620329400000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "266K",
+      "forecast": "990K",
+      "previous": "770K"
+    },
+    {
+      "date": "2021-05-07",
+      "time": "19:30",
+      "ts": 1620390600000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-207.1K",
+      "forecast": "-160.5K",
+      "previous": "303.1K"
+    },
+    {
+      "date": "2021-05-07",
+      "time": "23:30",
+      "ts": 1620405000000,
+      "curr": "USD",
+      "event": "Treasury Sec Yellen Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

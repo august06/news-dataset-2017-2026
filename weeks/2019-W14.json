@@ -1,0 +1,175 @@
+{
+  "weekKey": "2019-W14",
+  "weekStart": "2019-04-01",
+  "weekEnd": "2019-04-07",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2019-04-01",
+      "time": "02:30",
+      "ts": 1554060600000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "0.3%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2019-04-01",
+      "time": "08:45",
+      "ts": 1554083100000,
+      "curr": "CNY",
+      "event": "Caixin Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.8",
+      "forecast": "50.1",
+      "previous": "49.9"
+    },
+    {
+      "date": "2019-04-01",
+      "time": "19:30",
+      "ts": 1554121800000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "0.4%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2019-04-01",
+      "time": "21:00",
+      "ts": 1554127200000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "55.3",
+      "forecast": "54.4",
+      "previous": "54.2"
+    },
+    {
+      "date": "2019-04-02",
+      "time": "01:55",
+      "ts": 1554144900000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-02",
+      "time": "07:30",
+      "ts": 1554165000000,
+      "curr": "AUD",
+      "event": "Building Approvals m/m",
+      "impact": "High",
+      "actual": "19.1%",
+      "forecast": "-1.7%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2019-04-02",
+      "time": "10:30",
+      "ts": 1554175800000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-02",
+      "time": "15:30",
+      "ts": 1554193800000,
+      "curr": "AUD",
+      "event": "Annual Budget Release",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-04-02",
+      "time": "19:30",
+      "ts": 1554208200000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2019-04-03",
+      "time": "07:30",
+      "ts": 1554251400000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-04-05",
+      "time": "02:30",
+      "ts": 1554406200000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.8%",
+      "forecast": "5.8%",
+      "previous": "5.8%"
+    },
+    {
+      "date": "2019-04-05",
+      "time": "02:30",
+      "ts": 1554406200000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.8%",
+      "forecast": "3.8%",
+      "previous": "3.8%"
+    },
+    {
+      "date": "2019-04-05",
+      "time": "02:30",
+      "ts": 1554406200000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "196K",
+      "forecast": "172K",
+      "previous": "33K"
+    },
+    {
+      "date": "2019-04-05",
+      "time": "02:30",
+      "ts": 1554406200000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-04-05",
+      "time": "19:30",
+      "ts": 1554467400000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-7.2K",
+      "forecast": "3.0K",
+      "previous": "55.9K"
+    }
+  ]
+}

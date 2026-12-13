@@ -1,0 +1,164 @@
+{
+  "weekKey": "2018-W21",
+  "weekStart": "2018-05-21",
+  "weekEnd": "2018-05-27",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2018-05-21",
+      "time": "05:45",
+      "ts": 1526856300000,
+      "curr": "NZD",
+      "event": "Retail Sales q/q",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "1.0%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2018-05-22",
+      "time": "16:00",
+      "ts": 1526979600000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-23",
+      "time": "15:00",
+      "ts": 1527062400000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-23",
+      "time": "15:30",
+      "ts": 1527064200000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.5%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "2018-05-23",
+      "time": "21:30",
+      "ts": 1527085800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "5.8M",
+      "forecast": "-2.5M",
+      "previous": "-1.4M"
+    },
+    {
+      "date": "2018-05-24",
+      "time": "01:00",
+      "ts": 1527098400000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-24",
+      "time": "02:30",
+      "ts": 1527103800000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-24",
+      "time": "15:30",
+      "ts": 1527150600000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.6%",
+      "forecast": "0.8%",
+      "previous": "-1.1%"
+    },
+    {
+      "date": "2018-05-24",
+      "time": "18:30",
+      "ts": 1527161400000,
+      "curr": "EUR",
+      "event": "ECB Monetary Policy Meeting Accounts",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-25",
+      "time": "02:10",
+      "ts": 1527189000000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-25",
+      "time": "02:30",
+      "ts": 1527190200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-05-25",
+      "time": "15:30",
+      "ts": 1527237000000,
+      "curr": "GBP",
+      "event": "Second Estimate GDP q/q",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-05-25",
+      "time": "19:30",
+      "ts": 1527251400000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.5%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-05-25",
+      "time": "20:20",
+      "ts": 1527254400000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

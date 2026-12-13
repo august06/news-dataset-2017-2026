@@ -1,0 +1,153 @@
+{
+  "weekKey": "2020-W03",
+  "weekStart": "2020-01-13",
+  "weekEnd": "2020-01-19",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2020-01-13",
+      "time": "22:30",
+      "ts": 1578929400000,
+      "curr": "CAD",
+      "event": "BOC Business Outlook Survey",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-01-14",
+      "time": "03:30",
+      "ts": 1578947400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2020-01-14",
+      "time": "03:30",
+      "ts": 1578947400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "2.3%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2020-01-14",
+      "time": "04:00",
+      "ts": 1578949200000,
+      "curr": "NZD",
+      "event": "NZIER Business Confidence",
+      "impact": "High",
+      "actual": "-21",
+      "forecast": "",
+      "previous": "-40"
+    },
+    {
+      "date": "2020-01-14",
+      "time": "20:30",
+      "ts": 1579008600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2020-01-15",
+      "time": "15:40",
+      "ts": 1579077600000,
+      "curr": "GBP",
+      "event": "MPC Member Saunders Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-01-15",
+      "time": "16:30",
+      "ts": 1579080600000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.3%",
+      "forecast": "1.5%",
+      "previous": "1.5%"
+    },
+    {
+      "date": "2020-01-16",
+      "time": "03:30",
+      "ts": 1579120200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2020-01-16",
+      "time": "03:30",
+      "ts": 1579120200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.5%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2020-01-16",
+      "time": "19:30",
+      "ts": 1579177800000,
+      "curr": "EUR",
+      "event": "ECB Monetary Policy Meeting Accounts",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-01-17",
+      "time": "01:00",
+      "ts": 1579197600000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-01-17",
+      "time": "09:00",
+      "ts": 1579226400000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "6.0%",
+      "forecast": "6.0%",
+      "previous": "6.0%"
+    },
+    {
+      "date": "2020-01-17",
+      "time": "16:30",
+      "ts": 1579253400000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.6%",
+      "forecast": "0.5%",
+      "previous": "-0.8%"
+    }
+  ]
+}

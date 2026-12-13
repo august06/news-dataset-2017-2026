@@ -1,0 +1,164 @@
+{
+  "weekKey": "2019-W22",
+  "weekStart": "2019-05-27",
+  "weekEnd": "2019-06-02",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2019-05-27",
+      "time": "02:29",
+      "ts": 1558898999000,
+      "curr": "EUR",
+      "event": "European Parliamentary Elections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-05-29",
+      "time": "02:30",
+      "ts": 1559071800000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2019-05-29",
+      "time": "04:00",
+      "ts": 1559077200000,
+      "curr": "NZD",
+      "event": "RBNZ Financial Stability Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-05-29",
+      "time": "06:00",
+      "ts": 1559084400000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-05-29",
+      "time": "08:00",
+      "ts": 1559091600000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-32.0",
+      "forecast": "",
+      "previous": "-37.5"
+    },
+    {
+      "date": "2019-05-29",
+      "time": "08:10",
+      "ts": 1559092200000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-05-29",
+      "time": "21:00",
+      "ts": 1559138400000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-05-30",
+      "time": "02:30",
+      "ts": 1559158200000,
+      "curr": "AUD",
+      "event": "Private Capital Expenditure q/q",
+      "impact": "High",
+      "actual": "-1.7%",
+      "forecast": "0.5%",
+      "previous": "1.3%"
+    },
+    {
+      "date": "2019-05-30",
+      "time": "02:30",
+      "ts": 1559158200000,
+      "curr": "USD",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "3.1%",
+      "forecast": "3.1%",
+      "previous": "3.2%"
+    },
+    {
+      "date": "2019-05-30",
+      "time": "08:30",
+      "ts": 1559179800000,
+      "curr": "AUD",
+      "event": "Building Approvals m/m",
+      "impact": "High",
+      "actual": "-4.7%",
+      "forecast": "0.1%",
+      "previous": "-13.4%"
+    },
+    {
+      "date": "2019-05-30",
+      "time": "09:00",
+      "ts": 1559181600000,
+      "curr": "NZD",
+      "event": "Annual Budget Release",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-05-31",
+      "time": "01:15",
+      "ts": 1559240100000,
+      "curr": "CAD",
+      "event": "Gov Council Member Wilkins Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-05-31",
+      "time": "07:57",
+      "ts": 1559264220000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.4",
+      "forecast": "49.9",
+      "previous": "50.1"
+    },
+    {
+      "date": "2019-05-31",
+      "time": "19:30",
+      "ts": 1559305800000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.4%",
+      "previous": "-0.2%"
+    }
+  ]
+}

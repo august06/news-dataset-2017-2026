@@ -1,0 +1,109 @@
+{
+  "weekKey": "2021-W36",
+  "weekStart": "2021-09-06",
+  "weekEnd": "2021-09-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2021-09-07",
+      "time": "11:30",
+      "ts": 1630989000000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-08",
+      "time": "21:00",
+      "ts": 1631109600000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-08",
+      "time": "22:00",
+      "ts": 1631113200000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-09",
+      "time": "18:45",
+      "ts": 1631187900000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-09",
+      "time": "19:30",
+      "ts": 1631190600000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-09",
+      "time": "23:00",
+      "ts": 1631203200000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-09-10",
+      "time": "02:30",
+      "ts": 1631215800000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "7.1%",
+      "forecast": "7.3%",
+      "previous": "7.5%"
+    },
+    {
+      "date": "2021-09-10",
+      "time": "02:30",
+      "ts": 1631215800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.6%",
+      "previous": "1.0%"
+    },
+    {
+      "date": "2021-09-10",
+      "time": "19:30",
+      "ts": 1631277000000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "90.2K",
+      "forecast": "67.2K",
+      "previous": "94.0K"
+    }
+  ]
+}

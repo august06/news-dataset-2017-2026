@@ -1,0 +1,219 @@
+{
+  "weekKey": "2017-W39",
+  "weekStart": "2017-09-25",
+  "weekEnd": "2017-10-01",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 19,
+  "events": [
+    {
+      "date": "2017-09-25",
+      "time": "03:29",
+      "ts": 1506284999000,
+      "curr": "EUR",
+      "event": "German Federal Elections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-09-25",
+      "time": "03:30",
+      "ts": 1506285000000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-09-25",
+      "time": "12:35",
+      "ts": 1506317700000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-09-26",
+      "time": "21:00",
+      "ts": 1506434400000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "119.8",
+      "forecast": "119.9",
+      "previous": "120.4"
+    },
+    {
+      "date": "2017-09-26",
+      "time": "23:45",
+      "ts": 1506444300000,
+      "curr": "USD",
+      "event": "Fed Chair Yellen Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-09-27",
+      "time": "03:30",
+      "ts": 1506457800000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-09-27",
+      "time": "19:30",
+      "ts": 1506515400000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2017-09-27",
+      "time": "21:30",
+      "ts": 1506522600000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-1.8M",
+      "forecast": "2.9M",
+      "previous": "4.6M"
+    },
+    {
+      "date": "2017-09-27",
+      "time": "22:45",
+      "ts": 1506527100000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-09-28",
+      "time": "03:00",
+      "ts": 1506542400000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2017-09-28",
+      "time": "03:30",
+      "ts": 1506544200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "272K",
+      "forecast": "269K",
+      "previous": "260K"
+    },
+    {
+      "date": "2017-09-28",
+      "time": "13:35",
+      "ts": 1506580500000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-09-28",
+      "time": "15:15",
+      "ts": 1506586500000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-09-28",
+      "time": "15:49",
+      "ts": 1506588540000,
+      "curr": "GBP",
+      "event": "Prime Minister May Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-09-28",
+      "time": "19:30",
+      "ts": 1506601800000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "3.1%",
+      "forecast": "3.0%",
+      "previous": "3.0%"
+    },
+    {
+      "date": "2017-09-29",
+      "time": "15:30",
+      "ts": 1506673800000,
+      "curr": "GBP",
+      "event": "Current Account",
+      "impact": "High",
+      "actual": "-23.2B",
+      "forecast": "-15.8B",
+      "previous": "-22.3B"
+    },
+    {
+      "date": "2017-09-29",
+      "time": "19:30",
+      "ts": 1506688200000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2017-09-29",
+      "time": "21:00",
+      "ts": 1506693600000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-10-01",
+      "time": "16:00",
+      "ts": 1506848400000,
+      "curr": "GBP",
+      "event": "Prime Minister May Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

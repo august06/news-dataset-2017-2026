@@ -1,0 +1,153 @@
+{
+  "weekKey": "2017-W04",
+  "weekStart": "2017-01-23",
+  "weekEnd": "2017-01-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2017-01-23",
+      "time": "18:30",
+      "ts": 1485171000000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-01-24",
+      "time": "16:30",
+      "ts": 1485250200000,
+      "curr": "GBP",
+      "event": "EU Membership Court Ruling",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-01-25",
+      "time": "03:30",
+      "ts": 1485289800000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2017-01-25",
+      "time": "03:30",
+      "ts": 1485289800000,
+      "curr": "EUR",
+      "event": "German ifo Business Climate",
+      "impact": "High",
+      "actual": "109.8",
+      "forecast": "111.3",
+      "previous": "111.0"
+    },
+    {
+      "date": "2017-01-25",
+      "time": "07:30",
+      "ts": 1485304200000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.7%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2017-01-25",
+      "time": "22:30",
+      "ts": 1485358200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "2.8M",
+      "forecast": "1.5M",
+      "previous": "2.3M"
+    },
+    {
+      "date": "2017-01-25",
+      "time": "23:50",
+      "ts": 1485363000000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-01-26",
+      "time": "04:45",
+      "ts": 1485380700000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2017-01-26",
+      "time": "16:30",
+      "ts": 1485423000000,
+      "curr": "GBP",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2017-01-26",
+      "time": "20:30",
+      "ts": 1485437400000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "259K",
+      "forecast": "247K",
+      "previous": "237K"
+    },
+    {
+      "date": "2017-01-27",
+      "time": "03:29",
+      "ts": 1485462599000,
+      "curr": "EUR",
+      "event": "Eurogroup Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-01-27",
+      "time": "03:30",
+      "ts": 1485462600000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2017-01-27",
+      "time": "20:30",
+      "ts": 1485523800000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "1.9%",
+      "forecast": "2.1%",
+      "previous": "3.5%"
+    }
+  ]
+}

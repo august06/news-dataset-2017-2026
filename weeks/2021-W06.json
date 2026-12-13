@@ -1,0 +1,54 @@
+{
+  "weekKey": "2021-W06",
+  "weekStart": "2021-02-08",
+  "weekEnd": "2021-02-14",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 4,
+  "events": [
+    {
+      "date": "2021-02-10",
+      "time": "03:30",
+      "ts": 1612902600000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "1.4%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2021-02-10",
+      "time": "20:30",
+      "ts": 1612963800000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2021-02-11",
+      "time": "02:00",
+      "ts": 1612983600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-02-13",
+      "time": "03:29",
+      "ts": 1613161799000,
+      "curr": "ALL",
+      "event": "G7 Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

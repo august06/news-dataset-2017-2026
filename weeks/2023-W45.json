@@ -1,0 +1,142 @@
+{
+  "weekKey": "2023-W45",
+  "weekStart": "2023-11-06",
+  "weekEnd": "2023-11-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 12,
+  "events": [
+    {
+      "date": "2023-11-06",
+      "time": "08:05",
+      "ts": 1699232700000,
+      "curr": "JPY",
+      "event": "BOJ Gov Ueda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-11-07",
+      "time": "03:30",
+      "ts": 1699302600000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-11-07",
+      "time": "10:30",
+      "ts": 1699327800000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "4.35%",
+      "forecast": "4.35%",
+      "previous": "4.10%"
+    },
+    {
+      "date": "2023-11-08",
+      "time": "04:00",
+      "ts": 1699390800000,
+      "curr": "USD",
+      "event": "Treasury Currency Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-11-08",
+      "time": "09:25",
+      "ts": 1699410300000,
+      "curr": "NZD",
+      "event": "Inflation Expectations q/q",
+      "impact": "High",
+      "actual": "2.76%",
+      "forecast": "",
+      "previous": "2.83%"
+    },
+    {
+      "date": "2023-11-08",
+      "time": "16:30",
+      "ts": 1699435800000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-11-08",
+      "time": "21:15",
+      "ts": 1699452900000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-11-09",
+      "time": "08:30",
+      "ts": 1699493400000,
+      "curr": "CNY",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "-0.1%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2023-11-09",
+      "time": "20:30",
+      "ts": 1699536600000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "217K",
+      "forecast": "218K",
+      "previous": "220K"
+    },
+    {
+      "date": "2023-11-10",
+      "time": "02:00",
+      "ts": 1699556400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-11-10",
+      "time": "14:00",
+      "ts": 1699599600000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.0%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2023-11-10",
+      "time": "22:00",
+      "ts": 1699628400000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "60.4",
+      "forecast": "63.7",
+      "previous": "63.8"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "weekKey": "2024-W39",
+  "weekStart": "2024-09-23",
+  "weekEnd": "2024-09-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2024-09-23",
+      "time": "03:30",
+      "ts": 1727037000000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "48.3",
+      "forecast": "53.0",
+      "previous": "55.0"
+    },
+    {
+      "date": "2024-09-23",
+      "time": "03:30",
+      "ts": 1727037000000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "50.6",
+      "forecast": "51.1",
+      "previous": "51.2"
+    },
+    {
+      "date": "2024-09-23",
+      "time": "03:30",
+      "ts": 1727037000000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "52.8",
+      "forecast": "53.5",
+      "previous": "53.7"
+    },
+    {
+      "date": "2024-09-23",
+      "time": "03:30",
+      "ts": 1727037000000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "55.4",
+      "forecast": "55.3",
+      "previous": "55.7"
+    },
+    {
+      "date": "2024-09-23",
+      "time": "14:15",
+      "ts": 1727075700000,
+      "curr": "EUR",
+      "event": "French Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "44.0",
+      "forecast": "44.3",
+      "previous": "43.9"
+    },
+    {
+      "date": "2024-09-23",
+      "time": "14:30",
+      "ts": 1727076600000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "40.3",
+      "forecast": "42.4",
+      "previous": "42.4"
+    },
+    {
+      "date": "2024-09-23",
+      "time": "15:30",
+      "ts": 1727080200000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "51.5",
+      "forecast": "52.3",
+      "previous": "52.5"
+    },
+    {
+      "date": "2024-09-23",
+      "time": "20:45",
+      "ts": 1727099100000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "47.0",
+      "forecast": "48.6",
+      "previous": "47.9"
+    },
+    {
+      "date": "2024-09-24",
+      "time": "03:30",
+      "ts": 1727123400000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-09-24",
+      "time": "11:30",
+      "ts": 1727152200000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "4.35%",
+      "forecast": "4.35%",
+      "previous": "4.35%"
+    },
+    {
+      "date": "2024-09-24",
+      "time": "12:05",
+      "ts": 1727154300000,
+      "curr": "JPY",
+      "event": "BOJ Gov Ueda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-09-24",
+      "time": "21:00",
+      "ts": 1727186400000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "98.7",
+      "forecast": "103.9",
+      "previous": "105.6"
+    },
+    {
+      "date": "2024-09-25",
+      "time": "00:10",
+      "ts": 1727197800000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-09-25",
+      "time": "08:30",
+      "ts": 1727227800000,
+      "curr": "AUD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.7%",
+      "forecast": "2.7%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2024-09-26",
+      "time": "03:30",
+      "ts": 1727296200000,
+      "curr": "CHF",
+      "event": "SNB Policy Rate",
+      "impact": "High",
+      "actual": "1.00%",
+      "forecast": "1.00%",
+      "previous": "1.25%"
+    },
+    {
+      "date": "2024-09-26",
+      "time": "03:30",
+      "ts": 1727296200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "218K",
+      "forecast": "224K",
+      "previous": "222K"
+    },
+    {
+      "date": "2024-09-26",
+      "time": "14:30",
+      "ts": 1727335800000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-09-26",
+      "time": "15:00",
+      "ts": 1727337600000,
+      "curr": "CHF",
+      "event": "SNB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-09-26",
+      "time": "19:30",
+      "ts": 1727353800000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "3.0%",
+      "forecast": "3.0%",
+      "previous": "3.0%"
+    },
+    {
+      "date": "2024-09-26",
+      "time": "20:20",
+      "ts": 1727356800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-09-27",
+      "time": "03:30",
+      "ts": 1727382600000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-09-27",
+      "time": "19:30",
+      "ts": 1727440200000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.1%",
+      "previous": "0.0%"
+    }
+  ]
+}

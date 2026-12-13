@@ -1,0 +1,131 @@
+{
+  "weekKey": "2021-W45",
+  "weekStart": "2021-11-08",
+  "weekEnd": "2021-11-14",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2021-11-08",
+      "time": "22:30",
+      "ts": 1636385400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-11-09",
+      "time": "00:00",
+      "ts": 1636390800000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-11-09",
+      "time": "20:30",
+      "ts": 1636464600000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.6%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2021-11-09",
+      "time": "21:00",
+      "ts": 1636466400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-11-09",
+      "time": "23:00",
+      "ts": 1636473600000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-11-10",
+      "time": "03:30",
+      "ts": 1636489800000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.4%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2021-11-10",
+      "time": "03:30",
+      "ts": 1636489800000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "6.2%",
+      "forecast": "5.9%",
+      "previous": "5.4%"
+    },
+    {
+      "date": "2021-11-10",
+      "time": "03:30",
+      "ts": 1636489800000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.6%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2021-11-10",
+      "time": "05:45",
+      "ts": 1636497900000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-11-11",
+      "time": "03:30",
+      "ts": 1636576200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.2%",
+      "forecast": "4.8%",
+      "previous": "4.6%"
+    },
+    {
+      "date": "2021-11-11",
+      "time": "07:30",
+      "ts": 1636590600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-46.3K",
+      "forecast": "50.0K",
+      "previous": "-141.1K"
+    }
+  ]
+}

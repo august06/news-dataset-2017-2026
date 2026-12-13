@@ -1,0 +1,186 @@
+{
+  "weekKey": "2019-W41",
+  "weekStart": "2019-10-07",
+  "weekEnd": "2019-10-13",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 16,
+  "events": [
+    {
+      "date": "2019-10-08",
+      "time": "00:00",
+      "ts": 1570467600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-09",
+      "time": "01:30",
+      "ts": 1570559400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-09",
+      "time": "21:30",
+      "ts": 1570631400000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "2.9M",
+      "forecast": "1.8M",
+      "previous": "3.1M"
+    },
+    {
+      "date": "2019-10-09",
+      "time": "22:00",
+      "ts": 1570633200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-10",
+      "time": "01:00",
+      "ts": 1570644000000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-10",
+      "time": "03:29",
+      "ts": 1570652999000,
+      "curr": "EUR",
+      "event": "Eurogroup Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-10",
+      "time": "03:30",
+      "ts": 1570653000000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "-0.7%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-10-10",
+      "time": "03:30",
+      "ts": 1570653000000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.7%",
+      "forecast": "1.8%",
+      "previous": "1.7%"
+    },
+    {
+      "date": "2019-10-10",
+      "time": "03:30",
+      "ts": 1570653000000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2019-10-10",
+      "time": "03:30",
+      "ts": 1570653000000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-10-10",
+      "time": "15:30",
+      "ts": 1570696200000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.0%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-10-10",
+      "time": "16:20",
+      "ts": 1570699200000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-10",
+      "time": "18:30",
+      "ts": 1570707000000,
+      "curr": "EUR",
+      "event": "ECB Monetary Policy Meeting Accounts",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-11",
+      "time": "03:30",
+      "ts": 1570739400000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.5%",
+      "forecast": "5.7%",
+      "previous": "5.7%"
+    },
+    {
+      "date": "2019-10-11",
+      "time": "19:30",
+      "ts": 1570797000000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "53.7K",
+      "forecast": "11.2K",
+      "previous": "81.1K"
+    },
+    {
+      "date": "2019-10-12",
+      "time": "03:29",
+      "ts": 1570825799000,
+      "curr": "EUR",
+      "event": "ECOFIN Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

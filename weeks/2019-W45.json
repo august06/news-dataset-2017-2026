@@ -1,0 +1,186 @@
+{
+  "weekKey": "2019-W45",
+  "weekStart": "2019-11-04",
+  "weekEnd": "2019-11-10",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 16,
+  "events": [
+    {
+      "date": "2019-11-04",
+      "time": "07:30",
+      "ts": 1572827400000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-11-05",
+      "time": "02:30",
+      "ts": 1572895800000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-05",
+      "time": "03:05",
+      "ts": 1572897900000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-05",
+      "time": "10:30",
+      "ts": 1572924600000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-05",
+      "time": "20:30",
+      "ts": 1572960600000,
+      "curr": "CAD",
+      "event": "Trade Balance",
+      "impact": "High",
+      "actual": "-1.0B",
+      "forecast": "-0.6B",
+      "previous": "-1.2B"
+    },
+    {
+      "date": "2019-11-05",
+      "time": "22:00",
+      "ts": 1572966000000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "54.7",
+      "forecast": "53.5",
+      "previous": "52.6"
+    },
+    {
+      "date": "2019-11-06",
+      "time": "03:30",
+      "ts": 1572985800000,
+      "curr": "NZD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "4.1%",
+      "previous": "3.9%"
+    },
+    {
+      "date": "2019-11-06",
+      "time": "04:45",
+      "ts": 1572990300000,
+      "curr": "NZD",
+      "event": "Employment Change q/q",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2019-11-07",
+      "time": "03:30",
+      "ts": 1573072200000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-07",
+      "time": "03:30",
+      "ts": 1573072200000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-2-7",
+      "forecast": "0-0-9",
+      "previous": "0-0-9"
+    },
+    {
+      "date": "2019-11-07",
+      "time": "17:00",
+      "ts": 1573120800000,
+      "curr": "EUR",
+      "event": "EU Economic Forecasts",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-07",
+      "time": "19:00",
+      "ts": 1573128000000,
+      "curr": "GBP",
+      "event": "BOE Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-07",
+      "time": "19:30",
+      "ts": 1573129800000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-08",
+      "time": "03:30",
+      "ts": 1573158600000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.5%",
+      "forecast": "5.5%",
+      "previous": "5.5%"
+    },
+    {
+      "date": "2019-11-08",
+      "time": "07:30",
+      "ts": 1573173000000,
+      "curr": "AUD",
+      "event": "RBA Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-11-08",
+      "time": "20:30",
+      "ts": 1573219800000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-1.8K",
+      "forecast": "14.7K",
+      "previous": "53.7K"
+    }
+  ]
+}

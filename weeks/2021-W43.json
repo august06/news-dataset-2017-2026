@@ -1,0 +1,142 @@
+{
+  "weekKey": "2021-W43",
+  "weekStart": "2021-10-25",
+  "weekEnd": "2021-10-31",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 12,
+  "events": [
+    {
+      "date": "2021-10-27",
+      "time": "03:30",
+      "ts": 1635280200000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2021-10-27",
+      "time": "03:30",
+      "ts": 1635280200000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-27",
+      "time": "07:30",
+      "ts": 1635294600000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.8%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2021-10-27",
+      "time": "18:34",
+      "ts": 1635334440000,
+      "curr": "GBP",
+      "event": "Annual Budget Release",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-27",
+      "time": "21:00",
+      "ts": 1635343200000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-27",
+      "time": "22:00",
+      "ts": 1635346800000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-28",
+      "time": "03:30",
+      "ts": 1635366600000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "2.0%",
+      "forecast": "2.6%",
+      "previous": "6.7%"
+    },
+    {
+      "date": "2021-10-28",
+      "time": "09:45",
+      "ts": 1635389100000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-28",
+      "time": "18:45",
+      "ts": 1635421500000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-28",
+      "time": "19:30",
+      "ts": 1635424200000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-10-29",
+      "time": "03:30",
+      "ts": 1635453000000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2021-10-29",
+      "time": "19:30",
+      "ts": 1635510600000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.7%",
+      "previous": "-0.1%"
+    }
+  ]
+}

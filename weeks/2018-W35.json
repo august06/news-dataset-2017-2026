@@ -1,0 +1,76 @@
+{
+  "weekKey": "2018-W35",
+  "weekStart": "2018-08-27",
+  "weekEnd": "2018-09-02",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 6,
+  "events": [
+    {
+      "date": "2018-08-27",
+      "time": "22:00",
+      "ts": 1535382000000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-08-29",
+      "time": "02:30",
+      "ts": 1535484600000,
+      "curr": "USD",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "4.0%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "2018-08-29",
+      "time": "21:30",
+      "ts": 1535553000000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-2.6M",
+      "forecast": "-0.7M",
+      "previous": "-5.8M"
+    },
+    {
+      "date": "2018-08-30",
+      "time": "08:00",
+      "ts": 1535590800000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-50.3",
+      "forecast": "",
+      "previous": "-44.9"
+    },
+    {
+      "date": "2018-08-30",
+      "time": "08:30",
+      "ts": 1535592600000,
+      "curr": "AUD",
+      "event": "Private Capital Expenditure q/q",
+      "impact": "High",
+      "actual": "-2.5%",
+      "forecast": "0.6%",
+      "previous": "1.2%"
+    },
+    {
+      "date": "2018-08-30",
+      "time": "19:30",
+      "ts": 1535632200000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "0.5%"
+    }
+  ]
+}

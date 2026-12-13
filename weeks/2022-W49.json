@@ -1,0 +1,109 @@
+{
+  "weekKey": "2022-W49",
+  "weekStart": "2022-12-05",
+  "weekEnd": "2022-12-11",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2022-12-05",
+      "time": "22:00",
+      "ts": 1670252400000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "56.5",
+      "forecast": "53.5",
+      "previous": "54.4"
+    },
+    {
+      "date": "2022-12-06",
+      "time": "03:30",
+      "ts": 1670272200000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-12-06",
+      "time": "10:30",
+      "ts": 1670297400000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "3.10%",
+      "forecast": "3.10%",
+      "previous": "2.85%"
+    },
+    {
+      "date": "2022-12-07",
+      "time": "03:30",
+      "ts": 1670358600000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "4.25%",
+      "forecast": "4.25%",
+      "previous": "3.75%"
+    },
+    {
+      "date": "2022-12-07",
+      "time": "07:30",
+      "ts": 1670373000000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.7%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2022-12-07",
+      "time": "22:00",
+      "ts": 1670425200000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-12-09",
+      "time": "03:30",
+      "ts": 1670531400000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2022-12-09",
+      "time": "03:30",
+      "ts": 1670531400000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2022-12-09",
+      "time": "22:00",
+      "ts": 1670598000000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "59.1",
+      "forecast": "56.9",
+      "previous": "56.8"
+    }
+  ]
+}

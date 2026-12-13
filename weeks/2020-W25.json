@@ -1,0 +1,241 @@
+{
+  "weekKey": "2020-W25",
+  "weekStart": "2020-06-15",
+  "weekEnd": "2020-06-21",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 21,
+  "events": [
+    {
+      "date": "2020-06-16",
+      "time": "01:00",
+      "ts": 1592244000000,
+      "curr": "USD",
+      "event": "Fed Announcement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-06-16",
+      "time": "02:30",
+      "ts": 1592249400000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "528.9K",
+      "forecast": "405.3K",
+      "previous": "1032.7K"
+    },
+    {
+      "date": "2020-06-16",
+      "time": "02:30",
+      "ts": 1592249400000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "12.4%",
+      "forecast": "5.5%",
+      "previous": "-15.2%"
+    },
+    {
+      "date": "2020-06-16",
+      "time": "02:30",
+      "ts": 1592249400000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "17.7%",
+      "forecast": "7.9%",
+      "previous": "-14.7%"
+    },
+    {
+      "date": "2020-06-16",
+      "time": "09:33",
+      "ts": 1592274780000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-06-16",
+      "time": "21:00",
+      "ts": 1592316000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-06-17",
+      "time": "02:00",
+      "ts": 1592334000000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-06-17",
+      "time": "23:00",
+      "ts": 1592409600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-06-18",
+      "time": "02:30",
+      "ts": 1592422200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "7.1%",
+      "forecast": "6.9%",
+      "previous": "6.4%"
+    },
+    {
+      "date": "2020-06-18",
+      "time": "02:30",
+      "ts": 1592422200000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-0-9",
+      "forecast": "0-0-9",
+      "previous": "0-0-9"
+    },
+    {
+      "date": "2020-06-18",
+      "time": "02:30",
+      "ts": 1592422200000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-06-18",
+      "time": "02:30",
+      "ts": 1592422200000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "0.10%",
+      "forecast": "0.10%",
+      "previous": "0.10%"
+    },
+    {
+      "date": "2020-06-18",
+      "time": "05:45",
+      "ts": 1592433900000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "-1.6%",
+      "forecast": "-1.0%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2020-06-18",
+      "time": "08:30",
+      "ts": 1592443800000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-227.7K",
+      "forecast": "-105.0K",
+      "previous": "-607.4K"
+    },
+    {
+      "date": "2020-06-18",
+      "time": "14:30",
+      "ts": 1592465400000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-06-18",
+      "time": "15:00",
+      "ts": 1592467200000,
+      "curr": "CHF",
+      "event": "SNB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-06-18",
+      "time": "18:00",
+      "ts": 1592478000000,
+      "curr": "GBP",
+      "event": "Asset Purchase Facility",
+      "impact": "High",
+      "actual": "745B",
+      "forecast": "745B",
+      "previous": "645B"
+    },
+    {
+      "date": "2020-06-18",
+      "time": "18:02",
+      "ts": 1592478120000,
+      "curr": "GBP",
+      "event": "MPC Asset Purchase Facility Votes",
+      "impact": "High",
+      "actual": "8-0-1",
+      "forecast": "9-0-0",
+      "previous": "2-0-7"
+    },
+    {
+      "date": "2020-06-18",
+      "time": "20:30",
+      "ts": 1592487000000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-06-19",
+      "time": "19:30",
+      "ts": 1592569800000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-22.0%",
+      "forecast": "-12.7%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2020-06-20",
+      "time": "02:29",
+      "ts": 1592594999000,
+      "curr": "EUR",
+      "event": "EU Economic Summit",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

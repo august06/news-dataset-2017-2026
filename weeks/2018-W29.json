@@ -1,0 +1,197 @@
+{
+  "weekKey": "2018-W29",
+  "weekStart": "2018-07-16",
+  "weekEnd": "2018-07-22",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2018-07-16",
+      "time": "02:30",
+      "ts": 1531683000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.4%",
+      "previous": "1.3%"
+    },
+    {
+      "date": "2018-07-16",
+      "time": "02:30",
+      "ts": 1531683000000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2018-07-16",
+      "time": "09:00",
+      "ts": 1531706400000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "6.7%",
+      "forecast": "6.7%",
+      "previous": "6.8%"
+    },
+    {
+      "date": "2018-07-17",
+      "time": "05:45",
+      "ts": 1531781100000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2018-07-17",
+      "time": "08:30",
+      "ts": 1531791000000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-07-17",
+      "time": "15:00",
+      "ts": 1531814400000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-07-17",
+      "time": "15:30",
+      "ts": 1531816200000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.5%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2018-07-17",
+      "time": "21:00",
+      "ts": 1531836000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-07-18",
+      "time": "15:30",
+      "ts": 1531902600000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.6%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "2018-07-18",
+      "time": "19:30",
+      "ts": 1531917000000,
+      "curr": "USD",
+      "event": "Building Permits",
+      "impact": "High",
+      "actual": "1.27M",
+      "forecast": "1.33M",
+      "previous": "1.30M"
+    },
+    {
+      "date": "2018-07-18",
+      "time": "21:00",
+      "ts": 1531922400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-07-18",
+      "time": "21:30",
+      "ts": 1531924200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "5.8M",
+      "forecast": "-3.4M",
+      "previous": "-12.6M"
+    },
+    {
+      "date": "2018-07-19",
+      "time": "02:30",
+      "ts": 1531942200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.4%",
+      "forecast": "5.4%",
+      "previous": "5.4%"
+    },
+    {
+      "date": "2018-07-19",
+      "time": "08:30",
+      "ts": 1531963800000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "50.9K",
+      "forecast": "16.7K",
+      "previous": "13.4K"
+    },
+    {
+      "date": "2018-07-19",
+      "time": "15:30",
+      "ts": 1531989000000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.5%",
+      "forecast": "0.1%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2018-07-20",
+      "time": "02:30",
+      "ts": 1532028600000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-07-20",
+      "time": "19:30",
+      "ts": 1532089800000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "0.6%",
+      "previous": "0.2%"
+    }
+  ]
+}

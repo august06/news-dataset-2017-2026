@@ -1,0 +1,175 @@
+{
+  "weekKey": "2019-W39",
+  "weekStart": "2019-09-23",
+  "weekEnd": "2019-09-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2019-09-23",
+      "time": "03:30",
+      "ts": 1569184200000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "52.5",
+      "forecast": "54.3",
+      "previous": "54.8"
+    },
+    {
+      "date": "2019-09-23",
+      "time": "03:30",
+      "ts": 1569184200000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-23",
+      "time": "14:15",
+      "ts": 1569222900000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "51.6",
+      "forecast": "53.1",
+      "previous": "53.4"
+    },
+    {
+      "date": "2019-09-23",
+      "time": "14:30",
+      "ts": 1569223800000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "41.4",
+      "forecast": "44.6",
+      "previous": "43.5"
+    },
+    {
+      "date": "2019-09-24",
+      "time": "12:30",
+      "ts": 1569303000000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-24",
+      "time": "16:55",
+      "ts": 1569318900000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-24",
+      "time": "21:00",
+      "ts": 1569333600000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "125.1",
+      "forecast": "134.1",
+      "previous": "134.2"
+    },
+    {
+      "date": "2019-09-25",
+      "time": "03:30",
+      "ts": 1569357000000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-25",
+      "time": "09:00",
+      "ts": 1569376800000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "1.00%",
+      "forecast": "1.00%",
+      "previous": "1.00%"
+    },
+    {
+      "date": "2019-09-25",
+      "time": "21:30",
+      "ts": 1569421800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "2.4M",
+      "forecast": "-0.3M",
+      "previous": "1.1M"
+    },
+    {
+      "date": "2019-09-26",
+      "time": "13:35",
+      "ts": 1569479700000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-26",
+      "time": "20:30",
+      "ts": 1569504600000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-26",
+      "time": "20:45",
+      "ts": 1569505500000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-09-27",
+      "time": "03:30",
+      "ts": 1569529800000,
+      "curr": "USD",
+      "event": "Personal Spending m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2019-09-27",
+      "time": "19:30",
+      "ts": 1569587400000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.2%",
+      "previous": "-0.5%"
+    }
+  ]
+}

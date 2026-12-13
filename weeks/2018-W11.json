@@ -1,0 +1,186 @@
+{
+  "weekKey": "2018-W11",
+  "weekStart": "2018-03-12",
+  "weekEnd": "2018-03-18",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 16,
+  "events": [
+    {
+      "date": "2018-03-13",
+      "time": "03:30",
+      "ts": 1520886600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2018-03-13",
+      "time": "03:30",
+      "ts": 1520886600000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2018-03-13",
+      "time": "03:30",
+      "ts": 1520886600000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.2%",
+      "forecast": "2.2%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2018-03-13",
+      "time": "06:45",
+      "ts": 1520898300000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Spencer Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-03-13",
+      "time": "19:30",
+      "ts": 1520944200000,
+      "curr": "GBP",
+      "event": "Annual Budget Release",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-03-13",
+      "time": "21:15",
+      "ts": 1520950500000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-03-14",
+      "time": "03:30",
+      "ts": 1520973000000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2018-03-14",
+      "time": "03:30",
+      "ts": 1520973000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.3%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2018-03-14",
+      "time": "09:00",
+      "ts": 1520992800000,
+      "curr": "CNY",
+      "event": "Industrial Production y/y",
+      "impact": "High",
+      "actual": "7.2%",
+      "forecast": "6.2%",
+      "previous": "6.2%"
+    },
+    {
+      "date": "2018-03-14",
+      "time": "15:00",
+      "ts": 1521014400000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-03-14",
+      "time": "19:30",
+      "ts": 1521030600000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.4%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-03-14",
+      "time": "21:30",
+      "ts": 1521037800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "5.0M",
+      "forecast": "2.2M",
+      "previous": "2.4M"
+    },
+    {
+      "date": "2018-03-15",
+      "time": "03:30",
+      "ts": 1521059400000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-03-15",
+      "time": "04:45",
+      "ts": 1521063900000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.8%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2018-03-15",
+      "time": "15:30",
+      "ts": 1521102600000,
+      "curr": "CHF",
+      "event": "Libor Rate",
+      "impact": "High",
+      "actual": "-0.75%",
+      "forecast": "-0.75%",
+      "previous": "-0.75%"
+    },
+    {
+      "date": "2018-03-16",
+      "time": "03:30",
+      "ts": 1521145800000,
+      "curr": "USD",
+      "event": "Building Permits",
+      "impact": "High",
+      "actual": "1.30M",
+      "forecast": "1.32M",
+      "previous": "1.38M"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "weekKey": "2024-W09",
+  "weekStart": "2024-02-26",
+  "weekEnd": "2024-03-03",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2024-02-27",
+      "time": "20:30",
+      "ts": 1709040600000,
+      "curr": "USD",
+      "event": "Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "-6.1%",
+      "forecast": "-4.9%",
+      "previous": "-0.3%"
+    },
+    {
+      "date": "2024-02-27",
+      "time": "22:00",
+      "ts": 1709046000000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "106.7",
+      "forecast": "114.8",
+      "previous": "110.9"
+    },
+    {
+      "date": "2024-02-28",
+      "time": "03:30",
+      "ts": 1709065800000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-02-28",
+      "time": "03:30",
+      "ts": 1709065800000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-02-28",
+      "time": "03:30",
+      "ts": 1709065800000,
+      "curr": "USD",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "3.2%",
+      "forecast": "3.3%",
+      "previous": "3.3%"
+    },
+    {
+      "date": "2024-02-28",
+      "time": "07:30",
+      "ts": 1709080200000,
+      "curr": "AUD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.6%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2024-02-28",
+      "time": "08:00",
+      "ts": 1709082000000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "5.50%",
+      "forecast": "5.50%",
+      "previous": "5.50%"
+    },
+    {
+      "date": "2024-02-29",
+      "time": "03:30",
+      "ts": 1709152200000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2024-02-29",
+      "time": "03:30",
+      "ts": 1709152200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "215K",
+      "forecast": "209K",
+      "previous": "202K"
+    },
+    {
+      "date": "2024-02-29",
+      "time": "20:30",
+      "ts": 1709213400000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-03-01",
+      "time": "03:29",
+      "ts": 1709238599000,
+      "curr": "EUR",
+      "event": "German Prelim CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-03-01",
+      "time": "03:30",
+      "ts": 1709238600000,
+      "curr": "USD",
+      "event": "Revised UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "76.9",
+      "forecast": "79.6",
+      "previous": "79.6"
+    },
+    {
+      "date": "2024-03-01",
+      "time": "08:30",
+      "ts": 1709256600000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.1",
+      "forecast": "49.1",
+      "previous": "49.2"
+    },
+    {
+      "date": "2024-03-01",
+      "time": "22:00",
+      "ts": 1709305200000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "47.8",
+      "forecast": "49.5",
+      "previous": "49.1"
+    }
+  ]
+}

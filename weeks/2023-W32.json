@@ -1,0 +1,131 @@
+{
+  "weekKey": "2023-W32",
+  "weekStart": "2023-08-07",
+  "weekEnd": "2023-08-13",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2023-08-09",
+      "time": "07:30",
+      "ts": 1691541000000,
+      "curr": "CNY",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "-0.4%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2023-08-09",
+      "time": "09:00",
+      "ts": 1691546400000,
+      "curr": "NZD",
+      "event": "Inflation Expectations q/q",
+      "impact": "High",
+      "actual": "2.83%",
+      "forecast": "",
+      "previous": "2.79%"
+    },
+    {
+      "date": "2023-08-10",
+      "time": "02:30",
+      "ts": 1691609400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2023-08-10",
+      "time": "02:30",
+      "ts": 1691609400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.2%",
+      "forecast": "3.3%",
+      "previous": "3.0%"
+    },
+    {
+      "date": "2023-08-10",
+      "time": "02:30",
+      "ts": 1691609400000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "248K",
+      "forecast": "231K",
+      "previous": "227K"
+    },
+    {
+      "date": "2023-08-10",
+      "time": "18:30",
+      "ts": 1691667000000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2023-08-11",
+      "time": "02:30",
+      "ts": 1691695800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2023-08-11",
+      "time": "05:30",
+      "ts": 1691706600000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-08-11",
+      "time": "12:00",
+      "ts": 1691730000000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2023-08-11",
+      "time": "18:30",
+      "ts": 1691753400000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2023-08-11",
+      "time": "20:00",
+      "ts": 1691758800000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "71.2",
+      "forecast": "71.4",
+      "previous": "71.6"
+    }
+  ]
+}

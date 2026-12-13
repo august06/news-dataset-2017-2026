@@ -1,0 +1,230 @@
+{
+  "weekKey": "2019-W42",
+  "weekStart": "2019-10-14",
+  "weekEnd": "2019-10-20",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2019-10-15",
+      "time": "07:30",
+      "ts": 1571099400000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-15",
+      "time": "15:30",
+      "ts": 1571128200000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-15",
+      "time": "15:31",
+      "ts": 1571128260000,
+      "curr": "CNY",
+      "event": "New Loans",
+      "impact": "High",
+      "actual": "1690B",
+      "forecast": "1350B",
+      "previous": "1210B"
+    },
+    {
+      "date": "2019-10-16",
+      "time": "03:30",
+      "ts": 1571171400000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2019-10-16",
+      "time": "03:30",
+      "ts": 1571171400000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "0.3%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2019-10-16",
+      "time": "04:45",
+      "ts": 1571175900000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.6%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2019-10-16",
+      "time": "15:30",
+      "ts": 1571214600000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.7%",
+      "forecast": "1.8%",
+      "previous": "1.7%"
+    },
+    {
+      "date": "2019-10-16",
+      "time": "19:30",
+      "ts": 1571229000000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "-0.3%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2019-10-16",
+      "time": "20:00",
+      "ts": 1571230800000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-17",
+      "time": "03:30",
+      "ts": 1571257800000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.2%",
+      "forecast": "5.3%",
+      "previous": "5.3%"
+    },
+    {
+      "date": "2019-10-17",
+      "time": "03:30",
+      "ts": 1571257800000,
+      "curr": "USD",
+      "event": "Philly Fed Manufacturing Index",
+      "impact": "High",
+      "actual": "5.6",
+      "forecast": "7.3",
+      "previous": "12.0"
+    },
+    {
+      "date": "2019-10-17",
+      "time": "07:30",
+      "ts": 1571272200000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "14.7K",
+      "forecast": "15.3K",
+      "previous": "37.9K"
+    },
+    {
+      "date": "2019-10-17",
+      "time": "15:30",
+      "ts": 1571301000000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "-0.1%",
+      "previous": "-0.3%"
+    },
+    {
+      "date": "2019-10-17",
+      "time": "22:00",
+      "ts": 1571324400000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "9.3M",
+      "forecast": "2.7M",
+      "previous": "2.9M"
+    },
+    {
+      "date": "2019-10-18",
+      "time": "03:00",
+      "ts": 1571342400000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-18",
+      "time": "03:29",
+      "ts": 1571344199000,
+      "curr": "EUR",
+      "event": "EU Economic Summit",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-18",
+      "time": "09:00",
+      "ts": 1571364000000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "6.0%",
+      "forecast": "6.1%",
+      "previous": "6.2%"
+    },
+    {
+      "date": "2019-10-19",
+      "time": "00:45",
+      "ts": 1571420700000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-19",
+      "time": "03:29",
+      "ts": 1571430599000,
+      "curr": "EUR",
+      "event": "EU Economic Summit",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-10-19",
+      "time": "20:50",
+      "ts": 1571493000000,
+      "curr": "GBP",
+      "event": "Parliament Brexit Vote",
+      "impact": "High",
+      "actual": "Pass",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

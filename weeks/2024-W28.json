@@ -1,0 +1,153 @@
+{
+  "weekKey": "2024-W28",
+  "weekStart": "2024-07-08",
+  "weekEnd": "2024-07-14",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2024-07-08",
+      "time": "02:29",
+      "ts": 1720380599000,
+      "curr": "EUR",
+      "event": "French Parliamentary Elections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-07-09",
+      "time": "20:00",
+      "ts": 1720530000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-07-10",
+      "time": "02:30",
+      "ts": 1720553400000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-07-10",
+      "time": "02:30",
+      "ts": 1720553400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-07-10",
+      "time": "08:00",
+      "ts": 1720573200000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "5.50%",
+      "forecast": "5.50%",
+      "previous": "5.50%"
+    },
+    {
+      "date": "2024-07-11",
+      "time": "02:30",
+      "ts": 1720639800000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.2%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2024-07-11",
+      "time": "02:30",
+      "ts": 1720639800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "222K",
+      "forecast": "236K",
+      "previous": "239K"
+    },
+    {
+      "date": "2024-07-11",
+      "time": "02:30",
+      "ts": 1720639800000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.0%",
+      "forecast": "3.1%",
+      "previous": "3.3%"
+    },
+    {
+      "date": "2024-07-11",
+      "time": "02:30",
+      "ts": 1720639800000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2024-07-11",
+      "time": "18:30",
+      "ts": 1720697400000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-07-12",
+      "time": "02:30",
+      "ts": 1720726200000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.1%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2024-07-12",
+      "time": "02:30",
+      "ts": 1720726200000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-07-12",
+      "time": "20:00",
+      "ts": 1720789200000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "66.0",
+      "forecast": "68.5",
+      "previous": "68.2"
+    }
+  ]
+}

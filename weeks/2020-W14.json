@@ -1,0 +1,186 @@
+{
+  "weekKey": "2020-W14",
+  "weekStart": "2020-03-30",
+  "weekEnd": "2020-04-05",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 16,
+  "events": [
+    {
+      "date": "2020-03-30",
+      "time": "04:43",
+      "ts": 1585518180000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-31",
+      "time": "02:30",
+      "ts": 1585596600000,
+      "curr": "USD",
+      "event": "Fed Announcement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-31",
+      "time": "04:15",
+      "ts": 1585602900000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-03-31",
+      "time": "07:00",
+      "ts": 1585612800000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-63.5",
+      "forecast": "",
+      "previous": "-19.4"
+    },
+    {
+      "date": "2020-03-31",
+      "time": "08:00",
+      "ts": 1585616400000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "52.0",
+      "forecast": "44.9",
+      "previous": "35.7"
+    },
+    {
+      "date": "2020-03-31",
+      "time": "21:00",
+      "ts": 1585663200000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "120.0",
+      "forecast": "115.1",
+      "previous": "132.6"
+    },
+    {
+      "date": "2020-04-01",
+      "time": "02:30",
+      "ts": 1585683000000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-01",
+      "time": "19:15",
+      "ts": 1585743300000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "-27K",
+      "forecast": "-150K",
+      "previous": "179K"
+    },
+    {
+      "date": "2020-04-01",
+      "time": "21:00",
+      "ts": 1585749600000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.1",
+      "forecast": "44.9",
+      "previous": "50.1"
+    },
+    {
+      "date": "2020-04-02",
+      "time": "02:30",
+      "ts": 1585769400000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "6648K",
+      "forecast": "3600K",
+      "previous": "3307K"
+    },
+    {
+      "date": "2020-04-02",
+      "time": "04:37",
+      "ts": 1585777020000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-03",
+      "time": "02:30",
+      "ts": 1585855800000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "-701K",
+      "forecast": "-100K",
+      "previous": "275K"
+    },
+    {
+      "date": "2020-04-03",
+      "time": "02:30",
+      "ts": 1585855800000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.4%",
+      "forecast": "3.8%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2020-04-03",
+      "time": "04:23",
+      "ts": 1585862580000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-03",
+      "time": "19:30",
+      "ts": 1585917000000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2020-04-05",
+      "time": "02:30",
+      "ts": 1586028600000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

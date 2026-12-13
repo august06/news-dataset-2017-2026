@@ -1,0 +1,109 @@
+{
+  "weekKey": "2022-W08",
+  "weekStart": "2022-02-21",
+  "weekEnd": "2022-02-27",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2022-02-21",
+      "time": "03:30",
+      "ts": 1645389000000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "56.6",
+      "forecast": "53.2",
+      "previous": "52.2"
+    },
+    {
+      "date": "2022-02-21",
+      "time": "15:30",
+      "ts": 1645432200000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "58.5",
+      "forecast": "59.6",
+      "previous": "59.8"
+    },
+    {
+      "date": "2022-02-23",
+      "time": "03:30",
+      "ts": 1645561800000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-02-23",
+      "time": "03:30",
+      "ts": 1645561800000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-02-23",
+      "time": "08:00",
+      "ts": 1645578000000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "1.00%",
+      "forecast": "1.00%",
+      "previous": "0.75%"
+    },
+    {
+      "date": "2022-02-23",
+      "time": "09:00",
+      "ts": 1645581600000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-02-23",
+      "time": "16:30",
+      "ts": 1645608600000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-02-24",
+      "time": "20:30",
+      "ts": 1645709400000,
+      "curr": "USD",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "7.0%",
+      "forecast": "7.0%",
+      "previous": "6.9%"
+    },
+    {
+      "date": "2022-02-25",
+      "time": "20:30",
+      "ts": 1645795800000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    }
+  ]
+}

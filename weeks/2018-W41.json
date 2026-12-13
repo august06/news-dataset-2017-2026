@@ -1,0 +1,109 @@
+{
+  "weekKey": "2018-W41",
+  "weekStart": "2018-10-08",
+  "weekEnd": "2018-10-14",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2018-10-10",
+      "time": "03:30",
+      "ts": 1539117000000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "0.1%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2018-10-10",
+      "time": "03:30",
+      "ts": 1539117000000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2018-10-10",
+      "time": "15:30",
+      "ts": 1539160200000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2018-10-11",
+      "time": "03:30",
+      "ts": 1539203400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2018-10-11",
+      "time": "03:30",
+      "ts": 1539203400000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-10-11",
+      "time": "03:30",
+      "ts": 1539203400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "2.4%",
+      "previous": "2.7%"
+    },
+    {
+      "date": "2018-10-11",
+      "time": "12:00",
+      "ts": 1539234000000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-10-11",
+      "time": "16:00",
+      "ts": 1539248400000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-10-13",
+      "time": "12:45",
+      "ts": 1539409500000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

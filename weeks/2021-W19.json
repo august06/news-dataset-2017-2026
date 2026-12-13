@@ -1,0 +1,98 @@
+{
+  "weekKey": "2021-W19",
+  "weekStart": "2021-05-10",
+  "weekEnd": "2021-05-16",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 8,
+  "events": [
+    {
+      "date": "2021-05-11",
+      "time": "21:30",
+      "ts": 1620743400000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-05-12",
+      "time": "02:30",
+      "ts": 1620761400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "3.6%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2021-05-12",
+      "time": "02:30",
+      "ts": 1620761400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.2%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2021-05-12",
+      "time": "19:30",
+      "ts": 1620822600000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2021-05-12",
+      "time": "21:00",
+      "ts": 1620828000000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-05-13",
+      "time": "22:00",
+      "ts": 1620918000000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-05-14",
+      "time": "02:30",
+      "ts": 1620934200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "1.0%",
+      "previous": "10.7%"
+    },
+    {
+      "date": "2021-05-14",
+      "time": "19:32",
+      "ts": 1620995520000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.8%",
+      "forecast": "0.5%",
+      "previous": "9.0%"
+    }
+  ]
+}

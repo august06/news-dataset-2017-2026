@@ -1,0 +1,230 @@
+{
+  "weekKey": "2024-W34",
+  "weekStart": "2024-08-19",
+  "weekEnd": "2024-08-25",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2024-08-20",
+      "time": "02:30",
+      "ts": 1724095800000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "2.7%",
+      "forecast": "2.8%",
+      "previous": "2.8%"
+    },
+    {
+      "date": "2024-08-20",
+      "time": "02:30",
+      "ts": 1724095800000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.5%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2024-08-20",
+      "time": "18:30",
+      "ts": 1724153400000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2024-08-22",
+      "time": "00:00",
+      "ts": 1724259600000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-08-22",
+      "time": "02:30",
+      "ts": 1724268600000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "51.4",
+      "forecast": "52.3",
+      "previous": "52.5"
+    },
+    {
+      "date": "2024-08-22",
+      "time": "02:30",
+      "ts": 1724268600000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "55.0",
+      "forecast": "50.2",
+      "previous": "50.1"
+    },
+    {
+      "date": "2024-08-22",
+      "time": "02:30",
+      "ts": 1724268600000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "53.3",
+      "forecast": "52.8",
+      "previous": "52.5"
+    },
+    {
+      "date": "2024-08-22",
+      "time": "02:30",
+      "ts": 1724268600000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "55.2",
+      "forecast": "54.0",
+      "previous": "55.0"
+    },
+    {
+      "date": "2024-08-22",
+      "time": "13:15",
+      "ts": 1724307300000,
+      "curr": "EUR",
+      "event": "French Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "42.1",
+      "forecast": "44.4",
+      "previous": "44.0"
+    },
+    {
+      "date": "2024-08-22",
+      "time": "13:30",
+      "ts": 1724308200000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "42.1",
+      "forecast": "43.4",
+      "previous": "43.2"
+    },
+    {
+      "date": "2024-08-22",
+      "time": "14:30",
+      "ts": 1724311800000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "52.5",
+      "forecast": "52.1",
+      "previous": "52.1"
+    },
+    {
+      "date": "2024-08-22",
+      "time": "18:30",
+      "ts": 1724326200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "232K",
+      "forecast": "232K",
+      "previous": "228K"
+    },
+    {
+      "date": "2024-08-22",
+      "time": "19:45",
+      "ts": 1724330700000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "48.0",
+      "forecast": "49.5",
+      "previous": "49.6"
+    },
+    {
+      "date": "2024-08-23",
+      "time": "02:30",
+      "ts": 1724355000000,
+      "curr": "CAD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "-0.3%",
+      "previous": "-0.8%"
+    },
+    {
+      "date": "2024-08-23",
+      "time": "06:33",
+      "ts": 1724369580000,
+      "curr": "JPY",
+      "event": "BOJ Gov Ueda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-08-23",
+      "time": "10:00",
+      "ts": 1724382000000,
+      "curr": "JPY",
+      "event": "BOJ Gov Ueda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-08-23",
+      "time": "18:30",
+      "ts": 1724412600000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "-0.2%",
+      "previous": "-1.2%"
+    },
+    {
+      "date": "2024-08-23",
+      "time": "20:00",
+      "ts": 1724418000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-08-23",
+      "time": "21:00",
+      "ts": 1724421600000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-08-24",
+      "time": "02:29",
+      "ts": 1724441399000,
+      "curr": "ALL",
+      "event": "Jackson Hole Symposium",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

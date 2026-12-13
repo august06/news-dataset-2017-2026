@@ -1,0 +1,208 @@
+{
+  "weekKey": "2023-W10",
+  "weekStart": "2023-03-06",
+  "weekEnd": "2023-03-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2023-03-06",
+      "time": "14:30",
+      "ts": 1678087800000,
+      "curr": "CHF",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2023-03-07",
+      "time": "03:30",
+      "ts": 1678134600000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-07",
+      "time": "10:30",
+      "ts": 1678159800000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "3.60%",
+      "forecast": "3.60%",
+      "previous": "3.35%"
+    },
+    {
+      "date": "2023-03-07",
+      "time": "22:00",
+      "ts": 1678201200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-08",
+      "time": "03:30",
+      "ts": 1678221000000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "4.50%",
+      "forecast": "4.50%",
+      "previous": "4.50%"
+    },
+    {
+      "date": "2023-03-08",
+      "time": "03:30",
+      "ts": 1678221000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-08",
+      "time": "03:30",
+      "ts": 1678221000000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "10.82M",
+      "forecast": "10.58M",
+      "previous": "11.23M"
+    },
+    {
+      "date": "2023-03-08",
+      "time": "04:55",
+      "ts": 1678226100000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-08",
+      "time": "20:15",
+      "ts": 1678281300000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "242K",
+      "forecast": "197K",
+      "previous": "119K"
+    },
+    {
+      "date": "2023-03-08",
+      "time": "22:00",
+      "ts": 1678287600000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-10",
+      "time": "03:30",
+      "ts": 1678393800000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.0%",
+      "forecast": "5.1%",
+      "previous": "5.0%"
+    },
+    {
+      "date": "2023-03-10",
+      "time": "03:30",
+      "ts": 1678393800000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.1%",
+      "previous": "-0.5%"
+    },
+    {
+      "date": "2023-03-10",
+      "time": "03:30",
+      "ts": 1678393800000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.6%",
+      "forecast": "3.4%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2023-03-10",
+      "time": "03:30",
+      "ts": 1678393800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2023-03-10",
+      "time": "03:30",
+      "ts": 1678393800000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "311K",
+      "forecast": "224K",
+      "previous": "504K"
+    },
+    {
+      "date": "2023-03-10",
+      "time": "09:31",
+      "ts": 1678415460000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-10",
+      "time": "13:30",
+      "ts": 1678429800000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-03-10",
+      "time": "20:30",
+      "ts": 1678455000000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "21.8K",
+      "forecast": "8.5K",
+      "previous": "150.0K"
+    }
+  ]
+}

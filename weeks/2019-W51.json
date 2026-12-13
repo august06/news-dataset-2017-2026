@@ -1,0 +1,241 @@
+{
+  "weekKey": "2019-W51",
+  "weekStart": "2019-12-16",
+  "weekEnd": "2019-12-22",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 21,
+  "events": [
+    {
+      "date": "2019-12-16",
+      "time": "03:30",
+      "ts": 1576441800000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "52.0",
+      "forecast": "52.1",
+      "previous": "51.7"
+    },
+    {
+      "date": "2019-12-16",
+      "time": "03:30",
+      "ts": 1576441800000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "49.0",
+      "forecast": "49.6",
+      "previous": "49.3"
+    },
+    {
+      "date": "2019-12-16",
+      "time": "15:15",
+      "ts": 1576484100000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "52.4",
+      "forecast": "52.1",
+      "previous": "52.2"
+    },
+    {
+      "date": "2019-12-16",
+      "time": "15:30",
+      "ts": 1576485000000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "43.4",
+      "forecast": "44.6",
+      "previous": "44.1"
+    },
+    {
+      "date": "2019-12-16",
+      "time": "16:30",
+      "ts": 1576488600000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "47.4",
+      "forecast": "49.1",
+      "previous": "48.9"
+    },
+    {
+      "date": "2019-12-16",
+      "time": "21:45",
+      "ts": 1576507500000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "52.5",
+      "forecast": "52.6",
+      "previous": "52.6"
+    },
+    {
+      "date": "2019-12-17",
+      "time": "00:00",
+      "ts": 1576515600000,
+      "curr": "GBP",
+      "event": "Bank Stress Test Results",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-17",
+      "time": "07:00",
+      "ts": 1576540800000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-13.2",
+      "forecast": "",
+      "previous": "-26.4"
+    },
+    {
+      "date": "2019-12-17",
+      "time": "07:30",
+      "ts": 1576542600000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-18",
+      "time": "16:30",
+      "ts": 1576661400000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.5%",
+      "forecast": "1.4%",
+      "previous": "1.5%"
+    },
+    {
+      "date": "2019-12-18",
+      "time": "20:30",
+      "ts": 1576675800000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.1%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2019-12-19",
+      "time": "03:30",
+      "ts": 1576701000000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.2%",
+      "forecast": "5.3%",
+      "previous": "5.3%"
+    },
+    {
+      "date": "2019-12-19",
+      "time": "03:30",
+      "ts": 1576701000000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-2-7",
+      "forecast": "0-2-7",
+      "previous": "0-2-7"
+    },
+    {
+      "date": "2019-12-19",
+      "time": "04:45",
+      "ts": 1576705500000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.5%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-12-19",
+      "time": "07:30",
+      "ts": 1576715400000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "39.9K",
+      "forecast": "14.5K",
+      "previous": "-24.8K"
+    },
+    {
+      "date": "2019-12-19",
+      "time": "09:45",
+      "ts": 1576723500000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-19",
+      "time": "16:30",
+      "ts": 1576747800000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.6%",
+      "forecast": "0.3%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2019-12-19",
+      "time": "19:00",
+      "ts": 1576756800000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-20",
+      "time": "16:30",
+      "ts": 1576834200000,
+      "curr": "GBP",
+      "event": "Current Account",
+      "impact": "High",
+      "actual": "-15.9B",
+      "forecast": "-15.7B",
+      "previous": "-24.2B"
+    },
+    {
+      "date": "2019-12-20",
+      "time": "20:30",
+      "ts": 1576848600000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.5%",
+      "forecast": "0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2019-12-20",
+      "time": "21:30",
+      "ts": 1576852200000,
+      "curr": "GBP",
+      "event": "Parliament Brexit Vote",
+      "impact": "High",
+      "actual": "Pass",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

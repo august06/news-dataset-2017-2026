@@ -1,0 +1,175 @@
+{
+  "weekKey": "2024-W08",
+  "weekStart": "2024-02-19",
+  "weekEnd": "2024-02-25",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2024-02-20",
+      "time": "03:30",
+      "ts": 1708374600000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "3.6%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2024-02-20",
+      "time": "03:30",
+      "ts": 1708374600000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.6%",
+      "previous": "3.7%"
+    },
+    {
+      "date": "2024-02-20",
+      "time": "07:30",
+      "ts": 1708389000000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-02-20",
+      "time": "20:30",
+      "ts": 1708435800000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.4%",
+      "previous": "-0.3%"
+    },
+    {
+      "date": "2024-02-21",
+      "time": "07:30",
+      "ts": 1708475400000,
+      "curr": "AUD",
+      "event": "Wage Price Index q/q",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.9%",
+      "previous": "1.3%"
+    },
+    {
+      "date": "2024-02-22",
+      "time": "02:00",
+      "ts": 1708542000000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-02-22",
+      "time": "03:30",
+      "ts": 1708547400000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "48.2",
+      "forecast": "48.0",
+      "previous": "47.7"
+    },
+    {
+      "date": "2024-02-22",
+      "time": "03:30",
+      "ts": 1708547400000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "48.0",
+      "forecast": "45.7",
+      "previous": "45.4"
+    },
+    {
+      "date": "2024-02-22",
+      "time": "03:30",
+      "ts": 1708547400000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "54.3",
+      "forecast": "54.2",
+      "previous": "54.3"
+    },
+    {
+      "date": "2024-02-22",
+      "time": "03:30",
+      "ts": 1708547400000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "51.3",
+      "forecast": "52.4",
+      "previous": "52.5"
+    },
+    {
+      "date": "2024-02-22",
+      "time": "03:30",
+      "ts": 1708547400000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "201K",
+      "forecast": "217K",
+      "previous": "213K"
+    },
+    {
+      "date": "2024-02-22",
+      "time": "15:15",
+      "ts": 1708589700000,
+      "curr": "EUR",
+      "event": "French Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "46.8",
+      "forecast": "43.5",
+      "previous": "43.1"
+    },
+    {
+      "date": "2024-02-22",
+      "time": "15:30",
+      "ts": 1708590600000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "42.3",
+      "forecast": "46.1",
+      "previous": "45.5"
+    },
+    {
+      "date": "2024-02-22",
+      "time": "16:30",
+      "ts": 1708594200000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "47.1",
+      "forecast": "47.5",
+      "previous": "47.0"
+    },
+    {
+      "date": "2024-02-22",
+      "time": "21:45",
+      "ts": 1708613100000,
+      "curr": "USD",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "51.5",
+      "forecast": "50.5",
+      "previous": "50.7"
+    }
+  ]
+}

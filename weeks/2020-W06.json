@@ -1,0 +1,252 @@
+{
+  "weekKey": "2020-W06",
+  "weekStart": "2020-02-03",
+  "weekEnd": "2020-02-09",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2020-02-03",
+      "time": "08:45",
+      "ts": 1580694300000,
+      "curr": "CNY",
+      "event": "Caixin Manufacturing PMI",
+      "impact": "High",
+      "actual": "51.1",
+      "forecast": "51.0",
+      "previous": "51.5"
+    },
+    {
+      "date": "2020-02-03",
+      "time": "22:00",
+      "ts": 1580742000000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.9",
+      "forecast": "48.5",
+      "previous": "47.2"
+    },
+    {
+      "date": "2020-02-04",
+      "time": "03:30",
+      "ts": 1580761800000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-04",
+      "time": "10:30",
+      "ts": 1580787000000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "0.75%",
+      "forecast": "0.75%",
+      "previous": "0.75%"
+    },
+    {
+      "date": "2020-02-05",
+      "time": "03:30",
+      "ts": 1580848200000,
+      "curr": "NZD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.0%",
+      "forecast": "4.2%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "2020-02-05",
+      "time": "04:45",
+      "ts": 1580852700000,
+      "curr": "NZD",
+      "event": "Employment Change q/q",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2020-02-05",
+      "time": "08:30",
+      "ts": 1580866200000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-05",
+      "time": "09:00",
+      "ts": 1580868000000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-05",
+      "time": "19:15",
+      "ts": 1580904900000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-05",
+      "time": "20:15",
+      "ts": 1580908500000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "291K",
+      "forecast": "157K",
+      "previous": "199K"
+    },
+    {
+      "date": "2020-02-05",
+      "time": "22:00",
+      "ts": 1580914800000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "55.5",
+      "forecast": "55.1",
+      "previous": "55.0"
+    },
+    {
+      "date": "2020-02-06",
+      "time": "03:30",
+      "ts": 1580934600000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.5%",
+      "forecast": "-0.2%",
+      "previous": "1.0%"
+    },
+    {
+      "date": "2020-02-06",
+      "time": "07:30",
+      "ts": 1580949000000,
+      "curr": "AUD",
+      "event": "Goods Trade Balance",
+      "impact": "High",
+      "actual": "5.22B",
+      "forecast": "5.65B",
+      "previous": "5.52B"
+    },
+    {
+      "date": "2020-02-06",
+      "time": "15:00",
+      "ts": 1580976000000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-07",
+      "time": "03:30",
+      "ts": 1581021000000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.5%",
+      "forecast": "5.7%",
+      "previous": "5.6%"
+    },
+    {
+      "date": "2020-02-07",
+      "time": "03:30",
+      "ts": 1581021000000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2020-02-07",
+      "time": "03:30",
+      "ts": 1581021000000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.6%",
+      "forecast": "3.5%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2020-02-07",
+      "time": "03:30",
+      "ts": 1581021000000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "225K",
+      "forecast": "163K",
+      "previous": "147K"
+    },
+    {
+      "date": "2020-02-07",
+      "time": "05:30",
+      "ts": 1581028200000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-07",
+      "time": "07:30",
+      "ts": 1581035400000,
+      "curr": "AUD",
+      "event": "RBA Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-02-07",
+      "time": "09:00",
+      "ts": 1581040800000,
+      "curr": "NZD",
+      "event": "Inflation Expectations q/q",
+      "impact": "High",
+      "actual": "1.93%",
+      "forecast": "",
+      "previous": "1.80%"
+    },
+    {
+      "date": "2020-02-07",
+      "time": "20:30",
+      "ts": 1581082200000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "34.5K",
+      "forecast": "16.3K",
+      "previous": "35.2K"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "weekKey": "2019-W29",
+  "weekStart": "2019-07-15",
+  "weekEnd": "2019-07-21",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2019-07-15",
+      "time": "08:58",
+      "ts": 1563155880000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "6.2%",
+      "forecast": "6.2%",
+      "previous": "6.4%"
+    },
+    {
+      "date": "2019-07-16",
+      "time": "02:30",
+      "ts": 1563219000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-07-16",
+      "time": "02:30",
+      "ts": 1563219000000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-07-16",
+      "time": "05:45",
+      "ts": 1563230700000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.6%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-07-16",
+      "time": "08:30",
+      "ts": 1563240600000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-16",
+      "time": "15:30",
+      "ts": 1563265800000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.1%",
+      "previous": "3.2%"
+    },
+    {
+      "date": "2019-07-16",
+      "time": "19:00",
+      "ts": 1563278400000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-17",
+      "time": "00:00",
+      "ts": 1563296400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-17",
+      "time": "01:40",
+      "ts": 1563302400000,
+      "curr": "USD",
+      "event": "FOMC Member Evans Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-17",
+      "time": "15:30",
+      "ts": 1563352200000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.0%",
+      "forecast": "2.0%",
+      "previous": "2.0%"
+    },
+    {
+      "date": "2019-07-17",
+      "time": "19:30",
+      "ts": 1563366600000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "-0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-07-18",
+      "time": "02:29",
+      "ts": 1563391799000,
+      "curr": "ALL",
+      "event": "G7 Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-18",
+      "time": "02:30",
+      "ts": 1563391800000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.2%",
+      "forecast": "5.2%",
+      "previous": "5.2%"
+    },
+    {
+      "date": "2019-07-18",
+      "time": "08:30",
+      "ts": 1563413400000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "0.5K",
+      "forecast": "9.1K",
+      "previous": "45.3K"
+    },
+    {
+      "date": "2019-07-18",
+      "time": "15:30",
+      "ts": 1563438600000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "-0.3%",
+      "previous": "-0.6%"
+    },
+    {
+      "date": "2019-07-19",
+      "time": "02:29",
+      "ts": 1563478199000,
+      "curr": "ALL",
+      "event": "G7 Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-19",
+      "time": "19:30",
+      "ts": 1563539400000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "0.3%",
+      "previous": "0.0%"
+    }
+  ]
+}

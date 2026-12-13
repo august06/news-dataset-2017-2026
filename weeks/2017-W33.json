@@ -1,0 +1,186 @@
+{
+  "weekKey": "2017-W33",
+  "weekStart": "2017-08-14",
+  "weekEnd": "2017-08-20",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 16,
+  "events": [
+    {
+      "date": "2017-08-14",
+      "time": "05:45",
+      "ts": 1502664300000,
+      "curr": "NZD",
+      "event": "Retail Sales q/q",
+      "impact": "High",
+      "actual": "2.0%",
+      "forecast": "0.7%",
+      "previous": "1.6%"
+    },
+    {
+      "date": "2017-08-14",
+      "time": "09:00",
+      "ts": 1502676000000,
+      "curr": "CNY",
+      "event": "Industrial Production y/y",
+      "impact": "High",
+      "actual": "6.4%",
+      "forecast": "7.1%",
+      "previous": "7.6%"
+    },
+    {
+      "date": "2017-08-15",
+      "time": "02:30",
+      "ts": 1502739000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2017-08-15",
+      "time": "08:30",
+      "ts": 1502760600000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-08-15",
+      "time": "15:30",
+      "ts": 1502785800000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "2.7%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2017-08-15",
+      "time": "19:30",
+      "ts": 1502800200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2017-08-16",
+      "time": "02:30",
+      "ts": 1502825400000,
+      "curr": "USD",
+      "event": "Building Permits",
+      "impact": "High",
+      "actual": "1.22M",
+      "forecast": "1.25M",
+      "previous": "1.28M"
+    },
+    {
+      "date": "2017-08-16",
+      "time": "15:30",
+      "ts": 1502872200000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "1.8%",
+      "previous": "1.9%"
+    },
+    {
+      "date": "2017-08-16",
+      "time": "21:30",
+      "ts": 1502893800000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-8.9M",
+      "forecast": "-3.0M",
+      "previous": "-6.5M"
+    },
+    {
+      "date": "2017-08-17",
+      "time": "01:00",
+      "ts": 1502906400000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-08-17",
+      "time": "02:30",
+      "ts": 1502911800000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.6%",
+      "forecast": "5.6%",
+      "previous": "5.7%"
+    },
+    {
+      "date": "2017-08-17",
+      "time": "02:30",
+      "ts": 1502911800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "232K",
+      "forecast": "240K",
+      "previous": "244K"
+    },
+    {
+      "date": "2017-08-17",
+      "time": "05:45",
+      "ts": 1502923500000,
+      "curr": "NZD",
+      "event": "PPI Input q/q",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "0.9%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2017-08-17",
+      "time": "08:30",
+      "ts": 1502933400000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "27.9K",
+      "forecast": "19.8K",
+      "previous": "20.0K"
+    },
+    {
+      "date": "2017-08-17",
+      "time": "15:30",
+      "ts": 1502958600000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2017-08-18",
+      "time": "19:30",
+      "ts": 1503059400000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.0%",
+      "previous": "-0.1%"
+    }
+  ]
+}

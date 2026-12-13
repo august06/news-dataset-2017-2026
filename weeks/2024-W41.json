@@ -1,0 +1,142 @@
+{
+  "weekKey": "2024-W41",
+  "weekStart": "2024-10-07",
+  "weekEnd": "2024-10-13",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 12,
+  "events": [
+    {
+      "date": "2024-10-09",
+      "time": "03:30",
+      "ts": 1728419400000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-10-09",
+      "time": "08:00",
+      "ts": 1728435600000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "4.75%",
+      "forecast": "4.75%",
+      "previous": "5.25%"
+    },
+    {
+      "date": "2024-10-10",
+      "time": "01:00",
+      "ts": 1728496800000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-10-10",
+      "time": "03:30",
+      "ts": 1728505800000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "258K",
+      "forecast": "231K",
+      "previous": "225K"
+    },
+    {
+      "date": "2024-10-10",
+      "time": "03:30",
+      "ts": 1728505800000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.1%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-10-10",
+      "time": "03:30",
+      "ts": 1728505800000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.3%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "2024-10-10",
+      "time": "19:30",
+      "ts": 1728563400000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-10-11",
+      "time": "03:30",
+      "ts": 1728592200000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.5%",
+      "forecast": "6.7%",
+      "previous": "6.6%"
+    },
+    {
+      "date": "2024-10-11",
+      "time": "03:30",
+      "ts": 1728592200000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2024-10-11",
+      "time": "03:30",
+      "ts": 1728592200000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.1%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-10-11",
+      "time": "03:30",
+      "ts": 1728592200000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2024-10-11",
+      "time": "19:30",
+      "ts": 1728649800000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "46.7K",
+      "forecast": "29.8K",
+      "previous": "22.1K"
+    }
+  ]
+}

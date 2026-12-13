@@ -1,0 +1,263 @@
+{
+  "weekKey": "2026-W50",
+  "weekStart": "2026-12-07",
+  "weekEnd": "2026-12-13",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 23,
+  "events": [
+    {
+      "date": "2026-12-07",
+      "time": "20:30",
+      "ts": 1796650200000,
+      "curr": "EUR",
+      "event": "ECB President-Designate Hernandez de Cos Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-08",
+      "time": "10:30",
+      "ts": 1796700600000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "",
+      "forecast": "4.85%",
+      "previous": "4.85%"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "10:30",
+      "ts": 1796700600000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-08",
+      "time": "11:30",
+      "ts": 1796704200000,
+      "curr": "AUD",
+      "event": "RBA Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-09",
+      "time": "08:00",
+      "ts": 1796778000000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "",
+      "forecast": "3.00%",
+      "previous": "2.75%"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "08:00",
+      "ts": 1796778000000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-09",
+      "time": "08:00",
+      "ts": 1796778000000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-09",
+      "time": "09:00",
+      "ts": 1796781600000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:45",
+      "ts": 1796827500000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:45",
+      "ts": 1796827500000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "",
+      "forecast": "2.75%",
+      "previous": "2.50%"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "22:30",
+      "ts": 1796830200000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-10",
+      "time": "02:00",
+      "ts": 1796842800000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "",
+      "forecast": "4.25%",
+      "previous": "4.00%"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "02:00",
+      "ts": 1796842800000,
+      "curr": "USD",
+      "event": "FOMC Economic Projections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-10",
+      "time": "02:00",
+      "ts": 1796842800000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-10",
+      "time": "02:30",
+      "ts": 1796844600000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-10",
+      "time": "15:30",
+      "ts": 1796891400000,
+      "curr": "CHF",
+      "event": "SNB Monetary Policy Assessment",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-10",
+      "time": "15:30",
+      "ts": 1796891400000,
+      "curr": "CHF",
+      "event": "SNB Policy Rate",
+      "impact": "High",
+      "actual": "",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "16:00",
+      "ts": 1796893200000,
+      "curr": "CHF",
+      "event": "SNB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-12-10",
+      "time": "20:30",
+      "ts": 1796909400000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "20:30",
+      "ts": 1796909400000,
+      "curr": "USD",
+      "event": "Core CPI y/y",
+      "impact": "High",
+      "actual": "",
+      "forecast": "2.9%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "20:30",
+      "ts": 1796909400000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "",
+      "forecast": "-0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "20:30",
+      "ts": 1796909400000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "",
+      "forecast": "3.7%",
+      "previous": "3.7%"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "14:00",
+      "ts": 1796972400000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "",
+      "forecast": "0.1%",
+      "previous": "0.2%"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "weekKey": "2018-W02",
+  "weekStart": "2018-01-08",
+  "weekEnd": "2018-01-14",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2018-01-08",
+      "time": "22:30",
+      "ts": 1515425400000,
+      "curr": "CAD",
+      "event": "BOC Business Outlook Survey",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-01-10",
+      "time": "16:30",
+      "ts": 1515576600000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2018-01-10",
+      "time": "22:30",
+      "ts": 1515598200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-4.9M",
+      "forecast": "-3.9M",
+      "previous": "-7.4M"
+    },
+    {
+      "date": "2018-01-11",
+      "time": "03:30",
+      "ts": 1515616200000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.2%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2018-01-11",
+      "time": "07:30",
+      "ts": 1515630600000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "1.2%",
+      "forecast": "0.4%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2018-01-12",
+      "time": "03:30",
+      "ts": 1515702600000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "1.3%"
+    },
+    {
+      "date": "2018-01-12",
+      "time": "03:30",
+      "ts": 1515702600000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2018-01-12",
+      "time": "03:30",
+      "ts": 1515702600000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "2.1%",
+      "previous": "2.2%"
+    },
+    {
+      "date": "2018-01-12",
+      "time": "03:30",
+      "ts": 1515702600000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2018-01-12",
+      "time": "20:30",
+      "ts": 1515763800000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    }
+  ]
+}

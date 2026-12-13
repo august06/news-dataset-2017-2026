@@ -1,0 +1,153 @@
+{
+  "weekKey": "2019-W05",
+  "weekStart": "2019-01-28",
+  "weekEnd": "2019-02-03",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2019-01-28",
+      "time": "03:30",
+      "ts": 1548621000000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-28",
+      "time": "21:30",
+      "ts": 1548685800000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-29",
+      "time": "22:00",
+      "ts": 1548774000000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "120.2",
+      "forecast": "125.0",
+      "previous": "126.6"
+    },
+    {
+      "date": "2019-01-30",
+      "time": "03:30",
+      "ts": 1548793800000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-01-30",
+      "time": "03:30",
+      "ts": 1548793800000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-30",
+      "time": "07:30",
+      "ts": 1548808200000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-01-31",
+      "time": "02:00",
+      "ts": 1548874800000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "2.50%",
+      "forecast": "2.50%",
+      "previous": "2.50%"
+    },
+    {
+      "date": "2019-01-31",
+      "time": "02:30",
+      "ts": 1548876600000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-31",
+      "time": "20:30",
+      "ts": 1548941400000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.1%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2019-02-01",
+      "time": "03:30",
+      "ts": 1548966600000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "304K",
+      "forecast": "165K",
+      "previous": "222K"
+    },
+    {
+      "date": "2019-02-01",
+      "time": "03:30",
+      "ts": 1548966600000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.0%",
+      "forecast": "3.9%",
+      "previous": "3.9%"
+    },
+    {
+      "date": "2019-02-01",
+      "time": "20:30",
+      "ts": 1549027800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-02-01",
+      "time": "22:00",
+      "ts": 1549033200000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "56.6",
+      "forecast": "54.1",
+      "previous": "54.1"
+    }
+  ]
+}

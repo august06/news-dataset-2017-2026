@@ -1,0 +1,197 @@
+{
+  "weekKey": "2017-W26",
+  "weekStart": "2017-06-26",
+  "weekEnd": "2017-07-02",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2017-06-26",
+      "time": "19:30",
+      "ts": 1498480200000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.4%",
+      "previous": "-0.5%"
+    },
+    {
+      "date": "2017-06-27",
+      "time": "01:45",
+      "ts": 1498502700000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-06-27",
+      "time": "15:00",
+      "ts": 1498550400000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-06-27",
+      "time": "16:30",
+      "ts": 1498555800000,
+      "curr": "GBP",
+      "event": "BOE Financial Stability Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-06-27",
+      "time": "17:00",
+      "ts": 1498557600000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-06-27",
+      "time": "21:00",
+      "ts": 1498572000000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "118.9",
+      "forecast": "116.1",
+      "previous": "117.6"
+    },
+    {
+      "date": "2017-06-28",
+      "time": "00:00",
+      "ts": 1498582800000,
+      "curr": "USD",
+      "event": "Fed Chair Yellen Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-06-28",
+      "time": "02:30",
+      "ts": 1498591800000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-06-28",
+      "time": "02:30",
+      "ts": 1498591800000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-06-28",
+      "time": "02:30",
+      "ts": 1498591800000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-06-28",
+      "time": "20:30",
+      "ts": 1498656600000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-06-28",
+      "time": "21:30",
+      "ts": 1498660200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "0.1M",
+      "forecast": "-2.1M",
+      "previous": "-2.5M"
+    },
+    {
+      "date": "2017-06-29",
+      "time": "02:30",
+      "ts": 1498678200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "244K",
+      "forecast": "241K",
+      "previous": "242K"
+    },
+    {
+      "date": "2017-06-29",
+      "time": "19:30",
+      "ts": 1498739400000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "1.2%",
+      "previous": "1.2%"
+    },
+    {
+      "date": "2017-06-30",
+      "time": "15:30",
+      "ts": 1498811400000,
+      "curr": "GBP",
+      "event": "Current Account",
+      "impact": "High",
+      "actual": "-16.9B",
+      "forecast": "-17.2B",
+      "previous": "-12.1B"
+    },
+    {
+      "date": "2017-06-30",
+      "time": "19:30",
+      "ts": 1498825800000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2017-06-30",
+      "time": "21:30",
+      "ts": 1498833000000,
+      "curr": "CAD",
+      "event": "BOC Business Outlook Survey",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

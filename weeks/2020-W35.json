@@ -1,0 +1,65 @@
+{
+  "weekKey": "2020-W35",
+  "weekStart": "2020-08-24",
+  "weekEnd": "2020-08-30",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 5,
+  "events": [
+    {
+      "date": "2020-08-27",
+      "time": "20:10",
+      "ts": 1598533800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-08-27",
+      "time": "22:15",
+      "ts": 1598541300000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-08-28",
+      "time": "02:29",
+      "ts": 1598556599000,
+      "curr": "ALL",
+      "event": "Jackson Hole Symposium",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-08-28",
+      "time": "20:05",
+      "ts": 1598619900000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-08-29",
+      "time": "02:29",
+      "ts": 1598642999000,
+      "curr": "ALL",
+      "event": "Jackson Hole Symposium",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

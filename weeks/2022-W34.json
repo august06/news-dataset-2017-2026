@@ -1,0 +1,142 @@
+{
+  "weekKey": "2022-W34",
+  "weekStart": "2022-08-22",
+  "weekEnd": "2022-08-28",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 12,
+  "events": [
+    {
+      "date": "2022-08-23",
+      "time": "02:30",
+      "ts": 1661196600000,
+      "curr": "EUR",
+      "event": "German Flash Services PMI",
+      "impact": "High",
+      "actual": "48.2",
+      "forecast": "49.0",
+      "previous": "49.7"
+    },
+    {
+      "date": "2022-08-23",
+      "time": "02:30",
+      "ts": 1661196600000,
+      "curr": "GBP",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "52.5",
+      "forecast": "51.5",
+      "previous": "52.6"
+    },
+    {
+      "date": "2022-08-23",
+      "time": "14:15",
+      "ts": 1661238900000,
+      "curr": "EUR",
+      "event": "French Flash Services PMI",
+      "impact": "High",
+      "actual": "51.0",
+      "forecast": "52.9",
+      "previous": "53.2"
+    },
+    {
+      "date": "2022-08-23",
+      "time": "14:30",
+      "ts": 1661239800000,
+      "curr": "EUR",
+      "event": "German Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.8",
+      "forecast": "48.0",
+      "previous": "49.3"
+    },
+    {
+      "date": "2022-08-23",
+      "time": "15:30",
+      "ts": 1661243400000,
+      "curr": "GBP",
+      "event": "Flash Manufacturing PMI",
+      "impact": "High",
+      "actual": "46.0",
+      "forecast": "51.0",
+      "previous": "52.1"
+    },
+    {
+      "date": "2022-08-23",
+      "time": "20:45",
+      "ts": 1661262300000,
+      "curr": "USD",
+      "event": "Flash Services PMI",
+      "impact": "High",
+      "actual": "44.1",
+      "forecast": "49.8",
+      "previous": "47.3"
+    },
+    {
+      "date": "2022-08-25",
+      "time": "19:30",
+      "ts": 1661430600000,
+      "curr": "USD",
+      "event": "Prelim GDP q/q",
+      "impact": "High",
+      "actual": "-0.6%",
+      "forecast": "-0.7%",
+      "previous": "-0.9%"
+    },
+    {
+      "date": "2022-08-26",
+      "time": "02:29",
+      "ts": 1661455799000,
+      "curr": "ALL",
+      "event": "Jackson Hole Symposium",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-08-26",
+      "time": "05:30",
+      "ts": 1661466600000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-08-26",
+      "time": "19:30",
+      "ts": 1661517000000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2022-08-26",
+      "time": "21:00",
+      "ts": 1661522400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-08-27",
+      "time": "02:29",
+      "ts": 1661542199000,
+      "curr": "ALL",
+      "event": "Jackson Hole Symposium",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

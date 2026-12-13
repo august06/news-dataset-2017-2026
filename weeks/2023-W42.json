@@ -1,0 +1,197 @@
+{
+  "weekKey": "2023-W42",
+  "weekStart": "2023-10-16",
+  "weekEnd": "2023-10-22",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2023-10-16",
+      "time": "03:30",
+      "ts": 1697401800000,
+      "curr": "USD",
+      "event": "Empire State Manufacturing Index",
+      "impact": "High",
+      "actual": "-4.6",
+      "forecast": "-6.4",
+      "previous": "1.9"
+    },
+    {
+      "date": "2023-10-17",
+      "time": "03:30",
+      "ts": 1697488200000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "3.8%",
+      "forecast": "4.0%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "2023-10-17",
+      "time": "03:30",
+      "ts": 1697488200000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.8%",
+      "previous": "3.9%"
+    },
+    {
+      "date": "2023-10-17",
+      "time": "03:30",
+      "ts": 1697488200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.2%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2023-10-17",
+      "time": "03:30",
+      "ts": 1697488200000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.3%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2023-10-17",
+      "time": "04:45",
+      "ts": 1697492700000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "1.8%",
+      "forecast": "1.9%",
+      "previous": "1.1%"
+    },
+    {
+      "date": "2023-10-17",
+      "time": "07:30",
+      "ts": 1697502600000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-10-17",
+      "time": "13:00",
+      "ts": 1697522400000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "8.1%",
+      "forecast": "8.3%",
+      "previous": "8.5%"
+    },
+    {
+      "date": "2023-10-17",
+      "time": "19:30",
+      "ts": 1697545800000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2023-10-18",
+      "time": "05:35",
+      "ts": 1697582100000,
+      "curr": "AUD",
+      "event": "RBA Gov Bullock Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-10-18",
+      "time": "09:00",
+      "ts": 1697594400000,
+      "curr": "CNY",
+      "event": "Industrial Production y/y",
+      "impact": "High",
+      "actual": "4.5%",
+      "forecast": "4.4%",
+      "previous": "4.5%"
+    },
+    {
+      "date": "2023-10-18",
+      "time": "13:00",
+      "ts": 1697608800000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "6.7%",
+      "forecast": "6.6%",
+      "previous": "6.7%"
+    },
+    {
+      "date": "2023-10-19",
+      "time": "03:30",
+      "ts": 1697661000000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.6%",
+      "forecast": "3.7%",
+      "previous": "3.7%"
+    },
+    {
+      "date": "2023-10-19",
+      "time": "03:30",
+      "ts": 1697661000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "198K",
+      "forecast": "210K",
+      "previous": "211K"
+    },
+    {
+      "date": "2023-10-19",
+      "time": "07:30",
+      "ts": 1697675400000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "6.7K",
+      "forecast": "20.6K",
+      "previous": "63.3K"
+    },
+    {
+      "date": "2023-10-19",
+      "time": "23:00",
+      "ts": 1697731200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-10-20",
+      "time": "03:30",
+      "ts": 1697747400000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.9%",
+      "forecast": "-0.3%",
+      "previous": "0.4%"
+    }
+  ]
+}

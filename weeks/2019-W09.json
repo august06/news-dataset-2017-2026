@@ -1,0 +1,164 @@
+{
+  "weekKey": "2019-W09",
+  "weekStart": "2019-02-25",
+  "weekEnd": "2019-03-03",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2019-02-25",
+      "time": "04:45",
+      "ts": 1551044700000,
+      "curr": "NZD",
+      "event": "Retail Sales q/q",
+      "impact": "High",
+      "actual": "1.7%",
+      "forecast": "0.5%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2019-02-25",
+      "time": "17:00",
+      "ts": 1551088800000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-02-26",
+      "time": "17:00",
+      "ts": 1551175200000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-02-26",
+      "time": "21:45",
+      "ts": 1551192300000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-02-26",
+      "time": "22:00",
+      "ts": 1551193200000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "131.4",
+      "forecast": "124.8",
+      "previous": "121.7"
+    },
+    {
+      "date": "2019-02-27",
+      "time": "20:30",
+      "ts": 1551274200000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2019-02-27",
+      "time": "22:00",
+      "ts": 1551279600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-02-28",
+      "time": "03:30",
+      "ts": 1551299400000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "2.2%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2019-02-28",
+      "time": "07:00",
+      "ts": 1551312000000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-30.9",
+      "forecast": "",
+      "previous": "-24.1"
+    },
+    {
+      "date": "2019-02-28",
+      "time": "07:30",
+      "ts": 1551313800000,
+      "curr": "AUD",
+      "event": "Private Capital Expenditure q/q",
+      "impact": "High",
+      "actual": "2.0%",
+      "forecast": "0.8%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2019-03-01",
+      "time": "08:15",
+      "ts": 1551402900000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-03-01",
+      "time": "08:45",
+      "ts": 1551404700000,
+      "curr": "CNY",
+      "event": "Caixin Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.9",
+      "forecast": "48.5",
+      "previous": "48.3"
+    },
+    {
+      "date": "2019-03-01",
+      "time": "20:30",
+      "ts": 1551447000000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.0%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2019-03-01",
+      "time": "22:00",
+      "ts": 1551452400000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "54.2",
+      "forecast": "55.6",
+      "previous": "56.6"
+    }
+  ]
+}

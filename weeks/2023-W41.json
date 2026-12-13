@@ -1,0 +1,153 @@
+{
+  "weekKey": "2023-W41",
+  "weekStart": "2023-10-09",
+  "weekEnd": "2023-10-15",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2023-10-11",
+      "time": "03:30",
+      "ts": 1696969800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.3%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2023-10-11",
+      "time": "03:30",
+      "ts": 1696969800000,
+      "curr": "USD",
+      "event": "Core PPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2023-10-12",
+      "time": "01:00",
+      "ts": 1697047200000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-10-12",
+      "time": "03:30",
+      "ts": 1697056200000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2023-10-12",
+      "time": "03:30",
+      "ts": 1697056200000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.6%",
+      "previous": "3.7%"
+    },
+    {
+      "date": "2023-10-12",
+      "time": "03:30",
+      "ts": 1697056200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "209K",
+      "forecast": "211K",
+      "previous": "209K"
+    },
+    {
+      "date": "2023-10-12",
+      "time": "13:00",
+      "ts": 1697090400000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "-0.6%"
+    },
+    {
+      "date": "2023-10-12",
+      "time": "19:30",
+      "ts": 1697113800000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2023-10-13",
+      "time": "08:30",
+      "ts": 1697160600000,
+      "curr": "CNY",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2023-10-13",
+      "time": "15:00",
+      "ts": 1697184000000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-10-13",
+      "time": "21:00",
+      "ts": 1697205600000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "63.0",
+      "forecast": "67.2",
+      "previous": "68.1"
+    },
+    {
+      "date": "2023-10-14",
+      "time": "22:00",
+      "ts": 1697295600000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-10-15",
+      "time": "03:29",
+      "ts": 1697315399000,
+      "curr": "NZD",
+      "event": "Parliamentary Elections",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

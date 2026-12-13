@@ -1,0 +1,175 @@
+{
+  "weekKey": "2019-W26",
+  "weekStart": "2019-06-24",
+  "weekEnd": "2019-06-30",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2019-06-24",
+      "time": "06:30",
+      "ts": 1561332600000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-06-25",
+      "time": "21:00",
+      "ts": 1561471200000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "121.5",
+      "forecast": "132.0",
+      "previous": "131.3"
+    },
+    {
+      "date": "2019-06-26",
+      "time": "00:00",
+      "ts": 1561482000000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-06-26",
+      "time": "02:30",
+      "ts": 1561491000000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-06-26",
+      "time": "09:00",
+      "ts": 1561514400000,
+      "curr": "NZD",
+      "event": "Official Cash Rate",
+      "impact": "High",
+      "actual": "1.50%",
+      "forecast": "1.50%",
+      "previous": "1.50%"
+    },
+    {
+      "date": "2019-06-26",
+      "time": "16:15",
+      "ts": 1561540500000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-06-26",
+      "time": "19:30",
+      "ts": 1561552200000,
+      "curr": "USD",
+      "event": "Core Durable Goods Orders m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.1%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2019-06-27",
+      "time": "08:00",
+      "ts": 1561597200000,
+      "curr": "NZD",
+      "event": "ANZ Business Confidence",
+      "impact": "High",
+      "actual": "-38.1",
+      "forecast": "",
+      "previous": "-32.0"
+    },
+    {
+      "date": "2019-06-27",
+      "time": "19:30",
+      "ts": 1561638600000,
+      "curr": "USD",
+      "event": "Final GDP q/q",
+      "impact": "High",
+      "actual": "3.1%",
+      "forecast": "3.1%",
+      "previous": "3.1%"
+    },
+    {
+      "date": "2019-06-28",
+      "time": "15:30",
+      "ts": 1561710600000,
+      "curr": "GBP",
+      "event": "Current Account",
+      "impact": "High",
+      "actual": "-30.0B",
+      "forecast": "-32.0B",
+      "previous": "-23.7B"
+    },
+    {
+      "date": "2019-06-28",
+      "time": "19:30",
+      "ts": 1561725000000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2019-06-28",
+      "time": "21:30",
+      "ts": 1561732200000,
+      "curr": "CAD",
+      "event": "BOC Business Outlook Survey",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-06-29",
+      "time": "02:29",
+      "ts": 1561750199000,
+      "curr": "ALL",
+      "event": "G20 Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-06-30",
+      "time": "02:29",
+      "ts": 1561836599000,
+      "curr": "ALL",
+      "event": "G20 Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-06-30",
+      "time": "08:00",
+      "ts": 1561856400000,
+      "curr": "CNY",
+      "event": "Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.4",
+      "forecast": "49.5",
+      "previous": "49.4"
+    }
+  ]
+}

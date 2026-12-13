@@ -1,0 +1,109 @@
+{
+  "weekKey": "2022-W35",
+  "weekStart": "2022-08-29",
+  "weekEnd": "2022-09-04",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 9,
+  "events": [
+    {
+      "date": "2022-08-30",
+      "time": "02:30",
+      "ts": 1661801400000,
+      "curr": "USD",
+      "event": "JOLTS Job Openings",
+      "impact": "High",
+      "actual": "11.24M",
+      "forecast": "10.37M",
+      "previous": "11.04M"
+    },
+    {
+      "date": "2022-08-30",
+      "time": "21:00",
+      "ts": 1661868000000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "103.2",
+      "forecast": "97.6",
+      "previous": "95.3"
+    },
+    {
+      "date": "2022-08-31",
+      "time": "02:29",
+      "ts": 1661887799000,
+      "curr": "EUR",
+      "event": "German Prelim CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2022-08-31",
+      "time": "19:15",
+      "ts": 1661948100000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "132K",
+      "forecast": "300K",
+      "previous": "128K"
+    },
+    {
+      "date": "2022-09-01",
+      "time": "02:30",
+      "ts": 1661974200000,
+      "curr": "CHF",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2022-09-01",
+      "time": "21:00",
+      "ts": 1662040800000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "52.8",
+      "forecast": "52.1",
+      "previous": "52.8"
+    },
+    {
+      "date": "2022-09-02",
+      "time": "02:30",
+      "ts": 1662060600000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.5%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2022-09-02",
+      "time": "02:30",
+      "ts": 1662060600000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "315K",
+      "forecast": "295K",
+      "previous": "526K"
+    },
+    {
+      "date": "2022-09-02",
+      "time": "02:30",
+      "ts": 1662060600000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "0.5%"
+    }
+  ]
+}

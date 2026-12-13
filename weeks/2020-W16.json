@@ -1,0 +1,230 @@
+{
+  "weekKey": "2020-W16",
+  "weekStart": "2020-04-13",
+  "weekEnd": "2020-04-19",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2020-04-13",
+      "time": "02:29",
+      "ts": 1586719799000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-14",
+      "time": "04:49",
+      "ts": 1586814540000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-14",
+      "time": "10:49",
+      "ts": 1586836140000,
+      "curr": "CNY",
+      "event": "Trade Balance",
+      "impact": "High",
+      "actual": "139B",
+      "forecast": "175B",
+      "previous": "-43B"
+    },
+    {
+      "date": "2020-04-15",
+      "time": "02:29",
+      "ts": 1586892599000,
+      "curr": "ALL",
+      "event": "G7 Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-15",
+      "time": "02:30",
+      "ts": 1586892600000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "0.25%",
+      "forecast": "0.25%",
+      "previous": "0.25%"
+    },
+    {
+      "date": "2020-04-15",
+      "time": "02:30",
+      "ts": 1586892600000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-15",
+      "time": "02:30",
+      "ts": 1586892600000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-8.7%",
+      "forecast": "-8.0%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2020-04-15",
+      "time": "05:15",
+      "ts": 1586902500000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-15",
+      "time": "19:30",
+      "ts": 1586953800000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-4.5%",
+      "forecast": "-4.9%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2020-04-15",
+      "time": "21:00",
+      "ts": 1586959200000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-15",
+      "time": "21:30",
+      "ts": 1586961000000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-16",
+      "time": "02:30",
+      "ts": 1586979000000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.2%",
+      "forecast": "5.4%",
+      "previous": "5.1%"
+    },
+    {
+      "date": "2020-04-16",
+      "time": "02:30",
+      "ts": 1586979000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "5245K",
+      "forecast": "5350K",
+      "previous": "6615K"
+    },
+    {
+      "date": "2020-04-16",
+      "time": "04:50",
+      "ts": 1586987400000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-16",
+      "time": "08:30",
+      "ts": 1587000600000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "5.9K",
+      "forecast": "-33.0K",
+      "previous": "25.6K"
+    },
+    {
+      "date": "2020-04-17",
+      "time": "03:00",
+      "ts": 1587067200000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-17",
+      "time": "05:08",
+      "ts": 1587074880000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-17",
+      "time": "09:00",
+      "ts": 1587088800000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "-6.8%",
+      "forecast": "-6.2%",
+      "previous": "6.0%"
+    },
+    {
+      "date": "2020-04-18",
+      "time": "05:00",
+      "ts": 1587160800000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-04-19",
+      "time": "05:00",
+      "ts": 1587247200000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

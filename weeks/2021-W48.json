@@ -1,0 +1,208 @@
+{
+  "weekKey": "2021-W48",
+  "weekStart": "2021-11-29",
+  "weekEnd": "2021-12-05",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2021-11-30",
+      "time": "02:00",
+      "ts": 1638212400000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-11-30",
+      "time": "20:30",
+      "ts": 1638279000000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.0%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2021-11-30",
+      "time": "22:00",
+      "ts": 1638284400000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-12-01",
+      "time": "03:30",
+      "ts": 1638304200000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "61.1",
+      "forecast": "61.3",
+      "previous": "60.8"
+    },
+    {
+      "date": "2021-12-01",
+      "time": "07:30",
+      "ts": 1638318600000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "-1.9%",
+      "forecast": "-2.7%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2021-12-01",
+      "time": "20:15",
+      "ts": 1638364500000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "534K",
+      "forecast": "525K",
+      "previous": "570K"
+    },
+    {
+      "date": "2021-12-01",
+      "time": "21:00",
+      "ts": 1638367200000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-12-01",
+      "time": "22:00",
+      "ts": 1638370800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-12-02",
+      "time": "03:29",
+      "ts": 1638390599000,
+      "curr": "ALL",
+      "event": "OPEC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-12-03",
+      "time": "03:29",
+      "ts": 1638476999000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-12-03",
+      "time": "03:30",
+      "ts": 1638477000000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.0%",
+      "forecast": "6.6%",
+      "previous": "6.7%"
+    },
+    {
+      "date": "2021-12-03",
+      "time": "03:30",
+      "ts": 1638477000000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "4.5%",
+      "previous": "4.6%"
+    },
+    {
+      "date": "2021-12-03",
+      "time": "03:30",
+      "ts": 1638477000000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "210K",
+      "forecast": "553K",
+      "previous": "546K"
+    },
+    {
+      "date": "2021-12-03",
+      "time": "03:30",
+      "ts": 1638477000000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2021-12-03",
+      "time": "18:00",
+      "ts": 1638529200000,
+      "curr": "GBP",
+      "event": "MPC Member Saunders Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-12-03",
+      "time": "20:30",
+      "ts": 1638538200000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "153.7K",
+      "forecast": "36.5K",
+      "previous": "31.2K"
+    },
+    {
+      "date": "2021-12-03",
+      "time": "21:00",
+      "ts": 1638540000000,
+      "curr": "USD",
+      "event": "Treasury Currency Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-12-03",
+      "time": "22:00",
+      "ts": 1638543600000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "69.1",
+      "forecast": "64.9",
+      "previous": "66.7"
+    }
+  ]
+}

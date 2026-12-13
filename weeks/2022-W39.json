@@ -1,0 +1,87 @@
+{
+  "weekKey": "2022-W39",
+  "weekStart": "2022-09-26",
+  "weekEnd": "2022-10-02",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 7,
+  "events": [
+    {
+      "date": "2022-09-26",
+      "time": "03:29",
+      "ts": 1664137799000,
+      "curr": "EUR",
+      "event": "Italian Parliamentary Election",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-26",
+      "time": "03:30",
+      "ts": 1664137800000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-27",
+      "time": "03:30",
+      "ts": 1664224200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-27",
+      "time": "21:00",
+      "ts": 1664287200000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "108.0",
+      "forecast": "104.0",
+      "previous": "103.6"
+    },
+    {
+      "date": "2022-09-29",
+      "time": "19:30",
+      "ts": 1664454600000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "-0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2022-09-29",
+      "time": "20:00",
+      "ts": 1664456400000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-09-30",
+      "time": "19:30",
+      "ts": 1664541000000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.5%",
+      "previous": "0.0%"
+    }
+  ]
+}

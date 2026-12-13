@@ -1,0 +1,131 @@
+{
+  "weekKey": "2023-W36",
+  "weekStart": "2023-09-04",
+  "weekEnd": "2023-09-10",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2023-09-05",
+      "time": "02:30",
+      "ts": 1693855800000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-09-05",
+      "time": "10:30",
+      "ts": 1693884600000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "4.10%",
+      "forecast": "4.10%",
+      "previous": "4.10%"
+    },
+    {
+      "date": "2023-09-06",
+      "time": "02:30",
+      "ts": 1693942200000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "5.00%",
+      "forecast": "5.00%",
+      "previous": "5.00%"
+    },
+    {
+      "date": "2023-09-06",
+      "time": "02:30",
+      "ts": 1693942200000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "54.5",
+      "forecast": "52.5",
+      "previous": "52.7"
+    },
+    {
+      "date": "2023-09-06",
+      "time": "07:30",
+      "ts": 1693960200000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2023-09-06",
+      "time": "20:00",
+      "ts": 1694005200000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-09-07",
+      "time": "02:30",
+      "ts": 1694028600000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "216K",
+      "forecast": "232K",
+      "previous": "229K"
+    },
+    {
+      "date": "2023-09-07",
+      "time": "23:55",
+      "ts": 1694105700000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2023-09-08",
+      "time": "02:30",
+      "ts": 1694115000000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.5%",
+      "forecast": "5.6%",
+      "previous": "5.5%"
+    },
+    {
+      "date": "2023-09-08",
+      "time": "18:30",
+      "ts": 1694172600000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "39.9K",
+      "forecast": "18.9K",
+      "previous": "-6.4K"
+    },
+    {
+      "date": "2023-09-09",
+      "time": "07:30",
+      "ts": 1694219400000,
+      "curr": "CNY",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "-0.3%"
+    }
+  ]
+}

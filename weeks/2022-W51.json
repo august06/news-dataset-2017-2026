@@ -1,0 +1,98 @@
+{
+  "weekKey": "2022-W51",
+  "weekStart": "2022-12-19",
+  "weekEnd": "2022-12-25",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 8,
+  "events": [
+    {
+      "date": "2022-12-20",
+      "time": "10:01",
+      "ts": 1671505260000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-12-20",
+      "time": "13:30",
+      "ts": 1671517800000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-12-21",
+      "time": "03:30",
+      "ts": 1671568200000,
+      "curr": "CAD",
+      "event": "Median CPI y/y",
+      "impact": "High",
+      "actual": "5.0%",
+      "forecast": "4.9%",
+      "previous": "4.9%"
+    },
+    {
+      "date": "2022-12-21",
+      "time": "03:30",
+      "ts": 1671568200000,
+      "curr": "CAD",
+      "event": "Trimmed CPI y/y",
+      "impact": "High",
+      "actual": "5.3%",
+      "forecast": "5.3%",
+      "previous": "5.3%"
+    },
+    {
+      "date": "2022-12-21",
+      "time": "20:30",
+      "ts": 1671629400000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.0%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2022-12-21",
+      "time": "22:00",
+      "ts": 1671634800000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "108.3",
+      "forecast": "101.0",
+      "previous": "101.4"
+    },
+    {
+      "date": "2022-12-23",
+      "time": "03:30",
+      "ts": 1671741000000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2022-12-23",
+      "time": "20:30",
+      "ts": 1671802200000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.2%"
+    }
+  ]
+}

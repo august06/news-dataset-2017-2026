@@ -1,0 +1,164 @@
+{
+  "weekKey": "2019-W04",
+  "weekStart": "2019-01-21",
+  "weekEnd": "2019-01-27",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2019-01-21",
+      "time": "09:00",
+      "ts": 1548036000000,
+      "curr": "CNY",
+      "event": "GDP q/y",
+      "impact": "High",
+      "actual": "6.4%",
+      "forecast": "6.4%",
+      "previous": "6.5%"
+    },
+    {
+      "date": "2019-01-21",
+      "time": "22:35",
+      "ts": 1548084900000,
+      "curr": "GBP",
+      "event": "Prime Minister May Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-22",
+      "time": "16:30",
+      "ts": 1548149400000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.3%",
+      "previous": "3.3%"
+    },
+    {
+      "date": "2019-01-23",
+      "time": "03:30",
+      "ts": 1548189000000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-23",
+      "time": "04:45",
+      "ts": 1548193500000,
+      "curr": "NZD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.0%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2019-01-23",
+      "time": "09:59",
+      "ts": 1548212340000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-23",
+      "time": "13:30",
+      "ts": 1548225000000,
+      "curr": "JPY",
+      "event": "BOJ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-23",
+      "time": "20:30",
+      "ts": 1548250200000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.6%",
+      "forecast": "-0.4%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2019-01-24",
+      "time": "03:30",
+      "ts": 1548275400000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.0%",
+      "forecast": "5.1%",
+      "previous": "5.1%"
+    },
+    {
+      "date": "2019-01-24",
+      "time": "07:30",
+      "ts": 1548289800000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "21.6K",
+      "forecast": "17.3K",
+      "previous": "39.0K"
+    },
+    {
+      "date": "2019-01-24",
+      "time": "19:44",
+      "ts": 1548333840000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2019-01-24",
+      "time": "19:45",
+      "ts": 1548333900000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-24",
+      "time": "20:30",
+      "ts": 1548336600000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-26",
+      "time": "01:30",
+      "ts": 1548441000000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "weekKey": "2024-W19",
+  "weekStart": "2024-05-06",
+  "weekEnd": "2024-05-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2024-05-07",
+      "time": "02:30",
+      "ts": 1715023800000,
+      "curr": "AUD",
+      "event": "RBA Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-07",
+      "time": "02:30",
+      "ts": 1715023800000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-07",
+      "time": "10:30",
+      "ts": 1715052600000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "4.35%",
+      "forecast": "4.35%",
+      "previous": "4.35%"
+    },
+    {
+      "date": "2024-05-09",
+      "time": "02:30",
+      "ts": 1715196600000,
+      "curr": "GBP",
+      "event": "MPC Official Bank Rate Votes",
+      "impact": "High",
+      "actual": "0-2-7",
+      "forecast": "0-0-9",
+      "previous": "0-1-8"
+    },
+    {
+      "date": "2024-05-09",
+      "time": "02:30",
+      "ts": 1715196600000,
+      "curr": "GBP",
+      "event": "Monetary Policy Summary",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-09",
+      "time": "02:30",
+      "ts": 1715196600000,
+      "curr": "GBP",
+      "event": "Official Bank Rate",
+      "impact": "High",
+      "actual": "5.25%",
+      "forecast": "5.25%",
+      "previous": "5.25%"
+    },
+    {
+      "date": "2024-05-09",
+      "time": "17:00",
+      "ts": 1715248800000,
+      "curr": "GBP",
+      "event": "BOE Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-09",
+      "time": "17:30",
+      "ts": 1715250600000,
+      "curr": "GBP",
+      "event": "BOE Gov Bailey Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-09",
+      "time": "18:30",
+      "ts": 1715254200000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "231K",
+      "forecast": "212K",
+      "previous": "209K"
+    },
+    {
+      "date": "2024-05-09",
+      "time": "21:00",
+      "ts": 1715263200000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2024-05-09",
+      "time": "23:01",
+      "ts": 1715270460000,
+      "curr": "USD",
+      "event": "30-y Bond Auction",
+      "impact": "High",
+      "actual": "4.64|2.4",
+      "forecast": "",
+      "previous": "4.67|2.4"
+    },
+    {
+      "date": "2024-05-10",
+      "time": "02:30",
+      "ts": 1715283000000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.1%",
+      "forecast": "6.2%",
+      "previous": "6.1%"
+    },
+    {
+      "date": "2024-05-10",
+      "time": "12:00",
+      "ts": 1715317200000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.1%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2024-05-10",
+      "time": "18:30",
+      "ts": 1715340600000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "90.4K",
+      "forecast": "20.9K",
+      "previous": "-2.2K"
+    },
+    {
+      "date": "2024-05-10",
+      "time": "20:00",
+      "ts": 1715346000000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "67.4",
+      "forecast": "76.3",
+      "previous": "77.2"
+    }
+  ]
+}

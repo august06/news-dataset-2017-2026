@@ -1,0 +1,175 @@
+{
+  "weekKey": "2019-W28",
+  "weekStart": "2019-07-08",
+  "weekEnd": "2019-07-14",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 15,
+  "events": [
+    {
+      "date": "2019-07-09",
+      "time": "19:45",
+      "ts": 1562676300000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-10",
+      "time": "02:30",
+      "ts": 1562700600000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2019-07-10",
+      "time": "02:30",
+      "ts": 1562700600000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-10",
+      "time": "02:30",
+      "ts": 1562700600000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "2.2%",
+      "previous": "-4.2%"
+    },
+    {
+      "date": "2019-07-10",
+      "time": "02:30",
+      "ts": 1562700600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-10",
+      "time": "15:30",
+      "ts": 1562747400000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2019-07-10",
+      "time": "21:00",
+      "ts": 1562767200000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-10",
+      "time": "22:15",
+      "ts": 1562771700000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-11",
+      "time": "01:00",
+      "ts": 1562781600000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-11",
+      "time": "02:30",
+      "ts": 1562787000000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-07-11",
+      "time": "02:30",
+      "ts": 1562787000000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.0%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-07-11",
+      "time": "02:30",
+      "ts": 1562787000000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "1.6%",
+      "forecast": "1.6%",
+      "previous": "1.8%"
+    },
+    {
+      "date": "2019-07-11",
+      "time": "17:00",
+      "ts": 1562839200000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-11",
+      "time": "21:00",
+      "ts": 1562853600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-07-12",
+      "time": "19:30",
+      "ts": 1562934600000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    }
+  ]
+}

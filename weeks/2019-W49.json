@@ -1,0 +1,241 @@
+{
+  "weekKey": "2019-W49",
+  "weekStart": "2019-12-02",
+  "weekEnd": "2019-12-08",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 21,
+  "events": [
+    {
+      "date": "2019-12-02",
+      "time": "07:30",
+      "ts": 1575246600000,
+      "curr": "AUD",
+      "event": "Building Approvals m/m",
+      "impact": "High",
+      "actual": "-8.1%",
+      "forecast": "-1.0%",
+      "previous": "7.2%"
+    },
+    {
+      "date": "2019-12-02",
+      "time": "08:45",
+      "ts": 1575251100000,
+      "curr": "CNY",
+      "event": "Caixin Manufacturing PMI",
+      "impact": "High",
+      "actual": "51.8",
+      "forecast": "51.5",
+      "previous": "51.7"
+    },
+    {
+      "date": "2019-12-02",
+      "time": "21:00",
+      "ts": 1575295200000,
+      "curr": "EUR",
+      "event": "ECB President Lagarde Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-02",
+      "time": "22:00",
+      "ts": 1575298800000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "48.1",
+      "forecast": "49.2",
+      "previous": "48.3"
+    },
+    {
+      "date": "2019-12-03",
+      "time": "03:30",
+      "ts": 1575318600000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-03",
+      "time": "10:30",
+      "ts": 1575343800000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "0.75%",
+      "forecast": "0.75%",
+      "previous": "0.75%"
+    },
+    {
+      "date": "2019-12-04",
+      "time": "03:30",
+      "ts": 1575405000000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "1.75%",
+      "forecast": "1.75%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2019-12-04",
+      "time": "03:30",
+      "ts": 1575405000000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "53.9",
+      "forecast": "54.5",
+      "previous": "54.7"
+    },
+    {
+      "date": "2019-12-04",
+      "time": "07:30",
+      "ts": 1575419400000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2019-12-04",
+      "time": "20:15",
+      "ts": 1575465300000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "67K",
+      "forecast": "137K",
+      "previous": "121K"
+    },
+    {
+      "date": "2019-12-04",
+      "time": "22:00",
+      "ts": 1575471600000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-05",
+      "time": "03:30",
+      "ts": 1575491400000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2019-12-05",
+      "time": "07:00",
+      "ts": 1575504000000,
+      "curr": "NZD",
+      "event": "RBNZ Gov Orr Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-05",
+      "time": "07:30",
+      "ts": 1575505800000,
+      "curr": "AUD",
+      "event": "Goods Trade Balance",
+      "impact": "High",
+      "actual": "4.50B",
+      "forecast": "6.50B",
+      "previous": "6.49B"
+    },
+    {
+      "date": "2019-12-06",
+      "time": "03:29",
+      "ts": 1575577799000,
+      "curr": "ALL",
+      "event": "OPEC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-12-06",
+      "time": "03:30",
+      "ts": 1575577800000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.9%",
+      "forecast": "5.5%",
+      "previous": "5.5%"
+    },
+    {
+      "date": "2019-12-06",
+      "time": "03:30",
+      "ts": 1575577800000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "266K",
+      "forecast": "181K",
+      "previous": "156K"
+    },
+    {
+      "date": "2019-12-06",
+      "time": "03:30",
+      "ts": 1575577800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2019-12-06",
+      "time": "03:30",
+      "ts": 1575577800000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.6%",
+      "previous": "3.6%"
+    },
+    {
+      "date": "2019-12-06",
+      "time": "20:30",
+      "ts": 1575639000000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "-71.2K",
+      "forecast": "10.0K",
+      "previous": "-1.8K"
+    },
+    {
+      "date": "2019-12-07",
+      "time": "03:29",
+      "ts": 1575664199000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

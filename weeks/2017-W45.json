@@ -1,0 +1,164 @@
+{
+  "weekKey": "2017-W45",
+  "weekStart": "2017-11-06",
+  "weekEnd": "2017-11-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2017-11-06",
+      "time": "08:00",
+      "ts": 1509930000000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-06",
+      "time": "09:00",
+      "ts": 1509933600000,
+      "curr": "NZD",
+      "event": "Inflation Expectations q/q",
+      "impact": "High",
+      "actual": "2.02%",
+      "forecast": "",
+      "previous": "2.09%"
+    },
+    {
+      "date": "2017-11-07",
+      "time": "10:30",
+      "ts": 1510025400000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-07",
+      "time": "16:00",
+      "ts": 1510045200000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-08",
+      "time": "00:55",
+      "ts": 1510077300000,
+      "curr": "CAD",
+      "event": "BOC Gov Poloz Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-08",
+      "time": "02:30",
+      "ts": 1510083000000,
+      "curr": "USD",
+      "event": "Fed Chair Yellen Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-08",
+      "time": "22:30",
+      "ts": 1510155000000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "2.2M",
+      "forecast": "-2.5M",
+      "previous": "-2.4M"
+    },
+    {
+      "date": "2017-11-09",
+      "time": "03:00",
+      "ts": 1510171200000,
+      "curr": "NZD",
+      "event": "RBNZ Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-09",
+      "time": "03:30",
+      "ts": 1510173000000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "239K",
+      "forecast": "232K",
+      "previous": "229K"
+    },
+    {
+      "date": "2017-11-09",
+      "time": "04:00",
+      "ts": 1510174800000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-09",
+      "time": "23:30",
+      "ts": 1510245000000,
+      "curr": "CHF",
+      "event": "SNB Chairman Jordan Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-10",
+      "time": "07:30",
+      "ts": 1510273800000,
+      "curr": "AUD",
+      "event": "RBA Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-11-10",
+      "time": "16:30",
+      "ts": 1510306200000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2017-11-11",
+      "time": "17:00",
+      "ts": 1510394400000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "weekKey": "2017-W02",
+  "weekStart": "2017-01-09",
+  "weekEnd": "2017-01-15",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2017-01-10",
+      "time": "07:30",
+      "ts": 1484008200000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.4%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2017-01-10",
+      "time": "08:30",
+      "ts": 1484011800000,
+      "curr": "CNY",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "2.2%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2017-01-11",
+      "time": "16:30",
+      "ts": 1484127000000,
+      "curr": "GBP",
+      "event": "Manufacturing Production m/m",
+      "impact": "High",
+      "actual": "1.3%",
+      "forecast": "0.6%",
+      "previous": "-1.0%"
+    },
+    {
+      "date": "2017-01-11",
+      "time": "21:15",
+      "ts": 1484144100000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-01-11",
+      "time": "22:30",
+      "ts": 1484148600000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "4.1M",
+      "forecast": "0.9M",
+      "previous": "-7.1M"
+    },
+    {
+      "date": "2017-01-11",
+      "time": "23:00",
+      "ts": 1484150400000,
+      "curr": "USD",
+      "event": "President Trump Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-01-12",
+      "time": "03:30",
+      "ts": 1484166600000,
+      "curr": "USD",
+      "event": "Unemployment Claims",
+      "impact": "High",
+      "actual": "247K",
+      "forecast": "266K",
+      "previous": "237K"
+    },
+    {
+      "date": "2017-01-13",
+      "time": "03:30",
+      "ts": 1484253000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.5%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2017-01-13",
+      "time": "03:30",
+      "ts": 1484253000000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2017-01-13",
+      "time": "07:00",
+      "ts": 1484265600000,
+      "curr": "USD",
+      "event": "Fed Chair Yellen Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2017-01-13",
+      "time": "09:50",
+      "ts": 1484275800000,
+      "curr": "CNY",
+      "event": "Trade Balance",
+      "impact": "High",
+      "actual": "275B",
+      "forecast": "345B",
+      "previous": "298B"
+    },
+    {
+      "date": "2017-01-13",
+      "time": "20:30",
+      "ts": 1484314200000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.5%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2017-01-13",
+      "time": "22:00",
+      "ts": 1484319600000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "98.1",
+      "forecast": "98.6",
+      "previous": "98.2"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "weekKey": "2018-W14",
+  "weekStart": "2018-04-02",
+  "weekEnd": "2018-04-08",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2018-04-02",
+      "time": "21:00",
+      "ts": 1522677600000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "59.3",
+      "forecast": "60.1",
+      "previous": "60.8"
+    },
+    {
+      "date": "2018-04-03",
+      "time": "11:30",
+      "ts": 1522729800000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-03",
+      "time": "15:30",
+      "ts": 1522744200000,
+      "curr": "GBP",
+      "event": "Final Manufacturing PMI",
+      "impact": "High",
+      "actual": "55.1",
+      "forecast": "54.8",
+      "previous": "55.0"
+    },
+    {
+      "date": "2018-04-04",
+      "time": "08:30",
+      "ts": 1522805400000,
+      "curr": "AUD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2018-04-04",
+      "time": "15:30",
+      "ts": 1522830600000,
+      "curr": "GBP",
+      "event": "Construction PMI",
+      "impact": "High",
+      "actual": "47.0",
+      "forecast": "50.9",
+      "previous": "51.4"
+    },
+    {
+      "date": "2018-04-04",
+      "time": "19:15",
+      "ts": 1522844100000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "241K",
+      "forecast": "208K",
+      "previous": "246K"
+    },
+    {
+      "date": "2018-04-04",
+      "time": "21:00",
+      "ts": 1522850400000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "58.8",
+      "forecast": "59.0",
+      "previous": "59.5"
+    },
+    {
+      "date": "2018-04-04",
+      "time": "21:30",
+      "ts": 1522852200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-4.6M",
+      "forecast": "1.4M",
+      "previous": "1.6M"
+    },
+    {
+      "date": "2018-04-05",
+      "time": "08:30",
+      "ts": 1522891800000,
+      "curr": "AUD",
+      "event": "Goods Trade Balance",
+      "impact": "High",
+      "actual": "0.83B",
+      "forecast": "0.68B",
+      "previous": "0.95B"
+    },
+    {
+      "date": "2018-04-05",
+      "time": "15:30",
+      "ts": 1522917000000,
+      "curr": "GBP",
+      "event": "Final Services PMI",
+      "impact": "High",
+      "actual": "51.7",
+      "forecast": "53.9",
+      "previous": "54.5"
+    },
+    {
+      "date": "2018-04-05",
+      "time": "19:30",
+      "ts": 1522931400000,
+      "curr": "CAD",
+      "event": "Trade Balance",
+      "impact": "High",
+      "actual": "-2.7B",
+      "forecast": "-2.1B",
+      "previous": "-1.9B"
+    },
+    {
+      "date": "2018-04-06",
+      "time": "02:30",
+      "ts": 1522956600000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.8%",
+      "forecast": "5.8%",
+      "previous": "5.8%"
+    },
+    {
+      "date": "2018-04-06",
+      "time": "02:30",
+      "ts": 1522956600000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2018-04-06",
+      "time": "02:30",
+      "ts": 1522956600000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.1%",
+      "forecast": "4.0%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "2018-04-06",
+      "time": "02:30",
+      "ts": 1522956600000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "103K",
+      "forecast": "188K",
+      "previous": "326K"
+    },
+    {
+      "date": "2018-04-06",
+      "time": "19:30",
+      "ts": 1523017800000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "32.3K",
+      "forecast": "20.1K",
+      "previous": "15.4K"
+    },
+    {
+      "date": "2018-04-06",
+      "time": "22:15",
+      "ts": 1523027700000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-04-07",
+      "time": "00:30",
+      "ts": 1523035800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

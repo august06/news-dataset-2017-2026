@@ -1,0 +1,153 @@
+{
+  "weekKey": "2020-W44",
+  "weekStart": "2020-10-26",
+  "weekEnd": "2020-11-01",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2020-10-28",
+      "time": "03:30",
+      "ts": 1603830600000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2020-10-28",
+      "time": "03:30",
+      "ts": 1603830600000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-10-28",
+      "time": "07:30",
+      "ts": 1603845000000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "1.6%",
+      "forecast": "1.5%",
+      "previous": "-1.9%"
+    },
+    {
+      "date": "2020-10-28",
+      "time": "21:00",
+      "ts": 1603893600000,
+      "curr": "CAD",
+      "event": "BOC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-10-28",
+      "time": "22:00",
+      "ts": 1603897200000,
+      "curr": "CAD",
+      "event": "BOC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-10-29",
+      "time": "03:30",
+      "ts": 1603917000000,
+      "curr": "EUR",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-10-29",
+      "time": "03:30",
+      "ts": 1603917000000,
+      "curr": "JPY",
+      "event": "Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-10-29",
+      "time": "03:30",
+      "ts": 1603917000000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "33.1%",
+      "forecast": "32.0%",
+      "previous": "-31.4%"
+    },
+    {
+      "date": "2020-10-29",
+      "time": "10:12",
+      "ts": 1603941120000,
+      "curr": "JPY",
+      "event": "BOJ Outlook Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-10-29",
+      "time": "19:45",
+      "ts": 1603975500000,
+      "curr": "EUR",
+      "event": "Main Refinancing Rate",
+      "impact": "High",
+      "actual": "0.00%",
+      "forecast": "0.00%",
+      "previous": "0.00%"
+    },
+    {
+      "date": "2020-10-29",
+      "time": "20:30",
+      "ts": 1603978200000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-10-30",
+      "time": "19:30",
+      "ts": 1604061000000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "1.2%",
+      "forecast": "0.9%",
+      "previous": "3.1%"
+    },
+    {
+      "date": "2020-10-30",
+      "time": "22:00",
+      "ts": 1604070000000,
+      "curr": "USD",
+      "event": "Fed Announcement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

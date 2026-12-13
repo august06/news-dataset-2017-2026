@@ -1,0 +1,54 @@
+{
+  "weekKey": "2022-W19",
+  "weekStart": "2022-05-09",
+  "weekEnd": "2022-05-15",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 4,
+  "events": [
+    {
+      "date": "2022-05-11",
+      "time": "02:30",
+      "ts": 1652211000000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "1.2%"
+    },
+    {
+      "date": "2022-05-11",
+      "time": "02:30",
+      "ts": 1652211000000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "8.3%",
+      "forecast": "8.1%",
+      "previous": "8.5%"
+    },
+    {
+      "date": "2022-05-11",
+      "time": "19:30",
+      "ts": 1652272200000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2022-05-12",
+      "time": "19:30",
+      "ts": 1652358600000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "1.4%"
+    }
+  ]
+}

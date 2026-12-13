@@ -1,0 +1,164 @@
+{
+  "weekKey": "2020-W49",
+  "weekStart": "2020-11-30",
+  "weekEnd": "2020-12-06",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2020-11-30",
+      "time": "03:29",
+      "ts": 1606681799000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-01",
+      "time": "03:29",
+      "ts": 1606768199000,
+      "curr": "ALL",
+      "event": "OPEC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-01",
+      "time": "03:30",
+      "ts": 1606768200000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "57.5",
+      "forecast": "57.9",
+      "previous": "59.3"
+    },
+    {
+      "date": "2020-12-01",
+      "time": "10:30",
+      "ts": 1606793400000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-01",
+      "time": "22:00",
+      "ts": 1606834800000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-02",
+      "time": "07:00",
+      "ts": 1606867200000,
+      "curr": "AUD",
+      "event": "RBA Gov Lowe Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-02",
+      "time": "07:30",
+      "ts": 1606869000000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "2.5%",
+      "previous": "-7.0%"
+    },
+    {
+      "date": "2020-12-02",
+      "time": "22:00",
+      "ts": 1606921200000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-04",
+      "time": "03:29",
+      "ts": 1607027399000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2020-12-04",
+      "time": "03:30",
+      "ts": 1607027400000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "8.5%",
+      "forecast": "9.0%",
+      "previous": "8.9%"
+    },
+    {
+      "date": "2020-12-04",
+      "time": "03:30",
+      "ts": 1607027400000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2020-12-04",
+      "time": "03:30",
+      "ts": 1607027400000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "245K",
+      "forecast": "480K",
+      "previous": "610K"
+    },
+    {
+      "date": "2020-12-04",
+      "time": "03:30",
+      "ts": 1607027400000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.7%",
+      "forecast": "6.8%",
+      "previous": "6.9%"
+    },
+    {
+      "date": "2020-12-04",
+      "time": "20:30",
+      "ts": 1607088600000,
+      "curr": "CAD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "62.1K",
+      "forecast": "22.0K",
+      "previous": "83.6K"
+    }
+  ]
+}

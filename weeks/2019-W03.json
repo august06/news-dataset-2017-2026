@@ -1,0 +1,131 @@
+{
+  "weekKey": "2019-W03",
+  "weekStart": "2019-01-14",
+  "weekEnd": "2019-01-20",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2019-01-15",
+      "time": "20:30",
+      "ts": 1547559000000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "-0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2019-01-15",
+      "time": "22:00",
+      "ts": 1547564400000,
+      "curr": "EUR",
+      "event": "ECB President Draghi Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-16",
+      "time": "02:39",
+      "ts": 1547581140000,
+      "curr": "GBP",
+      "event": "Parliament Brexit Vote",
+      "impact": "High",
+      "actual": "Reject",
+      "forecast": "Reject",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-16",
+      "time": "16:15",
+      "ts": 1547630100000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-16",
+      "time": "16:30",
+      "ts": 1547631000000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "2.1%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2019-01-17",
+      "time": "02:15",
+      "ts": 1547666100000,
+      "curr": "GBP",
+      "event": "Govt Confidence Vote",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-17",
+      "time": "10:20",
+      "ts": 1547695200000,
+      "curr": "JPY",
+      "event": "BOJ Gov Kuroda Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-18",
+      "time": "03:29",
+      "ts": 1547756999000,
+      "curr": "ALL",
+      "event": "G20 Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2019-01-18",
+      "time": "16:30",
+      "ts": 1547803800000,
+      "curr": "GBP",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.9%",
+      "forecast": "-0.8%",
+      "previous": "1.3%"
+    },
+    {
+      "date": "2019-01-18",
+      "time": "20:30",
+      "ts": 1547818200000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.4%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2019-01-19",
+      "time": "03:29",
+      "ts": 1547843399000,
+      "curr": "ALL",
+      "event": "G20 Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

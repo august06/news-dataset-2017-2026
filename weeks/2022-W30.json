@@ -1,0 +1,98 @@
+{
+  "weekKey": "2022-W30",
+  "weekStart": "2022-07-25",
+  "weekEnd": "2022-07-31",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 8,
+  "events": [
+    {
+      "date": "2022-07-26",
+      "time": "21:00",
+      "ts": 1658844000000,
+      "curr": "USD",
+      "event": "CB Consumer Confidence",
+      "impact": "High",
+      "actual": "95.7",
+      "forecast": "97.3",
+      "previous": "98.4"
+    },
+    {
+      "date": "2022-07-27",
+      "time": "02:30",
+      "ts": 1658863800000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI q/q",
+      "impact": "High",
+      "actual": "1.5%",
+      "forecast": "1.5%",
+      "previous": "1.5%"
+    },
+    {
+      "date": "2022-07-27",
+      "time": "02:30",
+      "ts": 1658863800000,
+      "curr": "USD",
+      "event": "FOMC Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-07-27",
+      "time": "08:30",
+      "ts": 1658885400000,
+      "curr": "AUD",
+      "event": "CPI q/q",
+      "impact": "High",
+      "actual": "1.8%",
+      "forecast": "1.9%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2022-07-28",
+      "time": "01:00",
+      "ts": 1658944800000,
+      "curr": "USD",
+      "event": "Federal Funds Rate",
+      "impact": "High",
+      "actual": "2.50%",
+      "forecast": "2.50%",
+      "previous": "1.75%"
+    },
+    {
+      "date": "2022-07-28",
+      "time": "01:30",
+      "ts": 1658946600000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-07-28",
+      "time": "19:30",
+      "ts": 1659011400000,
+      "curr": "USD",
+      "event": "Advance GDP q/q",
+      "impact": "High",
+      "actual": "-0.9%",
+      "forecast": "0.4%",
+      "previous": "-1.6%"
+    },
+    {
+      "date": "2022-07-29",
+      "time": "02:30",
+      "ts": 1659036600000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.5%",
+      "previous": "0.3%"
+    }
+  ]
+}

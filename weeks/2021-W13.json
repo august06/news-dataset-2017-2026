@@ -1,0 +1,76 @@
+{
+  "weekKey": "2021-W13",
+  "weekStart": "2021-03-29",
+  "weekEnd": "2021-04-04",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 6,
+  "events": [
+    {
+      "date": "2021-03-31",
+      "time": "19:15",
+      "ts": 1617192900000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "517K",
+      "forecast": "552K",
+      "previous": "176K"
+    },
+    {
+      "date": "2021-04-01",
+      "time": "03:20",
+      "ts": 1617222000000,
+      "curr": "USD",
+      "event": "President Biden Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-04-02",
+      "time": "02:29",
+      "ts": 1617305399000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-04-02",
+      "time": "02:30",
+      "ts": 1617305400000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "916K",
+      "forecast": "652K",
+      "previous": "468K"
+    },
+    {
+      "date": "2021-04-02",
+      "time": "02:30",
+      "ts": 1617305400000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.0%",
+      "forecast": "6.0%",
+      "previous": "6.2%"
+    },
+    {
+      "date": "2021-04-02",
+      "time": "19:30",
+      "ts": 1617366600000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "0.3%"
+    }
+  ]
+}

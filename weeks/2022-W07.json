@@ -1,0 +1,120 @@
+{
+  "weekKey": "2022-W07",
+  "weekStart": "2022-02-14",
+  "weekEnd": "2022-02-20",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 10,
+  "events": [
+    {
+      "date": "2022-02-14",
+      "time": "20:30",
+      "ts": 1644845400000,
+      "curr": "USD",
+      "event": "FOMC Member Bullard Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-02-15",
+      "time": "07:30",
+      "ts": 1644885000000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-02-15",
+      "time": "20:30",
+      "ts": 1644931800000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "1.0%",
+      "forecast": "0.5%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2022-02-16",
+      "time": "03:30",
+      "ts": 1644957000000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "1.0%",
+      "previous": "-2.8%"
+    },
+    {
+      "date": "2022-02-16",
+      "time": "03:30",
+      "ts": 1644957000000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "3.8%",
+      "forecast": "2.1%",
+      "previous": "-2.5%"
+    },
+    {
+      "date": "2022-02-16",
+      "time": "14:00",
+      "ts": 1644994800000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "5.5%",
+      "forecast": "5.4%",
+      "previous": "5.4%"
+    },
+    {
+      "date": "2022-02-16",
+      "time": "20:30",
+      "ts": 1645018200000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.6%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2022-02-17",
+      "time": "02:00",
+      "ts": 1645038000000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-02-17",
+      "time": "03:30",
+      "ts": 1645043400000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "4.2%",
+      "previous": "4.2%"
+    },
+    {
+      "date": "2022-02-17",
+      "time": "07:30",
+      "ts": 1645057800000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "12.9K",
+      "forecast": "0.0K",
+      "previous": "64.8K"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "weekKey": "2022-W09",
+  "weekStart": "2022-02-28",
+  "weekEnd": "2022-03-06",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2022-03-01",
+      "time": "03:30",
+      "ts": 1646080200000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-01",
+      "time": "10:30",
+      "ts": 1646105400000,
+      "curr": "AUD",
+      "event": "Cash Rate",
+      "impact": "High",
+      "actual": "0.10%",
+      "forecast": "0.10%",
+      "previous": "0.10%"
+    },
+    {
+      "date": "2022-03-01",
+      "time": "20:30",
+      "ts": 1646141400000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.0%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2022-03-01",
+      "time": "22:00",
+      "ts": 1646146800000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "58.6",
+      "forecast": "58.0",
+      "previous": "57.6"
+    },
+    {
+      "date": "2022-03-02",
+      "time": "03:30",
+      "ts": 1646166600000,
+      "curr": "CAD",
+      "event": "Overnight Rate",
+      "impact": "High",
+      "actual": "0.50%",
+      "forecast": "0.50%",
+      "previous": "0.25%"
+    },
+    {
+      "date": "2022-03-02",
+      "time": "03:30",
+      "ts": 1646166600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-02",
+      "time": "07:30",
+      "ts": 1646181000000,
+      "curr": "AUD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.5%",
+      "previous": "-1.9%"
+    },
+    {
+      "date": "2022-03-02",
+      "time": "20:17",
+      "ts": 1646227020000,
+      "curr": "USD",
+      "event": "ADP Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "475K",
+      "forecast": "378K",
+      "previous": "509K"
+    },
+    {
+      "date": "2022-03-02",
+      "time": "22:00",
+      "ts": 1646233200000,
+      "curr": "CAD",
+      "event": "BOC Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-03",
+      "time": "03:29",
+      "ts": 1646252999000,
+      "curr": "ALL",
+      "event": "OPEC-JMMC Meetings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-03",
+      "time": "03:30",
+      "ts": 1646253000000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "56.5",
+      "forecast": "61.2",
+      "previous": "59.9"
+    },
+    {
+      "date": "2022-03-03",
+      "time": "22:00",
+      "ts": 1646319600000,
+      "curr": "USD",
+      "event": "Fed Chair Powell Testifies",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-03",
+      "time": "23:30",
+      "ts": 1646325000000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-04",
+      "time": "03:30",
+      "ts": 1646339400000,
+      "curr": "CAD",
+      "event": "BOC Gov Macklem Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2022-03-04",
+      "time": "03:30",
+      "ts": 1646339400000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings m/m",
+      "impact": "High",
+      "actual": "0.0%",
+      "forecast": "0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2022-03-04",
+      "time": "03:30",
+      "ts": 1646339400000,
+      "curr": "USD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.8%",
+      "forecast": "3.9%",
+      "previous": "4.0%"
+    },
+    {
+      "date": "2022-03-04",
+      "time": "03:30",
+      "ts": 1646339400000,
+      "curr": "USD",
+      "event": "Non-Farm Employment Change",
+      "impact": "High",
+      "actual": "678K",
+      "forecast": "407K",
+      "previous": "481K"
+    }
+  ]
+}

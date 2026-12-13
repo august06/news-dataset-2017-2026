@@ -1,0 +1,43 @@
+{
+  "weekKey": "2021-W51",
+  "weekStart": "2021-12-20",
+  "weekEnd": "2021-12-26",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 3,
+  "events": [
+    {
+      "date": "2021-12-21",
+      "time": "07:30",
+      "ts": 1640046600000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2021-12-23",
+      "time": "03:30",
+      "ts": 1640205000000,
+      "curr": "USD",
+      "event": "Core PCE Price Index m/m",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.4%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2021-12-23",
+      "time": "20:30",
+      "ts": 1640266200000,
+      "curr": "CAD",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.8%",
+      "previous": "0.2%"
+    }
+  ]
+}

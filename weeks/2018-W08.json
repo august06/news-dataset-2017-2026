@@ -1,0 +1,131 @@
+{
+  "weekKey": "2018-W08",
+  "weekStart": "2018-02-19",
+  "weekEnd": "2018-02-25",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2018-02-20",
+      "time": "02:45",
+      "ts": 1519069500000,
+      "curr": "GBP",
+      "event": "BOE Gov Carney Speaks",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-02-20",
+      "time": "07:30",
+      "ts": 1519086600000,
+      "curr": "AUD",
+      "event": "Monetary Policy Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-02-21",
+      "time": "16:30",
+      "ts": 1519205400000,
+      "curr": "GBP",
+      "event": "Average Earnings Index 3m/y",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.5%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "2018-02-21",
+      "time": "21:15",
+      "ts": 1519222500000,
+      "curr": "GBP",
+      "event": "Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-02-22",
+      "time": "02:00",
+      "ts": 1519239600000,
+      "curr": "USD",
+      "event": "FOMC Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-02-22",
+      "time": "16:30",
+      "ts": 1519291800000,
+      "curr": "GBP",
+      "event": "Second Estimate GDP q/q",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.5%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2018-02-22",
+      "time": "19:30",
+      "ts": 1519302600000,
+      "curr": "EUR",
+      "event": "ECB Monetary Policy Meeting Accounts",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2018-02-22",
+      "time": "20:30",
+      "ts": 1519306200000,
+      "curr": "CAD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-1.8%",
+      "forecast": "0.1%",
+      "previous": "1.7%"
+    },
+    {
+      "date": "2018-02-22",
+      "time": "23:00",
+      "ts": 1519315200000,
+      "curr": "USD",
+      "event": "Crude Oil Inventories",
+      "impact": "High",
+      "actual": "-1.6M",
+      "forecast": "2.2M",
+      "previous": "1.8M"
+    },
+    {
+      "date": "2018-02-23",
+      "time": "04:45",
+      "ts": 1519335900000,
+      "curr": "NZD",
+      "event": "Retail Sales q/q",
+      "impact": "High",
+      "actual": "1.7%",
+      "forecast": "1.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2018-02-23",
+      "time": "20:30",
+      "ts": 1519392600000,
+      "curr": "CAD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "0.4%",
+      "previous": "-0.4%"
+    }
+  ]
+}

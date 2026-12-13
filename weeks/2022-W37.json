@@ -1,0 +1,153 @@
+{
+  "weekKey": "2022-W37",
+  "weekStart": "2022-09-12",
+  "weekEnd": "2022-09-18",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2022-09-12",
+      "time": "13:00",
+      "ts": 1662962400000,
+      "curr": "GBP",
+      "event": "GDP m/m",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "-0.6%"
+    },
+    {
+      "date": "2022-09-13",
+      "time": "02:30",
+      "ts": 1663011000000,
+      "curr": "USD",
+      "event": "CPI m/m",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "-0.1%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2022-09-13",
+      "time": "02:30",
+      "ts": 1663011000000,
+      "curr": "USD",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "8.3%",
+      "forecast": "8.1%",
+      "previous": "8.5%"
+    },
+    {
+      "date": "2022-09-13",
+      "time": "19:30",
+      "ts": 1663072200000,
+      "curr": "USD",
+      "event": "Core CPI m/m",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2022-09-14",
+      "time": "02:30",
+      "ts": 1663097400000,
+      "curr": "USD",
+      "event": "PPI m/m",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.1%",
+      "previous": "-0.5%"
+    },
+    {
+      "date": "2022-09-14",
+      "time": "13:00",
+      "ts": 1663135200000,
+      "curr": "GBP",
+      "event": "CPI y/y",
+      "impact": "High",
+      "actual": "9.9%",
+      "forecast": "10.0%",
+      "previous": "10.1%"
+    },
+    {
+      "date": "2022-09-15",
+      "time": "02:30",
+      "ts": 1663183800000,
+      "curr": "AUD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.4%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2022-09-15",
+      "time": "02:30",
+      "ts": 1663183800000,
+      "curr": "USD",
+      "event": "Empire State Manufacturing Index",
+      "impact": "High",
+      "actual": "-1.5",
+      "forecast": "-12.7",
+      "previous": "-31.3"
+    },
+    {
+      "date": "2022-09-15",
+      "time": "02:30",
+      "ts": 1663183800000,
+      "curr": "USD",
+      "event": "Retail Sales m/m",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "-0.1%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2022-09-15",
+      "time": "05:45",
+      "ts": 1663195500000,
+      "curr": "NZD",
+      "event": "GDP q/q",
+      "impact": "High",
+      "actual": "1.7%",
+      "forecast": "1.0%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2022-09-15",
+      "time": "08:30",
+      "ts": 1663205400000,
+      "curr": "AUD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "33.5K",
+      "forecast": "35.5K",
+      "previous": "-40.9K"
+    },
+    {
+      "date": "2022-09-15",
+      "time": "19:30",
+      "ts": 1663245000000,
+      "curr": "USD",
+      "event": "Core Retail Sales m/m",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "0.0%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "2022-09-16",
+      "time": "21:00",
+      "ts": 1663336800000,
+      "curr": "USD",
+      "event": "Prelim UoM Consumer Sentiment",
+      "impact": "High",
+      "actual": "59.5",
+      "forecast": "60.0",
+      "previous": "58.2"
+    }
+  ]
+}
