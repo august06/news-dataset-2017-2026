@@ -1,0 +1,252 @@
+{
+  "weekKey": "2026-W42",
+  "weekStart": "2026-10-12",
+  "weekEnd": "2026-10-18",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2026-10-13",
+      "time": "07:30",
+      "ts": 1791851400000,
+      "curr": "AUD",
+      "event": "RBA Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-13",
+      "time": "11:30",
+      "ts": 1791865800000,
+      "curr": "JPY",
+      "event": "BoJ Governor Ueda speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-13",
+      "time": "13:00",
+      "ts": 1791871200000,
+      "curr": "EUR",
+      "event": "Harmonized Index of Consumer Prices (YoY)",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "3.3%",
+      "previous": "3.3%"
+    },
+    {
+      "date": "2026-10-14",
+      "time": "08:30",
+      "ts": 1791941400000,
+      "curr": "CNY",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "1%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2026-10-14",
+      "time": "09:10",
+      "ts": 1791943800000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-14",
+      "time": "13:05",
+      "ts": 1791957900000,
+      "curr": "CAD",
+      "event": "BoC's Governor Macklem speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-14",
+      "time": "15:30",
+      "ts": 1791966600000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-14",
+      "time": "19:30",
+      "ts": 1791981000000,
+      "curr": "USD",
+      "event": "Consumer Price Index (MoM)",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "0.6%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2026-10-14",
+      "time": "19:30",
+      "ts": 1791981000000,
+      "curr": "USD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.6%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2026-10-14",
+      "time": "19:30",
+      "ts": 1791981000000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (MoM)",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-10-14",
+      "time": "19:30",
+      "ts": 1791981000000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "2.5%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "2026-10-15",
+      "time": "07:30",
+      "ts": 1792024200000,
+      "curr": "AUD",
+      "event": "Employment Change s.a.",
+      "impact": "High",
+      "actual": "-39.3K",
+      "forecast": "20K",
+      "previous": "39.5K"
+    },
+    {
+      "date": "2026-10-15",
+      "time": "07:30",
+      "ts": 1792024200000,
+      "curr": "AUD",
+      "event": "Unemployment Rate s.a.",
+      "impact": "High",
+      "actual": "4.7%",
+      "forecast": "4.6%",
+      "previous": "4.6%"
+    },
+    {
+      "date": "2026-10-15",
+      "time": "19:30",
+      "ts": 1792067400000,
+      "curr": "USD",
+      "event": "Producer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "5%",
+      "forecast": "4.4%",
+      "previous": "4.6%"
+    },
+    {
+      "date": "2026-10-15",
+      "time": "19:30",
+      "ts": 1792067400000,
+      "curr": "USD",
+      "event": "Retail Sales (MoM)",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.3%",
+      "previous": "1.2%"
+    },
+    {
+      "date": "2026-10-15",
+      "time": "19:30",
+      "ts": 1792067400000,
+      "curr": "USD",
+      "event": "Retail Sales Control Group",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2026-10-16",
+      "time": "00:15",
+      "ts": 1792084500000,
+      "curr": "NZD",
+      "event": "RBNZ's Breman speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-16",
+      "time": "09:00",
+      "ts": 1792116000000,
+      "curr": "GBP",
+      "event": "BoE's Governor Bailey speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-16",
+      "time": "10:30",
+      "ts": 1792121400000,
+      "curr": "USD",
+      "event": "Fed's Chair Warsh speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-16",
+      "time": "11:15",
+      "ts": 1792124100000,
+      "curr": "CAD",
+      "event": "BoC's Governor Macklem speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-16",
+      "time": "13:35",
+      "ts": 1792132500000,
+      "curr": "JPY",
+      "event": "BoJ Governor Ueda speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-16",
+      "time": "19:00",
+      "ts": 1792152000000,
+      "curr": "JPY",
+      "event": "BoJ Governor Ueda speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

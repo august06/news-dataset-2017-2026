@@ -1,0 +1,131 @@
+{
+  "weekKey": "2026-W35",
+  "weekStart": "2026-08-24",
+  "weekEnd": "2026-08-30",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2026-08-24",
+      "time": "05:45",
+      "ts": 1787525100000,
+      "curr": "NZD",
+      "event": "Retail Sales (QoQ)",
+      "impact": "High",
+      "actual": "-0.5%",
+      "forecast": "0.1%",
+      "previous": "0.9%"
+    },
+    {
+      "date": "2026-08-25",
+      "time": "08:30",
+      "ts": 1787621400000,
+      "curr": "AUD",
+      "event": "RBA Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-08-26",
+      "time": "08:30",
+      "ts": 1787707800000,
+      "curr": "AUD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.2%",
+      "previous": "3.8%"
+    },
+    {
+      "date": "2026-08-26",
+      "time": "08:30",
+      "ts": 1787707800000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI (YoY)",
+      "impact": "High",
+      "actual": "3.6%",
+      "forecast": "3.5%",
+      "previous": "3.6%"
+    },
+    {
+      "date": "2026-08-26",
+      "time": "19:30",
+      "ts": 1787747400000,
+      "curr": "USD",
+      "event": "Core Personal Consumption Expenditures - Price Index (MoM)",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2026-08-26",
+      "time": "19:30",
+      "ts": 1787747400000,
+      "curr": "USD",
+      "event": "Core Personal Consumption Expenditures - Price Index (YoY)",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "3.3%",
+      "previous": "3.3%"
+    },
+    {
+      "date": "2026-08-28",
+      "time": "06:30",
+      "ts": 1787873400000,
+      "curr": "JPY",
+      "event": "Tokyo Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "1.9%",
+      "forecast": "",
+      "previous": "2%"
+    },
+    {
+      "date": "2026-08-28",
+      "time": "06:30",
+      "ts": 1787873400000,
+      "curr": "JPY",
+      "event": "Tokyo CPI ex Food, Energy (YoY)",
+      "impact": "High",
+      "actual": "2%",
+      "forecast": "",
+      "previous": "2%"
+    },
+    {
+      "date": "2026-08-28",
+      "time": "19:30",
+      "ts": 1787920200000,
+      "curr": "CAD",
+      "event": "Gross Domestic Product Annualized",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "3.4%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2026-08-28",
+      "time": "21:00",
+      "ts": 1787925600000,
+      "curr": "USD",
+      "event": "Fed's Chair Warsh speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-08-28",
+      "time": "21:00",
+      "ts": 1787925600000,
+      "curr": "USD",
+      "event": "Nonfarm Payrolls Benchmark Revision",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

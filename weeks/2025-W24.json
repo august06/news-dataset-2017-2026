@@ -1,0 +1,142 @@
+{
+  "weekKey": "2025-W24",
+  "weekStart": "2025-06-09",
+  "weekEnd": "2025-06-15",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 12,
+  "events": [
+    {
+      "date": "2025-06-09",
+      "time": "06:50",
+      "ts": 1749426600000,
+      "curr": "JPY",
+      "event": "Gross Domestic Product (QoQ)",
+      "impact": "High",
+      "actual": "0%",
+      "forecast": "-0.2%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "2025-06-09",
+      "time": "08:30",
+      "ts": 1749432600000,
+      "curr": "CNY",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "-0.2%",
+      "previous": "-0.1%"
+    },
+    {
+      "date": "2025-06-10",
+      "time": "13:00",
+      "ts": 1749535200000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "33.1K",
+      "forecast": "9.5K",
+      "previous": "5.2K"
+    },
+    {
+      "date": "2025-06-10",
+      "time": "13:00",
+      "ts": 1749535200000,
+      "curr": "GBP",
+      "event": "Employment Change (3M)",
+      "impact": "High",
+      "actual": "89K",
+      "forecast": "",
+      "previous": "112K"
+    },
+    {
+      "date": "2025-06-10",
+      "time": "13:00",
+      "ts": 1749535200000,
+      "curr": "GBP",
+      "event": "ILO Unemployment Rate (3M)",
+      "impact": "High",
+      "actual": "4.6%",
+      "forecast": "4.6%",
+      "previous": "4.5%"
+    },
+    {
+      "date": "2025-06-11",
+      "time": "19:30",
+      "ts": 1749645000000,
+      "curr": "USD",
+      "event": "Consumer Price Index (MoM)",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2025-06-11",
+      "time": "19:30",
+      "ts": 1749645000000,
+      "curr": "USD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.5%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2025-06-11",
+      "time": "19:30",
+      "ts": 1749645000000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (MoM)",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2025-06-11",
+      "time": "19:30",
+      "ts": 1749645000000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "2.8%",
+      "forecast": "2.9%",
+      "previous": "2.8%"
+    },
+    {
+      "date": "2025-06-12",
+      "time": "19:30",
+      "ts": 1749731400000,
+      "curr": "USD",
+      "event": "Producer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "3%",
+      "forecast": "3.1%",
+      "previous": "3.1%"
+    },
+    {
+      "date": "2025-06-13",
+      "time": "13:00",
+      "ts": 1749794400000,
+      "curr": "EUR",
+      "event": "Harmonized Index of Consumer Prices (YoY)",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "2.1%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2025-06-13",
+      "time": "21:00",
+      "ts": 1749823200000,
+      "curr": "USD",
+      "event": "Michigan Consumer Sentiment Index",
+      "impact": "High",
+      "actual": "60.5",
+      "forecast": "53.5",
+      "previous": "52.2"
+    }
+  ]
+}

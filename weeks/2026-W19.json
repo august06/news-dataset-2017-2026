@@ -1,0 +1,252 @@
+{
+  "weekKey": "2026-W19",
+  "weekStart": "2026-05-04",
+  "weekEnd": "2026-05-10",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2026-05-05",
+      "time": "11:30",
+      "ts": 1777955400000,
+      "curr": "AUD",
+      "event": "RBA Interest Rate Decision",
+      "impact": "High",
+      "actual": "4.35%",
+      "forecast": "4.35%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "2026-05-05",
+      "time": "11:30",
+      "ts": 1777955400000,
+      "curr": "AUD",
+      "event": "RBA Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-05",
+      "time": "11:30",
+      "ts": 1777955400000,
+      "curr": "AUD",
+      "event": "RBA Rate Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-05",
+      "time": "12:30",
+      "ts": 1777959000000,
+      "curr": "AUD",
+      "event": "RBA Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-05",
+      "time": "13:30",
+      "ts": 1777962600000,
+      "curr": "CHF",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "0.6%",
+      "forecast": "",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-05-05",
+      "time": "19:30",
+      "ts": 1777984200000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-05",
+      "time": "21:00",
+      "ts": 1777989600000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "53.6",
+      "forecast": "53.7",
+      "previous": "54"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "05:45",
+      "ts": 1778021100000,
+      "curr": "NZD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "05:45",
+      "ts": 1778021100000,
+      "curr": "NZD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.3%",
+      "forecast": "5.4%",
+      "previous": "5.4%"
+    },
+    {
+      "date": "2026-05-06",
+      "time": "08:45",
+      "ts": 1778031900000,
+      "curr": "CNY",
+      "event": "RatingDog Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-06",
+      "time": "19:15",
+      "ts": 1778069700000,
+      "curr": "USD",
+      "event": "ADP Employment Change",
+      "impact": "High",
+      "actual": "109K",
+      "forecast": "99K",
+      "previous": "62K"
+    },
+    {
+      "date": "2026-05-07",
+      "time": "08:30",
+      "ts": 1778117400000,
+      "curr": "AUD",
+      "event": "Trade Balance (MoM)",
+      "impact": "High",
+      "actual": "-1841M",
+      "forecast": "4250M",
+      "previous": "5686M"
+    },
+    {
+      "date": "2026-05-07",
+      "time": "16:00",
+      "ts": 1778144400000,
+      "curr": "EUR",
+      "event": "Retail Sales (YoY)",
+      "impact": "High",
+      "actual": "1.2%",
+      "forecast": "1%",
+      "previous": "1.7%"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "14:00",
+      "ts": 1778223600000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-08",
+      "time": "19:20",
+      "ts": 1778242800000,
+      "curr": "GBP",
+      "event": "BoE's Governor Bailey speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-08",
+      "time": "19:30",
+      "ts": 1778243400000,
+      "curr": "CAD",
+      "event": "Net Change in Employment",
+      "impact": "High",
+      "actual": "-17.7K",
+      "forecast": "15K",
+      "previous": "14.1K"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "19:30",
+      "ts": 1778243400000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.9%",
+      "forecast": "6.7%",
+      "previous": "6.7%"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "19:30",
+      "ts": 1778243400000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings (MoM)",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "19:30",
+      "ts": 1778243400000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings (YoY)",
+      "impact": "High",
+      "actual": "3.6%",
+      "forecast": "3.8%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "19:30",
+      "ts": 1778243400000,
+      "curr": "USD",
+      "event": "Nonfarm Payrolls",
+      "impact": "High",
+      "actual": "115K",
+      "forecast": "62K",
+      "previous": "178K"
+    },
+    {
+      "date": "2026-05-08",
+      "time": "21:00",
+      "ts": 1778248800000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-08",
+      "time": "21:00",
+      "ts": 1778248800000,
+      "curr": "USD",
+      "event": "Michigan Consumer Sentiment Index",
+      "impact": "High",
+      "actual": "48.2",
+      "forecast": "49.5",
+      "previous": "49.8"
+    }
+  ]
+}

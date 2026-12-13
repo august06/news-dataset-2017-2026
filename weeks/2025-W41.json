@@ -1,0 +1,153 @@
+{
+  "weekKey": "2025-W41",
+  "weekStart": "2025-10-06",
+  "weekEnd": "2025-10-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 13,
+  "events": [
+    {
+      "date": "2025-10-06",
+      "time": "16:00",
+      "ts": 1759741200000,
+      "curr": "EUR",
+      "event": "Retail Sales (YoY)",
+      "impact": "High",
+      "actual": "1%",
+      "forecast": "",
+      "previous": "2.2%"
+    },
+    {
+      "date": "2025-10-07",
+      "time": "00:00",
+      "ts": 1759770000000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-07",
+      "time": "00:30",
+      "ts": 1759771800000,
+      "curr": "GBP",
+      "event": "BoE's Governor Bailey speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-07",
+      "time": "23:10",
+      "ts": 1759853400000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-08",
+      "time": "08:00",
+      "ts": 1759885200000,
+      "curr": "NZD",
+      "event": "RBNZ Interest Rate Decision",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.75%",
+      "previous": "3%"
+    },
+    {
+      "date": "2025-10-08",
+      "time": "08:00",
+      "ts": 1759885200000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Review",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-08",
+      "time": "08:45",
+      "ts": 1759887900000,
+      "curr": "JPY",
+      "event": "BoJ Governor Ueda speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-08",
+      "time": "23:00",
+      "ts": 1759939200000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-09",
+      "time": "01:00",
+      "ts": 1759946400000,
+      "curr": "USD",
+      "event": "FOMC Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-09",
+      "time": "19:30",
+      "ts": 1760013000000,
+      "curr": "USD",
+      "event": "Fed's Powell speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-10",
+      "time": "19:30",
+      "ts": 1760099400000,
+      "curr": "CAD",
+      "event": "Net Change in Employment",
+      "impact": "High",
+      "actual": "60.4K",
+      "forecast": "5K",
+      "previous": "-65.5K"
+    },
+    {
+      "date": "2025-10-10",
+      "time": "19:30",
+      "ts": 1760099400000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "7.1%",
+      "forecast": "7.2%",
+      "previous": "7.1%"
+    },
+    {
+      "date": "2025-10-10",
+      "time": "21:00",
+      "ts": 1760104800000,
+      "curr": "USD",
+      "event": "Michigan Consumer Sentiment Index",
+      "impact": "High",
+      "actual": "55",
+      "forecast": "54.2",
+      "previous": "55.1"
+    }
+  ]
+}

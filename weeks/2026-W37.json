@@ -1,0 +1,208 @@
+{
+  "weekKey": "2026-W37",
+  "weekStart": "2026-09-07",
+  "weekEnd": "2026-09-13",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2026-09-08",
+      "time": "06:50",
+      "ts": 1788825000000,
+      "curr": "JPY",
+      "event": "Gross Domestic Product (QoQ)",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-09-08",
+      "time": "20:15",
+      "ts": 1788873300000,
+      "curr": "GBP",
+      "event": "BoE Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-09-08",
+      "time": "20:15",
+      "ts": 1788873300000,
+      "curr": "GBP",
+      "event": "BoE's Governor Bailey speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-09-09",
+      "time": "08:30",
+      "ts": 1788917400000,
+      "curr": "CNY",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "0.8%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2026-09-10",
+      "time": "00:00",
+      "ts": 1788973200000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-09-10",
+      "time": "13:00",
+      "ts": 1789020000000,
+      "curr": "EUR",
+      "event": "Harmonized Index of Consumer Prices (YoY)",
+      "impact": "High",
+      "actual": "2.9%",
+      "forecast": "2.9%",
+      "previous": "2.9%"
+    },
+    {
+      "date": "2026-09-10",
+      "time": "19:15",
+      "ts": 1789042500000,
+      "curr": "EUR",
+      "event": "ECB Main Refinancing Operations Rate",
+      "impact": "High",
+      "actual": "2.65%",
+      "forecast": "2.65%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "2026-09-10",
+      "time": "19:15",
+      "ts": 1789042500000,
+      "curr": "EUR",
+      "event": "ECB Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-09-10",
+      "time": "19:15",
+      "ts": 1789042500000,
+      "curr": "EUR",
+      "event": "ECB Rate On Deposit Facility",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.5%",
+      "previous": "2.25%"
+    },
+    {
+      "date": "2026-09-10",
+      "time": "19:30",
+      "ts": 1789043400000,
+      "curr": "USD",
+      "event": "Producer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "4.6%",
+      "forecast": "4.6%",
+      "previous": "4.2%"
+    },
+    {
+      "date": "2026-09-10",
+      "time": "19:45",
+      "ts": 1789044300000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-09-11",
+      "time": "19:30",
+      "ts": 1789129800000,
+      "curr": "USD",
+      "event": "Consumer Price Index (MoM)",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2026-09-11",
+      "time": "19:30",
+      "ts": 1789129800000,
+      "curr": "USD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.4%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2026-09-11",
+      "time": "19:30",
+      "ts": 1789129800000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (MoM)",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2026-09-11",
+      "time": "19:30",
+      "ts": 1789129800000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.4%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "2026-09-11",
+      "time": "21:00",
+      "ts": 1789135200000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-09-11",
+      "time": "21:00",
+      "ts": 1789135200000,
+      "curr": "USD",
+      "event": "Michigan Consumer Sentiment Index",
+      "impact": "High",
+      "actual": "47.8",
+      "forecast": "51",
+      "previous": "51.7"
+    },
+    {
+      "date": "2026-09-12",
+      "time": "15:00",
+      "ts": 1789200000000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

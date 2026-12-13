@@ -1,0 +1,252 @@
+{
+  "weekKey": "2026-W05",
+  "weekStart": "2026-01-26",
+  "weekEnd": "2026-02-01",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2026-01-28",
+      "time": "00:00",
+      "ts": 1769533200000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-01-28",
+      "time": "07:30",
+      "ts": 1769560200000,
+      "curr": "AUD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "3.8%",
+      "forecast": "3.6%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2026-01-28",
+      "time": "07:30",
+      "ts": 1769560200000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI (YoY)",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "3.2%",
+      "previous": "3.2%"
+    },
+    {
+      "date": "2026-01-28",
+      "time": "21:45",
+      "ts": 1769611500000,
+      "curr": "CAD",
+      "event": "BoC Interest Rate Decision",
+      "impact": "High",
+      "actual": "2.25%",
+      "forecast": "2.25%",
+      "previous": "2.25%"
+    },
+    {
+      "date": "2026-01-28",
+      "time": "21:45",
+      "ts": 1769611500000,
+      "curr": "CAD",
+      "event": "BoC Monetary Policy Report",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-01-28",
+      "time": "21:45",
+      "ts": 1769611500000,
+      "curr": "CAD",
+      "event": "BoC Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-01-28",
+      "time": "22:30",
+      "ts": 1769614200000,
+      "curr": "CAD",
+      "event": "BoC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-01-29",
+      "time": "02:00",
+      "ts": 1769626800000,
+      "curr": "USD",
+      "event": "Fed Interest Rate Decision",
+      "impact": "High",
+      "actual": "3.75%",
+      "forecast": "3.75%",
+      "previous": "3.75%"
+    },
+    {
+      "date": "2026-01-29",
+      "time": "02:00",
+      "ts": 1769626800000,
+      "curr": "USD",
+      "event": "Fed Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-01-29",
+      "time": "02:30",
+      "ts": 1769628600000,
+      "curr": "USD",
+      "event": "FOMC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-01-30",
+      "time": "06:30",
+      "ts": 1769729400000,
+      "curr": "JPY",
+      "event": "Tokyo Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "1.5%",
+      "forecast": "",
+      "previous": "2%"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "06:30",
+      "ts": 1769729400000,
+      "curr": "JPY",
+      "event": "Tokyo CPI ex Food, Energy (YoY)",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.2%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "16:00",
+      "ts": 1769763600000,
+      "curr": "EUR",
+      "event": "Gross Domestic Product (QoQ)",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0%"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "16:00",
+      "ts": 1769763600000,
+      "curr": "EUR",
+      "event": "Gross Domestic Product (YoY)",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "17:00",
+      "ts": 1769767200000,
+      "curr": "EUR",
+      "event": "Gross Domestic Product s.a. (QoQ)",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "17:00",
+      "ts": 1769767200000,
+      "curr": "EUR",
+      "event": "Gross Domestic Product s.a. (YoY)",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "1.2%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "20:00",
+      "ts": 1769778000000,
+      "curr": "EUR",
+      "event": "Consumer Price Index (MoM)",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0%",
+      "previous": "0%"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "20:00",
+      "ts": 1769778000000,
+      "curr": "EUR",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "2.2%",
+      "previous": "1.8%"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "20:00",
+      "ts": 1769778000000,
+      "curr": "EUR",
+      "event": "Harmonized Index of Consumer Prices (YoY)",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "2%",
+      "previous": "2%"
+    },
+    {
+      "date": "2026-01-30",
+      "time": "20:30",
+      "ts": 1769779800000,
+      "curr": "USD",
+      "event": "Producer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "2.9%",
+      "previous": "3%"
+    },
+    {
+      "date": "2026-01-31",
+      "time": "08:30",
+      "ts": 1769823000000,
+      "curr": "CNY",
+      "event": "NBS Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.3",
+      "forecast": "50",
+      "previous": "50.1"
+    },
+    {
+      "date": "2026-01-31",
+      "time": "08:30",
+      "ts": 1769823000000,
+      "curr": "CNY",
+      "event": "NBS Non-Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.4",
+      "forecast": "50.3",
+      "previous": "50.2"
+    }
+  ]
+}

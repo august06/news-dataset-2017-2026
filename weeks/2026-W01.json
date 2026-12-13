@@ -1,0 +1,54 @@
+{
+  "weekKey": "2026-W01",
+  "weekStart": "2025-12-29",
+  "weekEnd": "2026-01-04",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 4,
+  "events": [
+    {
+      "date": "2025-12-31",
+      "time": "02:00",
+      "ts": 1767121200000,
+      "curr": "USD",
+      "event": "FOMC Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-12-31",
+      "time": "08:30",
+      "ts": 1767144600000,
+      "curr": "CNY",
+      "event": "NBS Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.1",
+      "forecast": "49.2",
+      "previous": "49.2"
+    },
+    {
+      "date": "2025-12-31",
+      "time": "08:30",
+      "ts": 1767144600000,
+      "curr": "CNY",
+      "event": "NBS Non-Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.2",
+      "forecast": "49.8",
+      "previous": "49.5"
+    },
+    {
+      "date": "2025-12-31",
+      "time": "08:45",
+      "ts": 1767145500000,
+      "curr": "CNY",
+      "event": "RatingDog Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "weekKey": "2025-W48",
+  "weekStart": "2025-11-24",
+  "weekEnd": "2025-11-30",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 22,
+  "events": [
+    {
+      "date": "2025-11-24",
+      "time": "21:45",
+      "ts": 1763995500000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-11-25",
+      "time": "20:30",
+      "ts": 1764077400000,
+      "curr": "USD",
+      "event": "Producer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "2.7%",
+      "previous": "2.8%"
+    },
+    {
+      "date": "2025-11-25",
+      "time": "20:30",
+      "ts": 1764077400000,
+      "curr": "USD",
+      "event": "Retail Sales (MoM)",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.4%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2025-11-25",
+      "time": "20:30",
+      "ts": 1764077400000,
+      "curr": "USD",
+      "event": "Retail Sales Control Group",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.3%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "2025-11-26",
+      "time": "07:30",
+      "ts": 1764117000000,
+      "curr": "AUD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "3.8%",
+      "forecast": "3.6%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2025-11-26",
+      "time": "07:30",
+      "ts": 1764117000000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI (YoY)",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "",
+      "previous": "3.2%"
+    },
+    {
+      "date": "2025-11-26",
+      "time": "08:00",
+      "ts": 1764118800000,
+      "curr": "NZD",
+      "event": "RBNZ Interest Rate Decision",
+      "impact": "High",
+      "actual": "2.25%",
+      "forecast": "2.25%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "2025-11-26",
+      "time": "08:00",
+      "ts": 1764118800000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Review",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-11-26",
+      "time": "08:00",
+      "ts": 1764118800000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-11-26",
+      "time": "09:00",
+      "ts": 1764122400000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-11-27",
+      "time": "00:00",
+      "ts": 1764176400000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-11-27",
+      "time": "04:45",
+      "ts": 1764193500000,
+      "curr": "NZD",
+      "event": "Retail Sales (QoQ)",
+      "impact": "High",
+      "actual": "1.9%",
+      "forecast": "0.6%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2025-11-28",
+      "time": "06:30",
+      "ts": 1764286200000,
+      "curr": "JPY",
+      "event": "Tokyo Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "2.7%",
+      "forecast": "2.7%",
+      "previous": "2.8%"
+    },
+    {
+      "date": "2025-11-28",
+      "time": "06:30",
+      "ts": 1764286200000,
+      "curr": "JPY",
+      "event": "Tokyo CPI ex Food, Energy (YoY)",
+      "impact": "High",
+      "actual": "2.8%",
+      "forecast": "",
+      "previous": "2.8%"
+    },
+    {
+      "date": "2025-11-28",
+      "time": "14:00",
+      "ts": 1764313200000,
+      "curr": "EUR",
+      "event": "Retail Sales (YoY)",
+      "impact": "High",
+      "actual": "0.9%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2025-11-28",
+      "time": "15:00",
+      "ts": 1764316800000,
+      "curr": "CHF",
+      "event": "Gross Domestic Product (QoQ)",
+      "impact": "High",
+      "actual": "-0.5%",
+      "forecast": "-0.4%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2025-11-28",
+      "time": "20:00",
+      "ts": 1764334800000,
+      "curr": "EUR",
+      "event": "Consumer Price Index (MoM)",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "-0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2025-11-28",
+      "time": "20:00",
+      "ts": 1764334800000,
+      "curr": "EUR",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "2.4%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2025-11-28",
+      "time": "20:00",
+      "ts": 1764334800000,
+      "curr": "EUR",
+      "event": "Harmonized Index of Consumer Prices (YoY)",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "2.4%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2025-11-28",
+      "time": "20:30",
+      "ts": 1764336600000,
+      "curr": "CAD",
+      "event": "Gross Domestic Product Annualized",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "0.5%",
+      "previous": "-1.6%"
+    },
+    {
+      "date": "2025-11-30",
+      "time": "08:30",
+      "ts": 1764466200000,
+      "curr": "CNY",
+      "event": "NBS Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.2",
+      "forecast": "49.2",
+      "previous": "49"
+    },
+    {
+      "date": "2025-11-30",
+      "time": "08:30",
+      "ts": 1764466200000,
+      "curr": "CNY",
+      "event": "NBS Non-Manufacturing PMI",
+      "impact": "High",
+      "actual": "49.5",
+      "forecast": "",
+      "previous": "50.1"
+    }
+  ]
+}

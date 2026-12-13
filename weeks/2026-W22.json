@@ -1,0 +1,241 @@
+{
+  "weekKey": "2026-W22",
+  "weekStart": "2026-05-25",
+  "weekEnd": "2026-05-31",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 21,
+  "events": [
+    {
+      "date": "2026-05-25",
+      "time": "01:00",
+      "ts": 1779645600000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-27",
+      "time": "07:00",
+      "ts": 1779840000000,
+      "curr": "JPY",
+      "event": "BoJ Governor Ueda speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-27",
+      "time": "08:30",
+      "ts": 1779845400000,
+      "curr": "AUD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "4.4%",
+      "previous": "4.6%"
+    },
+    {
+      "date": "2026-05-27",
+      "time": "08:30",
+      "ts": 1779845400000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI (YoY)",
+      "impact": "High",
+      "actual": "3.4%",
+      "forecast": "3.4%",
+      "previous": "3.3%"
+    },
+    {
+      "date": "2026-05-27",
+      "time": "09:00",
+      "ts": 1779847200000,
+      "curr": "NZD",
+      "event": "RBNZ Interest Rate Decision",
+      "impact": "High",
+      "actual": "2.25%",
+      "forecast": "2.25%",
+      "previous": "2.25%"
+    },
+    {
+      "date": "2026-05-27",
+      "time": "09:00",
+      "ts": 1779847200000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Review",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-27",
+      "time": "09:00",
+      "ts": 1779847200000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-27",
+      "time": "10:00",
+      "ts": 1779850800000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-28",
+      "time": "09:00",
+      "ts": 1779933600000,
+      "curr": "NZD",
+      "event": "Budget Release",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-28",
+      "time": "14:20",
+      "ts": 1779952800000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-28",
+      "time": "19:30",
+      "ts": 1779971400000,
+      "curr": "USD",
+      "event": "Core Personal Consumption Expenditures - Price Index (MoM)",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-05-28",
+      "time": "19:30",
+      "ts": 1779971400000,
+      "curr": "USD",
+      "event": "Core Personal Consumption Expenditures - Price Index (YoY)",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "3.3%",
+      "previous": "3.2%"
+    },
+    {
+      "date": "2026-05-29",
+      "time": "06:30",
+      "ts": 1780011000000,
+      "curr": "JPY",
+      "event": "Tokyo Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "",
+      "previous": "1.5%"
+    },
+    {
+      "date": "2026-05-29",
+      "time": "06:30",
+      "ts": 1780011000000,
+      "curr": "JPY",
+      "event": "Tokyo CPI ex Food, Energy (YoY)",
+      "impact": "High",
+      "actual": "1.6%",
+      "forecast": "",
+      "previous": "1.9%"
+    },
+    {
+      "date": "2026-05-29",
+      "time": "15:20",
+      "ts": 1780042800000,
+      "curr": "GBP",
+      "event": "BoE's Governor Bailey speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-05-29",
+      "time": "19:00",
+      "ts": 1780056000000,
+      "curr": "EUR",
+      "event": "Consumer Price Index (MoM)",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "0.1%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2026-05-29",
+      "time": "19:00",
+      "ts": 1780056000000,
+      "curr": "EUR",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "2.8%",
+      "previous": "2.9%"
+    },
+    {
+      "date": "2026-05-29",
+      "time": "19:00",
+      "ts": 1780056000000,
+      "curr": "EUR",
+      "event": "Harmonized Index of Consumer Prices (YoY)",
+      "impact": "High",
+      "actual": "2.7%",
+      "forecast": "2.8%",
+      "previous": "2.9%"
+    },
+    {
+      "date": "2026-05-29",
+      "time": "19:30",
+      "ts": 1780057800000,
+      "curr": "CAD",
+      "event": "Gross Domestic Product Annualized",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "1.5%",
+      "previous": "-0.6%"
+    },
+    {
+      "date": "2026-05-31",
+      "time": "08:30",
+      "ts": 1780191000000,
+      "curr": "CNY",
+      "event": "NBS Manufacturing PMI",
+      "impact": "High",
+      "actual": "50",
+      "forecast": "50",
+      "previous": "50.3"
+    },
+    {
+      "date": "2026-05-31",
+      "time": "08:30",
+      "ts": 1780191000000,
+      "curr": "CNY",
+      "event": "NBS Non-Manufacturing PMI",
+      "impact": "High",
+      "actual": "50.1",
+      "forecast": "49.5",
+      "previous": "49.4"
+    }
+  ]
+}

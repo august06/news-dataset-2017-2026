@@ -1,0 +1,164 @@
+{
+  "weekKey": "2025-W15",
+  "weekStart": "2025-04-07",
+  "weekEnd": "2025-04-13",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 14,
+  "events": [
+    {
+      "date": "2025-04-09",
+      "time": "09:00",
+      "ts": 1744164000000,
+      "curr": "NZD",
+      "event": "RBNZ Interest Rate Decision",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "3.5%",
+      "previous": "3.75%"
+    },
+    {
+      "date": "2025-04-09",
+      "time": "09:00",
+      "ts": 1744164000000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Review",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-09",
+      "time": "13:15",
+      "ts": 1744179300000,
+      "curr": "JPY",
+      "event": "BoJ Governor Ueda speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-10",
+      "time": "01:00",
+      "ts": 1744221600000,
+      "curr": "USD",
+      "event": "FOMC Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-10",
+      "time": "08:30",
+      "ts": 1744248600000,
+      "curr": "CNY",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "-0.7%"
+    },
+    {
+      "date": "2025-04-10",
+      "time": "17:00",
+      "ts": 1744279200000,
+      "curr": "AUD",
+      "event": "RBA Governor Bullock speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-10",
+      "time": "19:30",
+      "ts": 1744288200000,
+      "curr": "USD",
+      "event": "Consumer Price Index (MoM)",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "0.1%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2025-04-10",
+      "time": "19:30",
+      "ts": 1744288200000,
+      "curr": "USD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.6%",
+      "previous": "2.8%"
+    },
+    {
+      "date": "2025-04-10",
+      "time": "19:30",
+      "ts": 1744288200000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (MoM)",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2025-04-10",
+      "time": "19:30",
+      "ts": 1744288200000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "2.8%",
+      "forecast": "3%",
+      "previous": "3.1%"
+    },
+    {
+      "date": "2025-04-11",
+      "time": "13:00",
+      "ts": 1744351200000,
+      "curr": "EUR",
+      "event": "Harmonized Index of Consumer Prices (YoY)",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "2.3%",
+      "previous": "2.3%"
+    },
+    {
+      "date": "2025-04-11",
+      "time": "16:45",
+      "ts": 1744364700000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-11",
+      "time": "19:30",
+      "ts": 1744374600000,
+      "curr": "USD",
+      "event": "Producer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "3.6%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2025-04-11",
+      "time": "21:00",
+      "ts": 1744380000000,
+      "curr": "USD",
+      "event": "Michigan Consumer Sentiment Index",
+      "impact": "High",
+      "actual": "50.8",
+      "forecast": "54.5",
+      "previous": "57"
+    }
+  ]
+}

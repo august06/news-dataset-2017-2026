@@ -1,0 +1,197 @@
+{
+  "weekKey": "2025-W37",
+  "weekStart": "2025-09-08",
+  "weekEnd": "2025-09-14",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2025-09-08",
+      "time": "06:50",
+      "ts": 1757289000000,
+      "curr": "JPY",
+      "event": "Gross Domestic Product (QoQ)",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2025-09-08",
+      "time": "20:00",
+      "ts": 1757336400000,
+      "curr": "EUR",
+      "event": "No-confidence motion against French PM",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-09-09",
+      "time": "21:00",
+      "ts": 1757426400000,
+      "curr": "USD",
+      "event": "Nonfarm Payrolls Benchmark Revision",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-09-10",
+      "time": "08:30",
+      "ts": 1757467800000,
+      "curr": "CNY",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "-0.2%",
+      "previous": "0%"
+    },
+    {
+      "date": "2025-09-10",
+      "time": "18:45",
+      "ts": 1757504700000,
+      "curr": "CHF",
+      "event": "SNB Chairman Schlegel speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-09-10",
+      "time": "19:30",
+      "ts": 1757507400000,
+      "curr": "USD",
+      "event": "Producer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "2.8%",
+      "forecast": "3.5%",
+      "previous": "3.7%"
+    },
+    {
+      "date": "2025-09-11",
+      "time": "06:15",
+      "ts": 1757546100000,
+      "curr": "NZD",
+      "event": "RBNZ's Governor Hawkesby speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-09-11",
+      "time": "19:15",
+      "ts": 1757592900000,
+      "curr": "EUR",
+      "event": "ECB Main Refinancing Operations Rate",
+      "impact": "High",
+      "actual": "2.15%",
+      "forecast": "2.15%",
+      "previous": "2.15%"
+    },
+    {
+      "date": "2025-09-11",
+      "time": "19:15",
+      "ts": 1757592900000,
+      "curr": "EUR",
+      "event": "ECB Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-09-11",
+      "time": "19:15",
+      "ts": 1757592900000,
+      "curr": "EUR",
+      "event": "ECB Rate On Deposit Facility",
+      "impact": "High",
+      "actual": "2%",
+      "forecast": "2%",
+      "previous": "2%"
+    },
+    {
+      "date": "2025-09-11",
+      "time": "19:30",
+      "ts": 1757593800000,
+      "curr": "USD",
+      "event": "Consumer Price Index (MoM)",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2025-09-11",
+      "time": "19:30",
+      "ts": 1757593800000,
+      "curr": "USD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "2.9%",
+      "forecast": "2.9%",
+      "previous": "2.7%"
+    },
+    {
+      "date": "2025-09-11",
+      "time": "19:30",
+      "ts": 1757593800000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (MoM)",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2025-09-11",
+      "time": "19:30",
+      "ts": 1757593800000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "3.1%",
+      "forecast": "3.1%",
+      "previous": "3.1%"
+    },
+    {
+      "date": "2025-09-11",
+      "time": "19:45",
+      "ts": 1757594700000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-09-12",
+      "time": "13:00",
+      "ts": 1757656800000,
+      "curr": "EUR",
+      "event": "Harmonized Index of Consumer Prices (YoY)",
+      "impact": "High",
+      "actual": "2.1%",
+      "forecast": "2.1%",
+      "previous": "2.1%"
+    },
+    {
+      "date": "2025-09-12",
+      "time": "21:00",
+      "ts": 1757685600000,
+      "curr": "USD",
+      "event": "Michigan Consumer Sentiment Index",
+      "impact": "High",
+      "actual": "55.4",
+      "forecast": "58",
+      "previous": "58.2"
+    }
+  ]
+}

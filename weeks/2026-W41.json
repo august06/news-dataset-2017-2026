@@ -1,0 +1,98 @@
+{
+  "weekKey": "2026-W41",
+  "weekStart": "2026-10-05",
+  "weekEnd": "2026-10-11",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 8,
+  "events": [
+    {
+      "date": "2026-10-05",
+      "time": "21:00",
+      "ts": 1791208800000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "54.9",
+      "forecast": "55",
+      "previous": "55.4"
+    },
+    {
+      "date": "2026-10-06",
+      "time": "13:35",
+      "ts": 1791268500000,
+      "curr": "JPY",
+      "event": "BoJ Governor Ueda speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-06",
+      "time": "16:00",
+      "ts": 1791277200000,
+      "curr": "EUR",
+      "event": "Retail Sales (YoY)",
+      "impact": "High",
+      "actual": "0.8%",
+      "forecast": "1%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2026-10-08",
+      "time": "01:00",
+      "ts": 1791396000000,
+      "curr": "USD",
+      "event": "FOMC Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-08",
+      "time": "15:00",
+      "ts": 1791446400000,
+      "curr": "NZD",
+      "event": "RBNZ's Breman speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-08",
+      "time": "19:15",
+      "ts": 1791461700000,
+      "curr": "GBP",
+      "event": "BoE's Governor Bailey speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-10-09",
+      "time": "19:30",
+      "ts": 1791549000000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.5%",
+      "forecast": "6.5%",
+      "previous": "6.4%"
+    },
+    {
+      "date": "2026-10-09",
+      "time": "21:00",
+      "ts": 1791554400000,
+      "curr": "USD",
+      "event": "Michigan Consumer Sentiment Index",
+      "impact": "High",
+      "actual": "46.3",
+      "forecast": "47.6",
+      "previous": "48.1"
+    }
+  ]
+}

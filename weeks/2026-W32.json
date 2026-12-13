@@ -1,0 +1,197 @@
+{
+  "weekKey": "2026-W32",
+  "weekStart": "2026-08-03",
+  "weekEnd": "2026-08-09",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 17,
+  "events": [
+    {
+      "date": "2026-08-03",
+      "time": "08:45",
+      "ts": 1785721500000,
+      "curr": "CNY",
+      "event": "RatingDog Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "51.5",
+      "previous": ""
+    },
+    {
+      "date": "2026-08-03",
+      "time": "13:00",
+      "ts": 1785736800000,
+      "curr": "EUR",
+      "event": "Retail Sales (YoY)",
+      "impact": "High",
+      "actual": "-0.2%",
+      "forecast": "",
+      "previous": "1.8%"
+    },
+    {
+      "date": "2026-08-03",
+      "time": "13:30",
+      "ts": 1785738600000,
+      "curr": "CHF",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2026-08-03",
+      "time": "21:00",
+      "ts": 1785765600000,
+      "curr": "USD",
+      "event": "ISM Manufacturing PMI",
+      "impact": "High",
+      "actual": "55.6",
+      "forecast": "54",
+      "previous": "53.3"
+    },
+    {
+      "date": "2026-08-05",
+      "time": "05:45",
+      "ts": 1785883500000,
+      "curr": "NZD",
+      "event": "Employment Change",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.2%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2026-08-05",
+      "time": "05:45",
+      "ts": 1785883500000,
+      "curr": "NZD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "5.6%",
+      "forecast": "5.4%",
+      "previous": "5.3%"
+    },
+    {
+      "date": "2026-08-05",
+      "time": "08:45",
+      "ts": 1785894300000,
+      "curr": "CNY",
+      "event": "RatingDog Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "53.7",
+      "previous": ""
+    },
+    {
+      "date": "2026-08-05",
+      "time": "19:15",
+      "ts": 1785932100000,
+      "curr": "USD",
+      "event": "ADP Employment Change",
+      "impact": "High",
+      "actual": "44K",
+      "forecast": "70K",
+      "previous": "98K"
+    },
+    {
+      "date": "2026-08-05",
+      "time": "21:00",
+      "ts": 1785938400000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "54.1",
+      "forecast": "54.5",
+      "previous": "54"
+    },
+    {
+      "date": "2026-08-06",
+      "time": "08:30",
+      "ts": 1785979800000,
+      "curr": "AUD",
+      "event": "Trade Balance (MoM)",
+      "impact": "High",
+      "actual": "1929M",
+      "forecast": "-1100M",
+      "previous": "-3018M"
+    },
+    {
+      "date": "2026-08-06",
+      "time": "16:00",
+      "ts": 1786006800000,
+      "curr": "EUR",
+      "event": "Retail Sales (YoY)",
+      "impact": "High",
+      "actual": "0.7%",
+      "forecast": "1%",
+      "previous": "1.6%"
+    },
+    {
+      "date": "2026-08-07",
+      "time": "19:30",
+      "ts": 1786105800000,
+      "curr": "CAD",
+      "event": "Net Change in Employment",
+      "impact": "High",
+      "actual": "75.1K",
+      "forecast": "15K",
+      "previous": "18.2K"
+    },
+    {
+      "date": "2026-08-07",
+      "time": "19:30",
+      "ts": 1786105800000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.4%",
+      "forecast": "6.5%",
+      "previous": "6.5%"
+    },
+    {
+      "date": "2026-08-07",
+      "time": "19:30",
+      "ts": 1786105800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings (MoM)",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-08-07",
+      "time": "19:30",
+      "ts": 1786105800000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings (YoY)",
+      "impact": "High",
+      "actual": "3.2%",
+      "forecast": "3.5%",
+      "previous": "3.5%"
+    },
+    {
+      "date": "2026-08-07",
+      "time": "19:30",
+      "ts": 1786105800000,
+      "curr": "USD",
+      "event": "Nonfarm Payrolls",
+      "impact": "High",
+      "actual": "-23K",
+      "forecast": "80K",
+      "previous": "57K"
+    },
+    {
+      "date": "2026-08-09",
+      "time": "08:30",
+      "ts": 1786239000000,
+      "curr": "CNY",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.8%",
+      "previous": "1%"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "weekKey": "2026-W07",
+  "weekStart": "2026-02-09",
+  "weekEnd": "2026-02-15",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 20,
+  "events": [
+    {
+      "date": "2026-02-09",
+      "time": "23:00",
+      "ts": 1770652800000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-02-10",
+      "time": "20:30",
+      "ts": 1770730200000,
+      "curr": "USD",
+      "event": "Retail Sales (MoM)",
+      "impact": "High",
+      "actual": "0%",
+      "forecast": "0.4%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2026-02-10",
+      "time": "20:30",
+      "ts": 1770730200000,
+      "curr": "USD",
+      "event": "Retail Sales Control Group",
+      "impact": "High",
+      "actual": "-0.1%",
+      "forecast": "",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "08:30",
+      "ts": 1770773400000,
+      "curr": "CNY",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.4%",
+      "previous": "0.8%"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "20:30",
+      "ts": 1770816600000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings (MoM)",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "20:30",
+      "ts": 1770816600000,
+      "curr": "USD",
+      "event": "Average Hourly Earnings (YoY)",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.6%",
+      "previous": "3.8%"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "20:30",
+      "ts": 1770816600000,
+      "curr": "USD",
+      "event": "Nonfarm Payrolls",
+      "impact": "High",
+      "actual": "130K",
+      "forecast": "70K",
+      "previous": "50K"
+    },
+    {
+      "date": "2026-02-11",
+      "time": "20:30",
+      "ts": 1770816600000,
+      "curr": "USD",
+      "event": "Nonfarm Payrolls Benchmark Revision",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-02-12",
+      "time": "14:00",
+      "ts": 1770879600000,
+      "curr": "GBP",
+      "event": "Gross Domestic Product (QoQ)",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.2%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2026-02-12",
+      "time": "14:00",
+      "ts": 1770879600000,
+      "curr": "GBP",
+      "event": "Gross Domestic Product (YoY)",
+      "impact": "High",
+      "actual": "1%",
+      "forecast": "1.2%",
+      "previous": "1.3%"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "09:00",
+      "ts": 1770948000000,
+      "curr": "NZD",
+      "event": "RBNZ Inflation Expectations (QoQ)",
+      "impact": "High",
+      "actual": "2.37%",
+      "forecast": "",
+      "previous": "2.28%"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "14:30",
+      "ts": 1770967800000,
+      "curr": "CHF",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "17:00",
+      "ts": 1770976800000,
+      "curr": "EUR",
+      "event": "Gross Domestic Product s.a. (QoQ)",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "17:00",
+      "ts": 1770976800000,
+      "curr": "EUR",
+      "event": "Gross Domestic Product s.a. (YoY)",
+      "impact": "High",
+      "actual": "1.4%",
+      "forecast": "1.3%",
+      "previous": "1.4%"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "20:30",
+      "ts": 1770989400000,
+      "curr": "USD",
+      "event": "Consumer Price Index (MoM)",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "20:30",
+      "ts": 1770989400000,
+      "curr": "USD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.5%",
+      "previous": "2.7%"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "20:30",
+      "ts": 1770989400000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (MoM)",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "2026-02-13",
+      "time": "20:30",
+      "ts": 1770989400000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.5%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2026-02-14",
+      "time": "23:30",
+      "ts": 1771086600000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-02-15",
+      "time": "16:30",
+      "ts": 1771147800000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "weekKey": "2026-W28",
+  "weekStart": "2026-07-06",
+  "weekEnd": "2026-07-12",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 11,
+  "events": [
+    {
+      "date": "2026-07-06",
+      "time": "16:00",
+      "ts": 1783328400000,
+      "curr": "EUR",
+      "event": "Retail Sales (YoY)",
+      "impact": "High",
+      "actual": "1.6%",
+      "forecast": "1.6%",
+      "previous": "1%"
+    },
+    {
+      "date": "2026-07-06",
+      "time": "21:00",
+      "ts": 1783346400000,
+      "curr": "USD",
+      "event": "ISM Services PMI",
+      "impact": "High",
+      "actual": "54",
+      "forecast": "54",
+      "previous": "54.5"
+    },
+    {
+      "date": "2026-07-06",
+      "time": "23:00",
+      "ts": 1783353600000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-07-08",
+      "time": "09:00",
+      "ts": 1783476000000,
+      "curr": "NZD",
+      "event": "RBNZ Interest Rate Decision",
+      "impact": "High",
+      "actual": "2.5%",
+      "forecast": "2.5%",
+      "previous": "2.25%"
+    },
+    {
+      "date": "2026-07-08",
+      "time": "09:00",
+      "ts": 1783476000000,
+      "curr": "NZD",
+      "event": "RBNZ Monetary Policy Review",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-07-08",
+      "time": "10:00",
+      "ts": 1783479600000,
+      "curr": "NZD",
+      "event": "RBNZ Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-07-09",
+      "time": "01:00",
+      "ts": 1783533600000,
+      "curr": "USD",
+      "event": "FOMC Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-07-09",
+      "time": "08:30",
+      "ts": 1783560600000,
+      "curr": "CNY",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "1%",
+      "forecast": "1.1%",
+      "previous": "1.2%"
+    },
+    {
+      "date": "2026-07-10",
+      "time": "13:00",
+      "ts": 1783663200000,
+      "curr": "EUR",
+      "event": "Harmonized Index of Consumer Prices (YoY)",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.4%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "2026-07-10",
+      "time": "19:30",
+      "ts": 1783686600000,
+      "curr": "CAD",
+      "event": "Net Change in Employment",
+      "impact": "High",
+      "actual": "18.2K",
+      "forecast": "10K",
+      "previous": "87.8K"
+    },
+    {
+      "date": "2026-07-10",
+      "time": "19:30",
+      "ts": 1783686600000,
+      "curr": "CAD",
+      "event": "Unemployment Rate",
+      "impact": "High",
+      "actual": "6.5%",
+      "forecast": "6.6%",
+      "previous": "6.6%"
+    }
+  ]
+}

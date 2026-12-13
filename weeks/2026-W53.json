@@ -1,0 +1,32 @@
+{
+  "weekKey": "2026-W53",
+  "weekStart": "2026-12-28",
+  "weekEnd": "2027-01-03",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 2,
+  "events": [
+    {
+      "date": "2026-12-31",
+      "time": "08:30",
+      "ts": 1798680600000,
+      "curr": "CNY",
+      "event": "NBS Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": "49.4"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:30",
+      "ts": 1798680600000,
+      "curr": "CNY",
+      "event": "NBS Non-Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": "49.7"
+    }
+  ]
+}

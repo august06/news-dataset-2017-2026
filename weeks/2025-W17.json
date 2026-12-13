@@ -1,0 +1,186 @@
+{
+  "weekKey": "2025-W17",
+  "weekStart": "2025-04-21",
+  "weekEnd": "2025-04-27",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 16,
+  "events": [
+    {
+      "date": "2025-04-22",
+      "time": "21:00",
+      "ts": 1745330400000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-23",
+      "time": "14:30",
+      "ts": 1745393400000,
+      "curr": "EUR",
+      "event": "HCOB Composite PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "50.4",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-23",
+      "time": "14:30",
+      "ts": 1745393400000,
+      "curr": "EUR",
+      "event": "HCOB Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "47.6",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-23",
+      "time": "14:30",
+      "ts": 1745393400000,
+      "curr": "EUR",
+      "event": "HCOB Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "50.2",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-23",
+      "time": "15:00",
+      "ts": 1745395200000,
+      "curr": "EUR",
+      "event": "HCOB Composite PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "50.3",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-23",
+      "time": "15:00",
+      "ts": 1745395200000,
+      "curr": "EUR",
+      "event": "HCOB Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "47.5",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-23",
+      "time": "15:00",
+      "ts": 1745395200000,
+      "curr": "EUR",
+      "event": "HCOB Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "50.5",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-23",
+      "time": "15:30",
+      "ts": 1745397000000,
+      "curr": "GBP",
+      "event": "S&P Global Composite PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "50.4",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-23",
+      "time": "15:30",
+      "ts": 1745397000000,
+      "curr": "GBP",
+      "event": "S&P Global Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "44",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-23",
+      "time": "15:30",
+      "ts": 1745397000000,
+      "curr": "GBP",
+      "event": "S&P Global Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "51.3",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-23",
+      "time": "20:45",
+      "ts": 1745415900000,
+      "curr": "USD",
+      "event": "S&P Global Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "49.4",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-23",
+      "time": "20:45",
+      "ts": 1745415900000,
+      "curr": "USD",
+      "event": "S&P Global Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "52.8",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-24",
+      "time": "00:15",
+      "ts": 1745428500000,
+      "curr": "GBP",
+      "event": "BoE's Governor Bailey speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-04-25",
+      "time": "06:30",
+      "ts": 1745537400000,
+      "curr": "JPY",
+      "event": "Tokyo Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "3.5%",
+      "forecast": "",
+      "previous": "2.9%"
+    },
+    {
+      "date": "2025-04-25",
+      "time": "06:30",
+      "ts": 1745537400000,
+      "curr": "JPY",
+      "event": "Tokyo CPI ex Food, Energy (YoY)",
+      "impact": "High",
+      "actual": "3.1%",
+      "forecast": "",
+      "previous": "2.2%"
+    },
+    {
+      "date": "2025-04-25",
+      "time": "13:00",
+      "ts": 1745560800000,
+      "curr": "GBP",
+      "event": "Retail Sales (MoM)",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "-0.4%",
+      "previous": "1%"
+    }
+  ]
+}

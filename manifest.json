@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "source": "Forex Factory (High Impact / Red News Only)",
+  "source": "Forex Factory + FXStreet (High Impact / Red News Only)",
   "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
-  "updatedAt": "2026-12-13T09:25:06.520Z",
+  "updatedAt": "2026-12-13T09:34:37.404Z",
   "fromDate": "2017-01-01",
-  "toDate": "2026-12-18",
-  "totalWeeks": 429,
-  "totalRedEvents": 6735,
-  "usdRedEvents": 2471,
-  "archiveGzipKB": 103,
+  "toDate": "2026-12-31",
+  "totalWeeks": 518,
+  "totalRedEvents": 9007,
+  "usdRedEvents": 2982,
+  "archiveGzipKB": 132,
   "byYear": {
     "2017": {
       "weeks": 53,
@@ -51,14 +51,14 @@
       "usdRedEvents": 373
     },
     "2025": {
-      "weeks": 14,
-      "redEvents": 250,
-      "usdRedEvents": 111
+      "weeks": 53,
+      "redEvents": 1214,
+      "usdRedEvents": 324
     },
     "2026": {
-      "weeks": 2,
-      "redEvents": 44,
-      "usdRedEvents": 12
+      "weeks": 52,
+      "redEvents": 1352,
+      "usdRedEvents": 310
     }
   }
 }

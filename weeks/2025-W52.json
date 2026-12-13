@@ -1,0 +1,87 @@
+{
+  "weekKey": "2025-W52",
+  "weekStart": "2025-12-22",
+  "weekEnd": "2025-12-28",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 7,
+  "events": [
+    {
+      "date": "2025-12-22",
+      "time": "14:00",
+      "ts": 1766386800000,
+      "curr": "GBP",
+      "event": "Gross Domestic Product (QoQ)",
+      "impact": "High",
+      "actual": "0.1%",
+      "forecast": "0.1%",
+      "previous": "0.1%"
+    },
+    {
+      "date": "2025-12-22",
+      "time": "14:00",
+      "ts": 1766386800000,
+      "curr": "GBP",
+      "event": "Gross Domestic Product (YoY)",
+      "impact": "High",
+      "actual": "1.3%",
+      "forecast": "1.3%",
+      "previous": "1.3%"
+    },
+    {
+      "date": "2025-12-23",
+      "time": "07:30",
+      "ts": 1766449800000,
+      "curr": "AUD",
+      "event": "RBA Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-12-23",
+      "time": "20:30",
+      "ts": 1766496600000,
+      "curr": "USD",
+      "event": "Gross Domestic Product Annualized",
+      "impact": "High",
+      "actual": "4.3%",
+      "forecast": "3.3%",
+      "previous": "3.8%"
+    },
+    {
+      "date": "2025-12-25",
+      "time": "10:00",
+      "ts": 1766631600000,
+      "curr": "JPY",
+      "event": "BoJ Governor Ueda speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-12-26",
+      "time": "06:30",
+      "ts": 1766705400000,
+      "curr": "JPY",
+      "event": "Tokyo Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "2%",
+      "forecast": "",
+      "previous": "2.7%"
+    },
+    {
+      "date": "2025-12-26",
+      "time": "06:30",
+      "ts": 1766705400000,
+      "curr": "JPY",
+      "event": "Tokyo CPI ex Food, Energy (YoY)",
+      "impact": "High",
+      "actual": "2.6%",
+      "forecast": "",
+      "previous": "2.8%"
+    }
+  ]
+}

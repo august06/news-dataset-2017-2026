@@ -1,0 +1,208 @@
+{
+  "weekKey": "2026-W24",
+  "weekStart": "2026-06-08",
+  "weekEnd": "2026-06-14",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 18,
+  "events": [
+    {
+      "date": "2026-06-08",
+      "time": "06:50",
+      "ts": 1780876200000,
+      "curr": "JPY",
+      "event": "Gross Domestic Product (QoQ)",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.3%",
+      "previous": "0.5%"
+    },
+    {
+      "date": "2026-06-09",
+      "time": "12:30",
+      "ts": 1780983000000,
+      "curr": "IDR",
+      "event": "Bank Indonesia Rate",
+      "impact": "High",
+      "actual": "5.5%",
+      "forecast": "",
+      "previous": "5.25%"
+    },
+    {
+      "date": "2026-06-09",
+      "time": "23:30",
+      "ts": 1781022600000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-06-10",
+      "time": "08:30",
+      "ts": 1781055000000,
+      "curr": "CNY",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "1.2%",
+      "forecast": "1.3%",
+      "previous": "1.2%"
+    },
+    {
+      "date": "2026-06-10",
+      "time": "19:30",
+      "ts": 1781094600000,
+      "curr": "USD",
+      "event": "Consumer Price Index (MoM)",
+      "impact": "High",
+      "actual": "0.5%",
+      "forecast": "0.5%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "2026-06-10",
+      "time": "19:30",
+      "ts": 1781094600000,
+      "curr": "USD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "4.2%",
+      "forecast": "4.2%",
+      "previous": "3.8%"
+    },
+    {
+      "date": "2026-06-10",
+      "time": "19:30",
+      "ts": 1781094600000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (MoM)",
+      "impact": "High",
+      "actual": "0.2%",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2026-06-10",
+      "time": "19:30",
+      "ts": 1781094600000,
+      "curr": "USD",
+      "event": "Consumer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "2.9%",
+      "forecast": "2.9%",
+      "previous": "2.8%"
+    },
+    {
+      "date": "2026-06-10",
+      "time": "20:45",
+      "ts": 1781099100000,
+      "curr": "CAD",
+      "event": "BoC Interest Rate Decision",
+      "impact": "High",
+      "actual": "2.25%",
+      "forecast": "2.25%",
+      "previous": "2.25%"
+    },
+    {
+      "date": "2026-06-10",
+      "time": "20:45",
+      "ts": 1781099100000,
+      "curr": "CAD",
+      "event": "BoC Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-06-10",
+      "time": "21:30",
+      "ts": 1781101800000,
+      "curr": "CAD",
+      "event": "BoC Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-06-11",
+      "time": "19:15",
+      "ts": 1781180100000,
+      "curr": "EUR",
+      "event": "ECB Main Refinancing Operations Rate",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.4%",
+      "previous": "2.15%"
+    },
+    {
+      "date": "2026-06-11",
+      "time": "19:15",
+      "ts": 1781180100000,
+      "curr": "EUR",
+      "event": "ECB Monetary Policy Statement",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-06-11",
+      "time": "19:15",
+      "ts": 1781180100000,
+      "curr": "EUR",
+      "event": "ECB Rate On Deposit Facility",
+      "impact": "High",
+      "actual": "2.25%",
+      "forecast": "2.25%",
+      "previous": "2%"
+    },
+    {
+      "date": "2026-06-11",
+      "time": "19:30",
+      "ts": 1781181000000,
+      "curr": "USD",
+      "event": "Producer Price Index ex Food & Energy (YoY)",
+      "impact": "High",
+      "actual": "4.9%",
+      "forecast": "5.4%",
+      "previous": "5.2%"
+    },
+    {
+      "date": "2026-06-11",
+      "time": "19:45",
+      "ts": 1781181900000,
+      "curr": "EUR",
+      "event": "ECB Press Conference",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-06-12",
+      "time": "13:00",
+      "ts": 1781244000000,
+      "curr": "EUR",
+      "event": "Harmonized Index of Consumer Prices (YoY)",
+      "impact": "High",
+      "actual": "2.7%",
+      "forecast": "2.7%",
+      "previous": "2.7%"
+    },
+    {
+      "date": "2026-06-12",
+      "time": "21:00",
+      "ts": 1781272800000,
+      "curr": "USD",
+      "event": "Michigan Consumer Sentiment Index",
+      "impact": "High",
+      "actual": "48.9",
+      "forecast": "46",
+      "previous": "44.8"
+    }
+  ]
+}

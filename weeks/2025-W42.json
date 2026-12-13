@@ -1,0 +1,186 @@
+{
+  "weekKey": "2025-W42",
+  "weekStart": "2025-10-13",
+  "weekEnd": "2025-10-19",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 16,
+  "events": [
+    {
+      "date": "2025-10-14",
+      "time": "07:30",
+      "ts": 1760401800000,
+      "curr": "AUD",
+      "event": "RBA Meeting Minutes",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-14",
+      "time": "13:00",
+      "ts": 1760421600000,
+      "curr": "EUR",
+      "event": "Harmonized Index of Consumer Prices (YoY)",
+      "impact": "High",
+      "actual": "2.4%",
+      "forecast": "2.4%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "2025-10-14",
+      "time": "13:00",
+      "ts": 1760421600000,
+      "curr": "GBP",
+      "event": "Claimant Count Change",
+      "impact": "High",
+      "actual": "25.8K",
+      "forecast": "",
+      "previous": "17.4K"
+    },
+    {
+      "date": "2025-10-14",
+      "time": "13:00",
+      "ts": 1760421600000,
+      "curr": "GBP",
+      "event": "Employment Change (3M)",
+      "impact": "High",
+      "actual": "91K",
+      "forecast": "",
+      "previous": "232K"
+    },
+    {
+      "date": "2025-10-14",
+      "time": "13:00",
+      "ts": 1760421600000,
+      "curr": "GBP",
+      "event": "ILO Unemployment Rate (3M)",
+      "impact": "High",
+      "actual": "4.8%",
+      "forecast": "4.7%",
+      "previous": "4.7%"
+    },
+    {
+      "date": "2025-10-14",
+      "time": "23:20",
+      "ts": 1760458800000,
+      "curr": "USD",
+      "event": "Fed's Powell speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-15",
+      "time": "00:00",
+      "ts": 1760461200000,
+      "curr": "GBP",
+      "event": "BoE's Governor Bailey speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-15",
+      "time": "08:30",
+      "ts": 1760491800000,
+      "curr": "CNY",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "-0.3%",
+      "forecast": "-0.1%",
+      "previous": "-0.4%"
+    },
+    {
+      "date": "2025-10-16",
+      "time": "02:45",
+      "ts": 1760557500000,
+      "curr": "AUD",
+      "event": "RBA Governor Bullock speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-16",
+      "time": "07:30",
+      "ts": 1760574600000,
+      "curr": "AUD",
+      "event": "Employment Change s.a.",
+      "impact": "High",
+      "actual": "14.9K",
+      "forecast": "17K",
+      "previous": "-5.4K"
+    },
+    {
+      "date": "2025-10-16",
+      "time": "07:30",
+      "ts": 1760574600000,
+      "curr": "AUD",
+      "event": "Unemployment Rate s.a.",
+      "impact": "High",
+      "actual": "4.5%",
+      "forecast": "4.3%",
+      "previous": "4.2%"
+    },
+    {
+      "date": "2025-10-16",
+      "time": "23:00",
+      "ts": 1760630400000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-17",
+      "time": "00:30",
+      "ts": 1760635800000,
+      "curr": "CAD",
+      "event": "BoC's Governor Macklem speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-17",
+      "time": "20:00",
+      "ts": 1760706000000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-18",
+      "time": "20:00",
+      "ts": 1760792400000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2025-10-18",
+      "time": "20:00",
+      "ts": 1760792400000,
+      "curr": "GBP",
+      "event": "BoE's Governor Bailey speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    }
+  ]
+}

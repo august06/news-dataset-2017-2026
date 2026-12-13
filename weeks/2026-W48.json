@@ -1,0 +1,241 @@
+{
+  "weekKey": "2026-W48",
+  "weekStart": "2026-11-23",
+  "weekEnd": "2026-11-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 21,
+  "events": [
+    {
+      "date": "2026-11-23",
+      "time": "04:45",
+      "ts": 1795383900000,
+      "curr": "NZD",
+      "event": "Retail Sales (QoQ)",
+      "impact": "High",
+      "actual": "2.2%",
+      "forecast": "0.5%",
+      "previous": "-0.5%"
+    },
+    {
+      "date": "2026-11-23",
+      "time": "15:30",
+      "ts": 1795422600000,
+      "curr": "EUR",
+      "event": "HCOB Composite PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-23",
+      "time": "15:30",
+      "ts": 1795422600000,
+      "curr": "EUR",
+      "event": "HCOB Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "54.1",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-23",
+      "time": "15:30",
+      "ts": 1795422600000,
+      "curr": "EUR",
+      "event": "HCOB Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "52.2",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-23",
+      "time": "16:00",
+      "ts": 1795424400000,
+      "curr": "EUR",
+      "event": "HCOB Composite PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-23",
+      "time": "16:00",
+      "ts": 1795424400000,
+      "curr": "EUR",
+      "event": "HCOB Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "52.8",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-23",
+      "time": "16:00",
+      "ts": 1795424400000,
+      "curr": "EUR",
+      "event": "HCOB Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "51.8",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-23",
+      "time": "16:30",
+      "ts": 1795426200000,
+      "curr": "GBP",
+      "event": "S&P Global Composite PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-23",
+      "time": "16:30",
+      "ts": 1795426200000,
+      "curr": "GBP",
+      "event": "S&P Global Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "53",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-23",
+      "time": "16:30",
+      "ts": 1795426200000,
+      "curr": "GBP",
+      "event": "S&P Global Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "53",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-23",
+      "time": "21:45",
+      "ts": 1795445100000,
+      "curr": "USD",
+      "event": "S&P Global Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "54.6",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-23",
+      "time": "21:45",
+      "ts": 1795445100000,
+      "curr": "USD",
+      "event": "S&P Global Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "55.8",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-24",
+      "time": "23:30",
+      "ts": 1795537800000,
+      "curr": "CAD",
+      "event": "BoC's Governor Macklem speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-25",
+      "time": "07:30",
+      "ts": 1795566600000,
+      "curr": "AUD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "4.9%",
+      "forecast": "4.8%",
+      "previous": "4.3%"
+    },
+    {
+      "date": "2026-11-25",
+      "time": "07:30",
+      "ts": 1795566600000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI (YoY)",
+      "impact": "High",
+      "actual": "3.8%",
+      "forecast": "",
+      "previous": "3.6%"
+    },
+    {
+      "date": "2026-11-25",
+      "time": "20:30",
+      "ts": 1795613400000,
+      "curr": "USD",
+      "event": "Core Personal Consumption Expenditures - Price Index (MoM)",
+      "impact": "High",
+      "actual": "0.3%",
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-11-25",
+      "time": "20:30",
+      "ts": 1795613400000,
+      "curr": "USD",
+      "event": "Core Personal Consumption Expenditures - Price Index (YoY)",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "3.2%",
+      "previous": "3.1%"
+    },
+    {
+      "date": "2026-11-25",
+      "time": "21:15",
+      "ts": 1795616100000,
+      "curr": "GBP",
+      "event": "BoE Monetary Policy Report Hearings",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-25",
+      "time": "21:15",
+      "ts": 1795616100000,
+      "curr": "GBP",
+      "event": "BoE's Governor Bailey speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-11-27",
+      "time": "06:30",
+      "ts": 1795735800000,
+      "curr": "JPY",
+      "event": "Tokyo Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "2.8%",
+      "forecast": "",
+      "previous": "2.8%"
+    },
+    {
+      "date": "2026-11-27",
+      "time": "06:30",
+      "ts": 1795735800000,
+      "curr": "JPY",
+      "event": "Tokyo CPI ex Food, Energy (YoY)",
+      "impact": "High",
+      "actual": "2.3%",
+      "forecast": "3%",
+      "previous": "2.4%"
+    }
+  ]
+}

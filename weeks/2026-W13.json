@@ -1,0 +1,219 @@
+{
+  "weekKey": "2026-W13",
+  "weekStart": "2026-03-23",
+  "weekEnd": "2026-03-29",
+  "impact": "High",
+  "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
+  "count": 19,
+  "events": [
+    {
+      "date": "2026-03-24",
+      "time": "08:00",
+      "ts": 1774314000000,
+      "curr": "NZD",
+      "event": "RBNZ's Breman speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-24",
+      "time": "15:30",
+      "ts": 1774341000000,
+      "curr": "EUR",
+      "event": "HCOB Composite PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "51.8",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-24",
+      "time": "15:30",
+      "ts": 1774341000000,
+      "curr": "EUR",
+      "event": "HCOB Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "49.8",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-24",
+      "time": "15:30",
+      "ts": 1774341000000,
+      "curr": "EUR",
+      "event": "HCOB Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "52.5",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-24",
+      "time": "16:00",
+      "ts": 1774342800000,
+      "curr": "EUR",
+      "event": "HCOB Composite PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "51.1",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-24",
+      "time": "16:00",
+      "ts": 1774342800000,
+      "curr": "EUR",
+      "event": "HCOB Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "49.5",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-24",
+      "time": "16:00",
+      "ts": 1774342800000,
+      "curr": "EUR",
+      "event": "HCOB Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "51",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-24",
+      "time": "16:30",
+      "ts": 1774344600000,
+      "curr": "GBP",
+      "event": "S&P Global Composite PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "52.8",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-24",
+      "time": "16:30",
+      "ts": 1774344600000,
+      "curr": "GBP",
+      "event": "S&P Global Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "51.1",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-24",
+      "time": "16:30",
+      "ts": 1774344600000,
+      "curr": "GBP",
+      "event": "S&P Global Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "53",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-24",
+      "time": "20:45",
+      "ts": 1774359900000,
+      "curr": "USD",
+      "event": "S&P Global Manufacturing PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "51",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-24",
+      "time": "20:45",
+      "ts": 1774359900000,
+      "curr": "USD",
+      "event": "S&P Global Services PMI",
+      "impact": "High",
+      "actual": "",
+      "forecast": "51.7",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-25",
+      "time": "07:30",
+      "ts": 1774398600000,
+      "curr": "AUD",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "3.7%",
+      "forecast": "3.8%",
+      "previous": "3.8%"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "07:30",
+      "ts": 1774398600000,
+      "curr": "AUD",
+      "event": "Trimmed Mean CPI (YoY)",
+      "impact": "High",
+      "actual": "3.3%",
+      "forecast": "3.4%",
+      "previous": "3.4%"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "14:00",
+      "ts": 1774422000000,
+      "curr": "GBP",
+      "event": "Consumer Price Index (MoM)",
+      "impact": "High",
+      "actual": "0.4%",
+      "forecast": "0.4%",
+      "previous": "-0.5%"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "14:00",
+      "ts": 1774422000000,
+      "curr": "GBP",
+      "event": "Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "3%",
+      "forecast": "3%",
+      "previous": "3%"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "14:00",
+      "ts": 1774422000000,
+      "curr": "GBP",
+      "event": "Core Consumer Price Index (YoY)",
+      "impact": "High",
+      "actual": "3.2%",
+      "forecast": "3.1%",
+      "previous": "3.1%"
+    },
+    {
+      "date": "2026-03-25",
+      "time": "15:45",
+      "ts": 1774428300000,
+      "curr": "EUR",
+      "event": "ECB's President Lagarde speech",
+      "impact": "High",
+      "actual": "",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "2026-03-27",
+      "time": "14:00",
+      "ts": 1774594800000,
+      "curr": "GBP",
+      "event": "Retail Sales (MoM)",
+      "impact": "High",
+      "actual": "-0.4%",
+      "forecast": "-0.8%",
+      "previous": "1.8%"
+    }
+  ]
+}
