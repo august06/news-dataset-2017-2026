@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "source": "Forex Factory + FXStreet (High Impact / Red News Only)",
+  "source": "Forex Factory (High Impact / Red News Only)",
   "timezone": "UTC+7 (Asia/Ho_Chi_Minh)",
-  "updatedAt": "2026-12-13T09:34:37.404Z",
+  "updatedAt": "2026-12-14T10:24:55.018Z",
   "fromDate": "2017-01-01",
   "toDate": "2026-12-31",
   "totalWeeks": 518,
